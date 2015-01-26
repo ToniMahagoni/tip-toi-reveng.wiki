@@ -9,7 +9,7 @@ Chomptech ZC3202N
 ### OID 1.5 image decoder
 Sonix SN9P601FG-301  
 LQFP48, crystal/RC, LVD & LDO built in, 2-wire interface V2 data output  
-<http://www.sonix.com.tw/sonix/oid15.jsp>
+<http://www.sonix.com.tw/sonix/oid15.jsp>  
 (documentation about the OID2.0 version, SN9P701FG, can be found easily on the Internet)
 
 ### OID 1.5 sensor module
