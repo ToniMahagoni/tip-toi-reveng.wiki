@@ -36,3 +36,14 @@ Shanghai Fudan Microelectronics FM24C02B
 
 ### Quartz
 12.000 MHz
+
+
+***
+
+
+![PCB overview](https://cloud.githubusercontent.com/assets/6303021/5909915/28065c3e-a5b5-11e4-84c3-bcb93c5d6bab.jpg)
+
+![left part of PCB](https://cloud.githubusercontent.com/assets/6303021/5909955/8dec3a1e-a5b5-11e4-9ec2-7ce338ac11a9.jpg)
+
+![right part of PCB](https://cloud.githubusercontent.com/assets/6303021/5909970/b113b6fc-a5b5-11e4-8fbd-47c433c06f64.jpg)
+
