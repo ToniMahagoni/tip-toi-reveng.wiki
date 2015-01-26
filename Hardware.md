@@ -36,5 +36,3 @@ Shanghai Fudan Microelectronics FM24C02B
 
 ### Quartz
 12.000 MHz
-
-![Left part of TipToi PCB](ftp://www.knabberdack.de/attic/left.jpg)
