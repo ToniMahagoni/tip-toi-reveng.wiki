@@ -29,9 +29,9 @@ Pin 6: constant low
 Pin 7: data transmission after power-on and when LED is flashing  
 Pin 8: constant low, probably GND  
 
-![ZC90B - Pin4](https://cloud.githubusercontent.com/assets/6303021/5910076/cbf5a0a6-a5b6-11e4-9ee6-3108a1c4f2c1.png)
-![ZC90B - Pin4](https://cloud.githubusercontent.com/assets/6303021/5910108/204bb050-a5b7-11e4-86dd-d9112a0e1b91.png)  
-left: pin 4, right: pin 7
+![ZC90B - Pin 4](https://cloud.githubusercontent.com/assets/6303021/5910076/cbf5a0a6-a5b6-11e4-9ee6-3108a1c4f2c1.png)
+![ZC90B - Pin 7](https://cloud.githubusercontent.com/assets/6303021/5910108/204bb050-a5b7-11e4-86dd-d9112a0e1b91.png)  
+Measurement of pin 4 and pin 7
 
 ### Flash Memory
 Hynix H27UAG8T2BTR  
