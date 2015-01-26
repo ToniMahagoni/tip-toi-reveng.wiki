@@ -49,7 +49,7 @@ Shanghai Fudan Microelectronics FM24C02B
 ### Quartz
 12.000 MHz
 
-### LED in power button
+### Power button LED
 36-ms flashes  
 ![LED flashing](https://cloud.githubusercontent.com/assets/6303021/5910182/ac68188a-a5b7-11e4-8090-0da07a4374b9.png)
 
