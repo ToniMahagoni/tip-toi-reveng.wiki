@@ -23,7 +23,7 @@ unknown spec
 Pin 1: VDD (3.2 V)  
 Pin 2: constant low  
 Pin 3: constant low  
-Pin 4: data transmission after power-on and when LED is flashing
+Pin 4: data transmission after power-on and when LED is flashing  
 Pin 5: analog spike after power-on  
 Pin 6: constant low  
 Pin 7: data transmission after power-on and when LED is flashing  
