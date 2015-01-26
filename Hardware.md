@@ -10,7 +10,7 @@ Chomptech ZC3202N
 Sonix SN9P601FG-301  
 LQFP48, crystal/RC, LVD & LDO built in, 2-wire interface V2 data output  
 <http://www.sonix.com.tw/sonix/oid15.jsp>  
-(documentation about the OID2.0 version, SN9P701FG, can be found easily on the Internet)
+(documentation about the OID2.0 version, SN9P701FG, can be found easily on the Internet)  
 
 ### OID 1.5 sensor module
 Sonix SNM9S102C2000B (not yet confirmed by IC marking)  
@@ -19,7 +19,19 @@ Sonix SNM9S102C2000B (not yet confirmed by IC marking)
 
 ### Encryption IC
 Chomptech ZC90B  
-unknown spec
+unknown spec  
+Pin 1: VDD (3.2 V)  
+Pin 2: constant low  
+Pin 3: constant low  
+Pin 4: data transmission after power-on and when LED is flashing
+Pin 5: analog spike after power-on  
+Pin 6: constant low  
+Pin 7: data transmission after power-on and when LED is flashing  
+Pin 8: constant low, probably GND  
+
+![ZC90B - Pin4](https://cloud.githubusercontent.com/assets/6303021/5910076/cbf5a0a6-a5b6-11e4-9ee6-3108a1c4f2c1.png)
+![ZC90B - Pin4](https://cloud.githubusercontent.com/assets/6303021/5910108/204bb050-a5b7-11e4-86dd-d9112a0e1b91.png)  
+left: pin 4, right: pin 7
 
 ### Flash Memory
 Hynix H27UAG8T2BTR  
@@ -37,6 +49,9 @@ Shanghai Fudan Microelectronics FM24C02B
 ### Quartz
 12.000 MHz
 
+### LED in power button
+36-ms flashes  
+![LED flashing](https://cloud.githubusercontent.com/assets/6303021/5910182/ac68188a-a5b7-11e4-8090-0da07a4374b9.png)
 
 ***
 
