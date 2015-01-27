@@ -12,6 +12,19 @@ LQFP48, crystal/RC, LVD & LDO built in, 2-wire interface V2 data output
 <http://www.sonix.com.tw/sonix/oid15.jsp>  
 (documentation about the OID2.0 version, SN9P701FG, can be found easily on the Internet)  
 
+7 test vias next to Sonix SN9P601FG-301:  
+(via 1 = located next to the tip of the pen)  
+Via 1: 3.4 V when powered on; very slowly discharging from about 300 mV after power-off  
+Via 2: 3.4 V spikes of 7.6 ms in 1.0 s period; 900 ms high after power-on  
+Via 3: I2C data to EEPROM (SDA)  
+Via 4: I2C clock to EEPROM (SCL)   
+Via 5: constant low  
+Via 6: 2.0 V when powered on  
+Via 7: 3.4 V when powered on  
+
+![I2C data transmission to EEPROM](https://cloud.githubusercontent.com/assets/6303021/5927382/6a7fdeec-a672-11e4-83b9-9b2712ca2bf4.png)  
+yellow: via 4 (SCL), blue: via 3 (SDA)  
+
 ### OID 1.5 sensor module
 Sonix SNM9S102C2000B (not yet confirmed by IC marking)  
 0 - 35° reading angle, 8-bit ADC, 7000 Lux  
@@ -44,6 +57,7 @@ NAND 4 Gbit (512 Mbit x 8))
 Shanghai Fudan Microelectronics FM24C02B  
 2 Kbit (256 x 8 bit)  
 <URL: http://www.fmsh.com/xqitadmin/uploadFiles/20120306113321.pdf>
+The EEPROM is accessed only once about 2 s after power-on (probably for reading of configuration data).  
 
 ### Audio Amplifier
 8891UL  
@@ -53,8 +67,9 @@ Shanghai Fudan Microelectronics FM24C02B
 12.000 MHz
 
 ### Power button LED
-36-ms flashes  
-![LED flashing](https://cloud.githubusercontent.com/assets/6303021/5910182/ac68188a-a5b7-11e4-8090-0da07a4374b9.png)
+36-ms flashes with a period of 10.34 s  
+![LED flashing](https://cloud.githubusercontent.com/assets/6303021/5910182/ac68188a-a5b7-11e4-8090-0da07a4374b9.png)  
+(measured at the via next to the green cable on the switch PCB)
 
 ***
 
