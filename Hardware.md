@@ -1,9 +1,9 @@
 (as found in Tiptoi pen sold in December 2013 in Germany)
 
 ### Main processor
-Chomptech ZC3202N (in version sold in 2010: ZC3201)
+Chomptech ZC3202N (in version sold in 2010: ZC3201)  
 64-pin LQFP, most probably an ASSP provided by Anyka  
-(based on AK10XXL with ARM926EJ-S, 200 MHz, no JTAG)
+(based on AK10XXL with ARM926EJ-S, 200 MHz, no JTAG)  
 <http://www.anyka.com/mcu>
 
 ### OID 1.5 image decoder
