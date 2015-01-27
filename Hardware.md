@@ -18,8 +18,7 @@ Sonix SNM9S102C2000B (not yet confirmed by IC marking)
 <http://www.sonix.com.tw/sonix/oid15.jsp>
 
 ### Encryption IC
-Chomptech ZC90B  
-(in version sold in 2010: ZC90)
+Chomptech ZC90B (in version sold in 2010: ZC90)  
 unknown spec  
 Pin 1: VDD (3.2 V)  
 Pin 2: constant low  
