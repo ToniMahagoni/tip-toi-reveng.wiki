@@ -1,1 +1,5 @@
-Welcome to the tip-toi-reveng wiki!
+## Welcome to the tip-toi-reveng wiki!
+
+Please select one of the categories on the right and feel invited to contribute and extend this knowledge.
+
+![PCB overview](https://cloud.githubusercontent.com/assets/6303021/5909915/28065c3e-a5b5-11e4-84c3-bcb93c5d6bab.jpg)
