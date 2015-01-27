@@ -34,9 +34,11 @@ Pin 8: constant low, probably GND
 first: pin 4, second: pin 7
 
 ### Flash Memory
-Hynix H27UAG8T2BTR NAND 16 Gbit (2 Gbit x 8)  
+Hynix H27UAG8T2BTR  
+NAND 16 Gbit (2 Gbit x 8)  
 (in version sold in 2010:  
-Hynix HY27UF084G2B NAND 4 Gbit (512 Mbit x 8))  
+Hynix HY27UF084G2B  
+NAND 4 Gbit (512 Mbit x 8))  
 
 ### EEPROM
 Shanghai Fudan Microelectronics FM24C02B  
