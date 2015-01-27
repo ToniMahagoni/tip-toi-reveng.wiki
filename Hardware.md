@@ -1,9 +1,9 @@
 (as found in Tiptoi pen sold in December 2013 in Germany)
 
 ### Main processor
-Chomptech ZC3202N  
+Chomptech ZC3202N (in version sold in 2010: ZC3201)
 64-pin LQFP, most probably an ASSP provided by Anyka  
-(based on AK10XXL with ARM926EJ-S, 200 MHz, no JTAG, UART)
+(based on AK10XXL with ARM926EJ-S, 200 MHz, no JTAG)
 <http://www.anyka.com/mcu>
 
 ### OID 1.5 image decoder
@@ -19,6 +19,7 @@ Sonix SNM9S102C2000B (not yet confirmed by IC marking)
 
 ### Encryption IC
 Chomptech ZC90B  
+(in version sold in 2010: ZC90)
 unknown spec  
 Pin 1: VDD (3.2 V)  
 Pin 2: constant low  
@@ -34,8 +35,9 @@ Pin 8: constant low, probably GND
 first: pin 4, second: pin 7
 
 ### Flash Memory
-Hynix H27UAG8T2BTR  
-NAND 16 GBit (2 GBit x 8)
+Hynix H27UAG8T2BTR NAND 16 Gbit (2 Gbit x 8)  
+(in version sold in 2010:  
+Hynix HY27UF084G2B NAND 4 Gbit (512 Mbit x 8))  
 
 ### EEPROM
 Shanghai Fudan Microelectronics FM24C02B  
