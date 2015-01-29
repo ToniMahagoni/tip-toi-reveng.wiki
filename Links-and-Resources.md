@@ -22,4 +22,4 @@ ipToi-Hacking.html) and [Tiptoi Hacking II](http://www.nerd.junetz.de/blogbox/in
 dex.php?/archives/1378-TipToi-Hacking-II.html) by Mr. Blog
 * Discussion about Tiptoi: http://www.quadrierer.de/geekythinking/blog/?itemid=368 (German)
 * Discussion about Tiptoi and the related TING pen, including discussion on how to print your own books: [Wie funktioniert die Erkennung beim Hörstift TING?](http://www.mikrocontroller.net/topic/214479)(German)
-
+* [TING Produktpräsentation](http://www.mikrocontroller.net/attachment/152668/TING.pdf) mit vielen Details zum Drucken
