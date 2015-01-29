@@ -11,4 +11,6 @@
 #Hardware
 * http://d1.amobbs.com/bbs_upload782111/files_45/ourdev_673703BC7L53.pdf A PDF showing the communication between the OID chip and the DSP. Please note: this OID chip is NOT the one use in the Tiptoi pen and it uses OID2 instead of OID 1.5 but might be helpful nevertheless
 
-
+#Other
+* Chomptech - the company who made the Tiptoi (or the software at least) - has two websites,
+one in chinese (http://www.chomptech.com) and one in english: http://www.zc-kidology.com
