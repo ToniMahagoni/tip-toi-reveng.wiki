@@ -1,3 +1,4 @@
 #patents regarding OID
 * http://www.google.com.nf/patents/US8061611 A patent held by Anoto describing how to recognize OID patterns and how to determine if they are in the right orientation
 * http://www.google.com.nf/patents/US6548768 An Anoto patent describing how to use OID to determine x an y coordinates on a page
+* [Schleich OID Animals](https://www.google.com/patents/DE202013000802U1?cl=de&dq=schleich+gmbh&hl=de&sa=X&ei=1hirVNawCsTDPI_SgfgF&ved=0CEEQ6AEwBA) A patent by Schleich describing OID animals similar to the ones by Ravensburger. The only difference is that Schleich does not need a flat region on the animal to print the OID on. So far no such animals have been seen in the wild.
