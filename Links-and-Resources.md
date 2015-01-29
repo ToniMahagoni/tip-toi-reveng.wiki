@@ -15,3 +15,7 @@
 * Chomptech - the company who made the Tiptoi (or the software at least) - has two websites,
 one in [Chinese](http://www.chomptech.com) and one in [English](http://www.zc-kidology.com)
 * [Joachim's blog posts regarding Tiptoi](https://www.joachim-breitner.de/blog/tag/Tiptoi)
+* [tiptoi hacking](https://blogs.fsfe.org/guido/2014/05/tiptoi-hacking-und-systemanforderungen/) by Guido Arnold
+* [TipToi Hacking](http://www.nerd.junetz.de/blogbox/index.php?/archives/1377-T
+ipToi-Hacking.html) and [TipToi Hacking II](http://www.nerd.junetz.de/blogbox/in
+dex.php?/archives/1378-TipToi-Hacking-II.html) by Mr. Blog
