@@ -1,6 +1,6 @@
 # Videos
-* http://youtu.be/Yic57Y9VORA (by Pronwan) shows self-made Tiptoi animal figurines. Also shows a way to implement randomness into your own games
-* https://www.youtube.com/watch?v=4AjvjFM8GzM Tutorial by Pronwan for printing OIDs (German with English subtitles)
+* [Tierfiguren](http://youtu.be/Yic57Y9VORA) (by Pronwan) shows self-made Tiptoi animal figurines. Also shows a way to implement randomness into your own games
+* [https://www.youtube.com/watch?v=4AjvjFM8GzM](Printing Tutorial) Tutorial by Pronwan for printing OIDs (German with English subtitles)
 * https://www.youtube.com/watch?v=LfQDjs2rB0g How to repair a broken Tiptoi speaker (German)
 * https://www.youtube.com/watch?v=QwaXRq15n0I&list=PLC019CA07E3373B69 Youtube-Channel by Ravensburger showing a lot of Tiptoi products in action
 * https://www.youtube.com/watch?v=SOUAX99RO6g A video showing the firmware update program for pens by Chomptech (like the Tiptoi) "With this software, you can customize the functionality in the software (OID pen)"
