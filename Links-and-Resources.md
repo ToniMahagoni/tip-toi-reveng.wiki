@@ -21,7 +21,7 @@
     * [Company website](http://www.chomptech.com)
     * [Educational products](http://www.zc-kidology.com)
 * [Anyka](http://www.anyka.com), the company that provided the main processor, crypto IC and [development platform](http://www.anyka.com/en/productInfo.aspx?id=102)
-   * [Anyka MMI](http://read.pudn.com/downloads102/sourcecode/others/419460/Anyka%20MMI%20Overview%E8%BD%AF%E4%BB%B6/%E8%BD%AF%E4%BB%B6/Anyka%20MMI%20Overview.ppt) An older presentation about the Anyka software stack. Many of the short layer names (FWL, UTL, ENG, APL) can also be found in the tiptoi firmware update files.
+   * [Anyka MMI](http://read.pudn.com/downloads102/sourcecode/others/419460/Anyka%20MMI%20Overview%E8%BD%AF%E4%BB%B6/%E8%BD%AF%E4%BB%B6/Anyka%20MMI%20Overview.ppt) An older presentation about the Anyka software stack. Many of the short layer names (FWL, UTL, ENG, APL) can also be found in the tiptoi firmware update files. [Here's](http://wenku.baidu.com/view/d3b23407a6c30c2259019eb3.html) an even older version.
 * [Sonix](http://www.sonix.com.tw), the company that provided the OID solution (sensor module and image decoder)
 * [Joachim's blog posts regarding Tiptoi](https://www.joachim-breitner.de/blog/tag/Tiptoi)
 * [Tiptoi hacking](https://blogs.fsfe.org/guido/2014/05/tiptoi-hacking-und-systemanforderungen/) by Guido Arnold
