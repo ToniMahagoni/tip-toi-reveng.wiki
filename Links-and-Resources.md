@@ -1,7 +1,6 @@
 # Videos
 * [Tierfiguren by Pronwan](http://youtu.be/Yic57Y9VORA) showing self-made Tiptoi animal figurines. Also shows a way to implement randomness into your own games
 * [Printing tutorial by Pronwan](https://www.youtube.com/watch?v=4AjvjFM8GzM) (German with English subtitles)
-* [How to repair a broken Tiptoi speaker](https://www.youtube.com/watch?v=LfQDjs2rB0g) (German)
 * [Ravensburger's Youtube channel](https://www.youtube.com/watch?v=QwaXRq15n0I&list=PLC019CA07E3373B69)  showing a lot of Tiptoi products in action
 * [A video](https://www.youtube.com/watch?v=SOUAX99RO6g) showing how to update the firmware by the program "Burntool"
 * [Interview with Tiptoi game author Marco Teubner](https://www.youtube.com/watch?v=ME9uszUCeP4#t=7m54s) (German)
@@ -13,7 +12,8 @@
 * [Okteta Strukturdefinition](https://github.com/sengels/okteta-gme) extends the KDE hex editor Okteta making it capable of showing the structrue of Tiptoi GME files
 
 #Hardware
-* [Here](http://husmanns.ch/?page_id=7) you can see how to replace a broken loudspeaker.
+* [Here](http://husmanns.ch/?page_id=7) you can see how to replace a broken speaker.
+* [How to repair a broken Tiptoi speaker](https://www.youtube.com/watch?v=LfQDjs2rB0g) (German)
 
 #Others
 * [Ravensburger](http://www.ravensburger.de), the vendor of the Tiptoi pen and related products.
@@ -21,6 +21,7 @@
     * [Company website](http://www.chomptech.com)
     * [Educational products](http://www.zc-kidology.com)
 * [Anyka](http://www.anyka.com), the company that provided the main processor, crypto IC and [development platform](http://www.anyka.com/en/productInfo.aspx?id=102)
+   * [Anyka MMI](http://read.pudn.com/downloads102/sourcecode/others/419460/Anyka%20MMI%20Overview%E8%BD%AF%E4%BB%B6/%E8%BD%AF%E4%BB%B6/Anyka%20MMI%20Overview.ppt) An older presentation about the Anyka software stack. Many of the short layer names (FWL, UTL, ENG, APL) can also be found in the tiptoi firmware update files.
 * [Sonix](http://www.sonix.com.tw), the company that provided the OID solution (sensor module and image decoder)
 * [Joachim's blog posts regarding Tiptoi](https://www.joachim-breitner.de/blog/tag/Tiptoi)
 * [Tiptoi hacking](https://blogs.fsfe.org/guido/2014/05/tiptoi-hacking-und-systemanforderungen/) by Guido Arnold
