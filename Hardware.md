@@ -1,12 +1,12 @@
 (as found in Tiptoi pen sold in December 2013 in Germany)
 
-### Main processor
+# Main processor
 Chomptech ZC3202N (in version sold in 2010: ZC3201)  
 64-pin LQFP, most probably an ASSP provided by Anyka  
 (based on AK10XXL with ARM926EJ-S, 200 MHz, no JTAG)  
 <http://www.anyka.com/mcu>
 
-### OID 1.5 image decoder
+# OID 1.5 image decoder
 Sonix SN9P601FG-301  
 LQFP48, crystal/RC, LVD & LDO built in, 2-wire interface V2 data output  
 <http://www.sonix.com.tw/sonix/oid15.jsp>  
@@ -25,12 +25,12 @@ Via 7: 3.4 V when powered on
 ![I2C data transmission to EEPROM](https://cloud.githubusercontent.com/assets/6303021/5927382/6a7fdeec-a672-11e4-83b9-9b2712ca2bf4.png)  
 yellow: via 4 (SCL), blue: via 3 (SDA)  
 
-### OID 1.5 sensor module
+# OID 1.5 sensor module
 Sonix SNM9S102C2000B (not yet confirmed by IC marking)  
 0 - 35° reading angle, 8-bit ADC, 7000 Lux  
 <http://www.sonix.com.tw/sonix/oid15.jsp>
 
-### Encryption IC
+# Encryption IC
 Chomptech ZC90B (in version sold in 2010: ZC90)  
 unknown spec  
 Pin 1: VDD (3.2 V)  
@@ -46,27 +46,27 @@ Pin 8: constant low, probably GND
 ![ZC90B - Pin 7](https://cloud.githubusercontent.com/assets/6303021/5910108/204bb050-a5b7-11e4-86dd-d9112a0e1b91.png)  
 first: pin 4, second: pin 7
 
-### Flash Memory
+# Flash Memory
 Hynix H27UAG8T2BTR  
 NAND 16 Gbit (2 Gbit x 8)  
 (in version sold in 2010:  
 Hynix HY27UF084G2B  
 NAND 4 Gbit (512 Mbit x 8))  
 
-### EEPROM
+# EEPROM
 Shanghai Fudan Microelectronics FM24C02B  
 2 Kbit (256 x 8 bit)  
-<URL: http://www.fmsh.com/xqitadmin/uploadFiles/20120306113321.pdf>
-The EEPROM is accessed only once about 2 s after power-on (probably for reading of configuration data).  
+<http://www.fmsh.com/xqitadmin/uploadFiles/20120306113321.pdf>  
+The first 48 bytes of the EEPROM content are read once about 2 s after power-on (probably for reading of OID configuration data).  
 
-### Audio Amplifier
+# Audio Amplifier
 8891UL  
 1.0 Watt
 
-### Quartz
+# Quartz
 12.000 MHz
 
-### Power button LED
+# Power button LED
 36-ms flashes with a period of 10.34 s  
 ![LED flashing](https://cloud.githubusercontent.com/assets/6303021/5910182/ac68188a-a5b7-11e4-8090-0da07a4374b9.png)  
 (measured at the via next to the green cable on the switch PCB)
