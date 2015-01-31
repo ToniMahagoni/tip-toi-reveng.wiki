@@ -3,7 +3,7 @@
 * [Printing Tutorial by Pronwan](https://www.youtube.com/watch?v=4AjvjFM8GzM) (German with English subtitles)
 * [How to repair a broken Tiptoi speaker (German)](https://www.youtube.com/watch?v=LfQDjs2rB0g) 
 * [Ravensburger's Youtube channel](https://www.youtube.com/watch?v=QwaXRq15n0I&list=PLC019CA07E3373B69)  showing a lot of Tiptoi products in action
-* [Customize firmware](https://www.youtube.com/watch?v=SOUAX99RO6g) A video showing the firmware update program for pens by Chomptech (like the Tiptoi) "With this software, you can customize the functionality in the software (OID pen)"
+* [Update firmware](https://www.youtube.com/watch?v=SOUAX99RO6g) A video showing how to update the firmware by the program "Burntool"
 * [Interview with Tiptoi game author Marco Teubner (German)](https://www.youtube.com/watch?v=ME9uszUCeP4#t=7m54s)https://www.youtube.com/watch?v=ME9uszUCeP4#t=7m54s
 
 # Software
