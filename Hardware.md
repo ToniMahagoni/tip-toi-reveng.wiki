@@ -52,6 +52,7 @@ NAND 16 Gbit (2 Gbit x 8)
 (in version sold in 2010:  
 Hynix HY27UF084G2B  
 NAND 4 Gbit (512 Mbit x 8))  
+<http://www.farnell.com/datasheets/1641691.pdf>
 
 # EEPROM
 Shanghai Fudan Microelectronics FM24C02B  
