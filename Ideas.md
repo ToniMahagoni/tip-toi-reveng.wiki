@@ -1,16 +1,18 @@
-This page collect various ideas regarding this project.
+On this page we collect various ideas regarding this project.
 
-# ideas for Books
-* "In dem von mir modifizierten Bauernhof muss der Benutzer 3 x auf das Auge tippen, dann kommt eine von 2 Ansagen, dass er den geheimen Modus entdeckt hat (das finden Kinder toll! ;-) ) und bis wieder auf das Auge getippt wurde können Kinderlieder abgespielt werden."
-* create own animals (done, see Links page)
-* build a calculator app (done, see 
-* integrade the names of your children (personalization)
+# Ideas for books and applications
+* Tipping three times on the "eye" icon triggers an additional layer. This starts with an announcement that the child has discovered a "secret mode" (kids love this!) and allows to play children's songs until the "eye" icon is tipped again.
+* Use Tiptoi technology for photo books.
+* Create your own animals ([done](https://github.com/entropia/tip-toi-reveng/wiki/Links-and-Resources#videos]))
+* Build a calculator app ([done](https://www.joachim-breitner.de/blog/669-Ein_Tiptoi-Taschenrechner))
+* Extend the calculator app for use as a low-end "barcode" cash register, eg. for small flea markets with central check-out
+* Integrate the names of your children into existing books (personalization)
+* Use Tiptoi for visually impaired and blind people ([example](https://www.youtube.com/watch?v=ePE0-U73Ajc))
 
-# ideas for tools
-* "Ich schlage vor, tttool um ein Kommando zu erweitern, der die Debug-Ausgabe in ein bestehendes gme
-integriert und den dazugehörigen Modus nach 5-maligem Drücken auf das Einschaltzeichen aktiviert."
-* compress gme files by removing unneeded stuff (e.g. double audio tables) and downsampling samples. This could be a useful feature for people with the first gerneration tiptoi that has limited storage.
-* establish a kind of patch format so that changes to original gme files can be published
+# Ideas for [tttool](https://github.com/entropia/tip-toi-reveng)
+* Add a command which integrates the debug output into an existing .gme file. It should be triggered by tipping 5 times on the start icon.
+* Compress gme files by removing unneeded stuff (e.g. double audio tables) and downsampling samples. This could be a useful feature for people with the first gerneration tiptoi that has limited storage.
+* Integrate a function to create files containing only the modified parts of existing .gme files. This will allow to offer modifications of commercial products without copyright violations.
 
-# ideas for hardware mods
-* fix battery level recognition to also work with rechargable batteries (especially Eneloop). Currently the pen shuts down very early when this batteries are used 
+# Ideas for [hardware mods](https://github.com/entropia/tip-toi-reveng/wiki/Hardware)
+* Modify battery level recognition to also work with rechargable batteries (especially Eneloop). Currently the pen shuts down very early when this batteries are used.
