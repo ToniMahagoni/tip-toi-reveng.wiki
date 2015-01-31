@@ -15,7 +15,7 @@
 #Hardware
 * [Here](http://husmanns.ch/?page_id=7) you can see how to replace a broken loudspeaker.
 
-#Other
+#Others
 * Chomp Microelectronics, the company that made the Tiptoi (or the top level software at least) has two websites:
     * [Company website](http://www.chomptech.com)
     * [Educational products](http://www.zc-kidology.com)
