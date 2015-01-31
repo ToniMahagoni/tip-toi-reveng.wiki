@@ -11,7 +11,7 @@
 * [Okteta Strukturdefinition](https://github.com/sengels/okteta-gme) this extends the KDE hex editor Okteta making it capable of showing the structrue of Tiptoi GME files
 
 #Hardware
-* [OID DSP communication](http://d1.amobbs.com/bbs_upload782111/files_45/ourdev_673703BC7L53.pdf) A PDF showing the communication between the OID chip and the DSP. Please note: this OID chip is NOT the one use in the Tiptoi pen and it uses OID2 instead of OID1.5 but might be helpful nevertheless
+* [Replacing broken loudspeaker](http://husmanns.ch/?page_id=7) explains how to replace a broken loudspeaker.
 
 #Other
 * Chomptech - the company who made the Tiptoi (or the software at least) - has two websites,
