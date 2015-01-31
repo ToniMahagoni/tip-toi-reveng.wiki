@@ -16,6 +16,7 @@
 * [Here](http://husmanns.ch/?page_id=7) you can see how to replace a broken loudspeaker.
 
 #Others
+* [Ravensburger](http://www.ravensburger.de), the vendor of the Tiptoi pen and related products.
 * Chomp Microelectronics, the company that made the Tiptoi (or the top level software at least) has two websites:
     * [Company website](http://www.chomptech.com)
     * [Educational products](http://www.zc-kidology.com)
