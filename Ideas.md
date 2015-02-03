@@ -8,11 +8,13 @@ On this page we collect various ideas regarding this project.
 * Extend the calculator app for use as a low-end "barcode" cash register, eg. for small flea markets with central check-out
 * Integrate the names of your children into existing books (personalization)
 * Use Tiptoi for visually impaired and blind people ([example](https://www.youtube.com/watch?v=ePE0-U73Ajc))
+* Implement and interactive treasure hunt
 
 # Ideas for [tttool](https://github.com/entropia/tip-toi-reveng)
-* Add a command which integrates the debug output into an existing .gme file. It should be triggered by tipping 5 times on the start icon.
-* Compress gme files by removing unneeded stuff (e.g. double audio tables) and downsampling samples. This could be a useful feature for people with the first gerneration tiptoi that has limited storage.
-* Integrate a function to create files containing only the modified parts of existing .gme files. This will allow to offer modifications of commercial products without copyright violations.
+* Add a command which integrates the debug output into an existing .gme file. It could be triggered by tipping 5 times on the start icon.
+* Compress gme files by removing unneeded stuff (e.g. double audio tables) and downsampling samples. This could be a useful feature for people with the first generation Tiptoi that has limited storage.
+* Integrate a function to create files containing only the modified parts of existing .gme files (delta gmes). This will allow to offer modifications of commercial products without copyright violations.
 
 # Ideas for [hardware mods](https://github.com/entropia/tip-toi-reveng/wiki/Hardware)
-* Modify battery level recognition to also work with rechargable batteries (especially Eneloop). Currently the pen shuts down very early when this batteries are used.
+* Modify battery level recognition to also work with rechargable batteries (especially Eneloop). Currently the pen shuts down very early when these batteries are used.
+* enable debugging mode (currently we do not even know if one exists)
