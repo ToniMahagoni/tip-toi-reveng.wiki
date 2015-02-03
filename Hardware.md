@@ -16,8 +16,8 @@ LQFP48, crystal/RC, LVD & LDO built in, 2-wire interface V2 data output
 (via 1 = located next to the tip of the pen)  
 Via 1: 3.4 V when powered on; very slowly discharging from about 300 mV after power-off  
 Via 2: 3.4 V spikes of 7.6 ms in 1.0 s period; 900 ms high after power-on  
-Via 3: I2C data to EEPROM (SDA)  
-Via 4: I2C clock to EEPROM (SCL)   
+Via 3: I²C data to EEPROM (SDA)  
+Via 4: I²C clock to EEPROM (SCL)   
 Via 5: constant low  
 Via 6: 2.0 V when powered on  
 Via 7: 3.4 V when powered on  
