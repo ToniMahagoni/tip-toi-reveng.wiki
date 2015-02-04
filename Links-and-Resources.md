@@ -20,9 +20,8 @@
     * [Company website](http://www.chomptech.com)
     * [Educational products](http://www.zc-kidology.com)
 * [Anyka](http://www.anyka.com), the company that provided the main processor, crypto IC and [development platform](http://www.anyka.com/en/productInfo.aspx?id=102)
-   * [Anyka MMI](http://read.pudn.com/downloads102/sourcecode/others/419460/Anyka%20MMI%20Overview%E8%BD%AF%E4%BB%B6/%E8%BD%AF%E4%BB%B6/Anyka%20MMI%20Overview.ppt) An older presentation about the Anyka software stack. Many of the short layer names (FWL, UTL, ENG, APL) can also be found in the tiptoi firmware update files. [Here's](http://wenku.baidu.com/view/d3b23407a6c30c2259019eb3.html) an even older version.
    * [Code repo for Anyka AK10XXL processors](https://github.com/jinlan100130/BTPhone/tree/master/lib_code/Driverlib_SnowbirdC/arch/ak10xxL)
-   * [A video](https://www.youtube.com/watch?v=SOUAX99RO6g) showing how to update the firmware by the program "Burntool". Some more information on [this software](https://lamobo.files.wordpress.com/2014/05/d1-e6a8a1e59d97e783a7e5bd95e5b7a5e585b7e4bdbfe794a8e8afb4e6988e-20140430.pdf) (Chinese)
+   * [A video](https://www.youtube.com/watch?v=SOUAX99RO6g) showing how to update the firmware by the program "Burntool". 
 * [Sonix](http://www.sonix.com.tw), the company that provided the OID solution (sensor module and image decoder)
 * [Joachim's blog posts regarding Tiptoi](https://www.joachim-breitner.de/blog/tag/Tiptoi)
 * [Tiptoi hacking](https://blogs.fsfe.org/guido/2014/05/tiptoi-hacking-und-systemanforderungen/) by Guido Arnold
