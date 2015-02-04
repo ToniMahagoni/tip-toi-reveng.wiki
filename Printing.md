@@ -15,4 +15,10 @@ Here you can find information on how to sucessfully print OIDs along with a hard
 * HP Laserjet 1200 on Ubuntu 14.04
    * Success: using eog (Driver HP LaserJet 1200 pcl3, hpcups 3.14.3). Scale picture in printer settings to 100x100mm and set Quality to 'best'
    * Success: using gimp
+* HP Laserjet 4050 (600dpi) on Windows10, Windows7, Vista, Ubuntu 12.04, Ubuntu 14.04 
+   * Success:  Using original HP-Toner, made Problems with cheap Replacement-Toner (drivers like recognized from operating system as network printer)
+* HP Laserjet 5500DN (600dpi) on Windows10, Windows7, Vista 
+  * Success after using the HP Laserjet 5i driver (black only printer)
+  * No success at all with the detected original driver, nor HP Universal Printing PCL 6 or PCL 5 drivers
+  * still trying from Ubuntu
    
