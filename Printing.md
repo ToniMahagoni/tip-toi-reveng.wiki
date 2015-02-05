@@ -23,3 +23,6 @@ Here you can find information on how to sucessfully print OIDs along with a hard
   * still trying from Ubuntu
 * Samsung CLP-670 Series PS
   * Success: using gimp, even printing colours and the patterns in one go.
+* Epson Home XP 322 on Windows 7
+  * Success: 600 dpi OID, printed with 'extra fine' settings
+  * seems to be the first ink-jet printer with reported success
