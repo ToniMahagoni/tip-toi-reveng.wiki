@@ -1,5 +1,5 @@
 # Test mode
-Hold the volume-down button while pressing the power-on button to enter this mode.  
+Hold the volume-down button while pressing the power-on button to enter this mode. The pen must not be connected via USB!
 In this mode, pressing volume-up and volume-down switches between different testing modes:
 * Reading the recognized OID in Chinese
 * Test of the OID circuitry
