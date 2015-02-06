@@ -55,7 +55,7 @@ For some languages there are (additional) update files that are named differentl
     * Update3202_nl.upd
     * Update3202MT_nl.upd
 * for Belgium (dutch language)
-    * Update3202_nl.upd
+    * Update3202_nl.upd (same as the one from the Netherlands)
     * update encrypt normal freq.upd (which is the same as the german update.upd)
 * for Russia
     * Update3202MT_ru.upd
