@@ -14,6 +14,7 @@
 #Hardware
 * [Here](http://husmanns.ch/?page_id=7) you can see how to replace a broken speaker.
 * [How to repair a broken Tiptoi speaker](https://www.youtube.com/watch?v=LfQDjs2rB0g) (German)
+* [Tiptoi hardware description] (https://books.google.de/books?id=xr5mqyeBUrQC&pg=PA74&lpg=PA74&dq=tiptoi+firmware&source=bl&ots=_qy1jaiefQ&sig=LtA403-5b3L9GNEampoz7AfBK8I&hl=de&sa=X&ei=2fSvVI3eJMm3PKWHgIgB&ved=0CEAQ6AEwBTgU#v=onepage&q=tiptoi%20firmware&f=false) Excerpt of a book that describes some details fo the Tiptoi hardware. It states the CPU is a ARM9 cpu.
 
 #Others
 * [Ravensburger](http://www.ravensburger.de), the vendor of the Tiptoi pen and related products.
