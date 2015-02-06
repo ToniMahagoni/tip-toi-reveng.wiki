@@ -26,22 +26,22 @@ It is currently untested how strict this is and what happens when you feed an up
 
 For some languages there are (additional) update files that are named differently. Upto now these have been identified/found on the Ravensburger site:
 * for Germany
-  Update3202.upd
-  2013 update.upd
+    * Update3202.upd
+    * 2013 update.upd
 * for France
-  Update3202_fr.upd
-  Update3202MT_fr.upd
+    * Update3202_fr.upd
+    * Update3202MT_fr.upd
 * for Italy
-  Update3202_it.upd
-  Update3202MT_it.upd
+    * Update3202_it.upd
+    * Update3202MT_it.upd
 * for the Netherlands
-  Update3202MT_nl.upd
-  Update3202_nl.upd
+    * Update3202_nl.upd
+    * Update3202MT_nl.upd
 * for Belgium (dutch language)
-  Update3202_nl.upd
-  update encrypt normal freq.upd (which is the same as the german update.upd)
+    * Update3202_nl.upd
+    * update encrypt normal freq.upd (which is the same as the german update.upd)
 * for Russia
-  Update3202MT_ru.upd
+    * Update3202MT_ru.upd
 
 It is currently unknown what `MT` in some of the file names stands for. The `3202` is the short name of the main processor Chomptech ZC3202.
 
