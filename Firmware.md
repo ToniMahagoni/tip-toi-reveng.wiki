@@ -1,9 +1,25 @@
 # Test mode
 Hold the volume-down button while pressing the power-on button to enter this mode.  
-In this mode, pressing volume-up and volume-down switch between different testing modes:
+In this mode, pressing volume-up and volume-down switches between different testing modes:
 * Reading the recognized OID in Chinese
 * Test of the OID circuitry
 
+(it would be helpful if someone capable of Chinese could translate the spoken texts)
+
+In test mode you cannot change the volume or stop playback of test samples.
+
+After running the tests you'll find two dirs on the pen containing some test data (or results?):
+    3974     4096 Dez 25  2012 TestFile
+    5196  1048576 Apr 13  2010 TestFile/Test1.bin
+    5197  1048576 Apr 13  2010 TestFile/Test2.bin
+    5198  1048576 Apr 13  2010 TestFile/Test3.bin
+    5199  1048576 Apr 13  2010 TestFile/Test4.bin
+    5200  1048576 Apr 13  2010 TestFile/Test5.bin
+    5201  1048576 Apr 13  2010 TestFile/Test6.bin
+    3975     4096 Dez 25  2012 TestTone
+    5203  1964880 Jan  5  2012 TestTone/Test1KHz.wav
+
+The files in the TestFile dir are 1MB in size. Their format seem quite random and has to been understood yet. The .wav file is a sample, it seems to come from one of the gme files on the pen.
 
 # Audio formats
 Supported:  
@@ -44,4 +60,3 @@ For some languages there are (additional) update files that are named differentl
     * Update3202MT_ru.upd
 
 It is currently unknown what `MT` in some of the file names stands for. The `3202` is the short name of the main processor Chomptech ZC3202.
-
