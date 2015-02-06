@@ -44,7 +44,7 @@ It is currently untested how strict this is and what happens when you feed an up
 For some languages there are (additional) update files that are named differently. Upto now these have been identified/found on the Ravensburger site:
 * for Germany
     * Update3202.upd
-    * 2013 update.upd
+    * update.upd
 * for France
     * Update3202_fr.upd
     * Update3202MT_fr.upd
