@@ -86,4 +86,4 @@ The firmware's version seems to consist of maximum 10 characters. Current firmwa
 * for Italy: "i0010" (20140213) or "i0012MT" (20131203)
 * for Russia: "r0007MT" (20140912)
 
-Clearly the first letter corresponds to the language excpet for the German firmware. Maybe this is because Germany was the first market and they introduced that naming scheme after the introduction on the German market.
+Clearly the first letter corresponds to the language except for the German firmware. Maybe this is because Germany was the first market and they introduced that naming scheme after the introduction on the German market. The 'N' in the German firmware could refer to the Chomptech processor being called ZC3202N.
