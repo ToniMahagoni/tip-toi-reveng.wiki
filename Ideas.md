@@ -8,7 +8,7 @@ On this page we collect various ideas regarding this project.
 * Extend the calculator app for use as a low-end "barcode" cash register, eg. for small flea markets with central check-out
 * Integrate the names of your children into existing books (personalization)
 * Use Tiptoi for visually impaired and blind people ([example](https://www.youtube.com/watch?v=ePE0-U73Ajc))
-* Implement and interactive treasure hunt
+* Implement an interactive treasure hunt
 
 # Ideas for [tttool](https://github.com/entropia/tip-toi-reveng)
 * Add a command which integrates the debug output into an existing .gme file. It could be triggered by tipping 5 times on the start icon.
