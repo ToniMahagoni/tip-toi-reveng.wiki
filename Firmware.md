@@ -9,6 +9,7 @@ In this mode, pressing volume-up and volume-down switches between different test
 In test mode you cannot change the volume or stop playback of test samples.
 
 After running the tests you'll find two dirs on the pen containing some test data (or results?):
+
     3974     4096 Dez 25  2012 TestFile
     5196  1048576 Apr 13  2010 TestFile/Test1.bin
     5197  1048576 Apr 13  2010 TestFile/Test2.bin
