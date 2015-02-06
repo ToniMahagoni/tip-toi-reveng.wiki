@@ -61,3 +61,28 @@ For some languages there are (additional) update files that are named differentl
     * Update3202MT_ru.upd
 
 It is currently unknown what `MT` in some of the file names stands for. The `3202` is the short name of the main processor Chomptech ZC3202.
+
+# .tiptoi.log
+
+There's a hidden file on the pen which indicates the language of the stick. Here is the content of that file:
+
+    00000000  XX XX XX XX XX XX XX XX  ff ff ff ff ff ff ff ff  |XXXXXXXX........|
+    00000010  4e 30 30 33 38 00 00 00  00 00 ff ff ff ff ff ff  |N0038...........|
+    00000020  47 45 52 4d 41 4e 00 00  00 00 ff ff ff ff ff ff  |GERMAN..........|
+    00000030  33 32 30 32 4e 00 00 00  00 00 ff ff ff ff ff ff  |3202N...........|
+
+This file consists of four "lines":
+1 the serial number of the pen (has been replaced by XX in this example).
+2 firmware version (a string that can be found in the firmware update files as well.) 
+3 the language of the pen'S firmware
+4 the processor name
+
+If you remove the file .tiptoi.log the pen must be activated again using an activation sheet.
+
+## firmware version
+The firmware's version seems to consist of maximum 10 characters. Current firmwares do contain 5 or seven character versions. The all start with one letter followed by a for digit number, some of them have 'MT' appended to the number. Firmwares current at 2015-02-06 show these versions:
+* for Germany: "N0038" (20120419)
+* for France: "f0021" (20131120) or "f0023MT" (20131120)
+* for the Netherlands: "h0013" (20130117) or "h0013MT" (20131003)
+* for Italy: "i0010" (20140213) or "i0012MT" (20131203)
+* for Russia: "r0007MT" (20140912)
