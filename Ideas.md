@@ -17,4 +17,4 @@ On this page we collect various ideas regarding this project.
 
 # Ideas for [hardware mods](https://github.com/entropia/tip-toi-reveng/wiki/Hardware)
 * Modify battery level recognition to also work with rechargable batteries (especially Eneloop). Currently the pen shuts down very early when these batteries are used.
-* enable debugging mode (currently we do not even know if one exists)
+* Enable debugging mode (currently we do not even know if one exists)
