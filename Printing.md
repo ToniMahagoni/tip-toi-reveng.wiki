@@ -45,7 +45,7 @@ Here you can find information on how to sucessfully print OIDs along with a hard
 * Brother DCP-7030 as a network printer (CUPS)
   * Moderate Success with HQ 1200 mode (The HQ 1200 option uses resolution enhancement to achieve a 1'200dpi-like print)
   * Recognition success dropped *after* changing toner cassette
-* Xerox WorkCentre
+* Xerox WorkCentre (7xxx model)
   * Success with High Quality Print Setting (assume it's 1200 dpi)
   * Very well recognised by the pen
   * Pattern is "visible" with naked eye
