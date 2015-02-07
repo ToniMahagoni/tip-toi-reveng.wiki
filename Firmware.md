@@ -71,7 +71,7 @@ Firmware updates are done by placing .upd files on the pen. There's a file calle
     998 FRENCH Update3202_fr.upd<0x0d><0x0a>
     997 DUTCH Update3202_nl.upd<0x0d><0x0a>
 
-The first column indicates the language OID code (it is the OID that is used to initialize a new pen to use a specific language. Every new pen is delivered with an activation sheet with a printed field that contains that OID to be read (once) by the pen), the second column is the word the pen i slooking for in GME files to match the language of the pen. And the third column is - obviously - the name of the corresponding update file for that language. 
+The first column indicates the language OID code (it is the OID that is used to initialize a new pen to use a specific language. Every new pen is delivered with an activation sheet with a printed field that contains that OID to be read (once) by the pen), the second column is the word the pen is looking for in GME files to match the language of the pen. And the third column is - obviously - the name of the corresponding update file for that language. 
 
 It is currently untested how strict this is and what happens when you feed an update file of a different language to your pen. 
 
@@ -94,7 +94,7 @@ For some languages there are (additional) update files that are named differentl
 * for Russia
     * Update3202MT_ru.upd
 
-It is currently unknown what `MT` in some of the file names stands for (maybe there are different hardware revisions that need a slightly different firmware). The `3202` is the short name of the main processor Chomptech ZC3202.
+It is currently unknown what `MT` in some of the file names stands for (maybe there are different hardware revisions that need a slightly different firmware). The `3202` is the short name of the main processor Chomptech ZC3202N.
 
 # .tiptoi.log
 There's a hidden file on the pen which indicates the language of the stick. Here is the content of that file:
@@ -113,7 +113,7 @@ This file consists of four "lines":
 If you remove the file .tiptoi.log the pen must be activated again using an activation sheet.
 
 ## firmware version
-The firmware's version seems to consist of maximum 10 characters. Current firmwares have five or seven character versions. The all start with one letter followed by a four digit number, some of them have 'MT' appended to the number. Firmwares current at 2015-02-06 show these versions:
+The firmware version seems to consist of maximum 10 characters. Current firmwares have five or seven character versions. The all start with one letter followed by a four digit number, some of them have 'MT' appended to the number. Firmwares current at 2015-02-06 show these versions:
 * for Germany: "N0038" (20120419)
 * for France: "f0021" (20131120) or "f0023MT" (20131120)
 * for the Netherlands: "h0013" (20130117) or "h0013MT" (20131003)
