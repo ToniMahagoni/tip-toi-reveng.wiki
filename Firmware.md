@@ -64,7 +64,7 @@ Not supported:
 AAC/MP4
 
 # Firmware updates
-Firmware updates are done by placing .upd files on the pen. There's a file called `LanguageInfo.txt` on the pen which is supposed to define the names of the update files that the pen is looking for. The file contains a list like this:
+Firmware updates are done by placing .upd files on the pen. There's a file called `LanguageInfo.txt` or `LanguageInfoMT.txt` (depending on the running firmware) on the pen which is supposed to define the names of the update files that the pen is looking for. The file contains a list like this:
 
     3
     999 GERMAN Update3202.upd
