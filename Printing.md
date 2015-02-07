@@ -42,3 +42,10 @@ Here you can find information on how to sucessfully print OIDs along with a hard
 * Epson Home XP 322 on Windows 7
   * Success: 600 dpi OID, printed with 'extra fine' settings
   * seems to be the first ink-jet printer with reported success
+* Brother DCP-7030 as a network printer (CUPS)
+  * Moderate Success with HQ 1200 mode (The HQ 1200 option uses resolution enhancement to achieve a 1'200dpi-like print)
+  * Recognition success dropped *after* changing toner cassette
+* Xerox WorkCentre
+  * Success with High Quality Print Setting (assume it's 1200 dpi)
+  * Very well recognised by the pen
+  * Pattern is "visible" with naked eye
