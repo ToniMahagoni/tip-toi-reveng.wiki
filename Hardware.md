@@ -19,7 +19,7 @@ Via 1: 3.4 V when powered on; very slowly discharging from about 300 mV after po
 Via 2: 3.4 V spikes of 7.6 ms in 1.0 s period; 900 ms high after power-on  
 Via 3: I²C data to EEPROM (SDA)  
 Via 4: I²C clock to EEPROM (SCL)   
-Via 5: constant low  
+Via 5: GND
 Via 6: 2.0 V when powered on  
 Via 7: 3.4 V when powered on  
 
