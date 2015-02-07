@@ -8,7 +8,7 @@ In this mode, pressing volume-up and volume-down switches between different test
 
 In test mode you cannot change the volume or stop playback of test samples.
 
-After running the tests you'll find two dirs on the pen containing some test data (or results?):
+New pens contain two dirs containing some test data (or results?):
 
     3974     4096 Dez 25  2012 TestFile
     5196  1048576 Apr 13  2010 TestFile/Test1.bin
@@ -20,7 +20,22 @@ After running the tests you'll find two dirs on the pen containing some test dat
     3975     4096 Dez 25  2012 TestTone
     5203  1964880 Jan  5  2012 TestTone/Test1KHz.wav
 
-The files in the TestFile dir are 1MB in size. Their format seem quite random and has to been understood yet. The .wav file is a sample, it seems to come from one of the gme files on the pen.
+The files in the TestFile dir are 1MB in size. Their format seems quite random and has to been understood yet. The .wav file is a sample, it seems to come from one of the gme files on the pen.
+
+Another file belonging to test mode is `Prodtest.txt`. It will be recreated everytime the test is run. It starts with the byte 0x01 followed by one or more lines with the test results. Every line always ends in 0x0d 0x0a (Carriage Return and Linefeed). It normally looks contains one line only:
+
+    The Program File's checksum=0X62fa5e0
+
+If you remove the TestFiles directory some additional lines appear:
+
+    The Program File's checksum=0X62fa5e0
+    The Test1.bin File is not exist!
+    The Test2.bin File is not exist!
+    The Test3.bin File is not exist!
+    The Test4.bin File is not exist!
+    The Test5.bin File is not exist!
+    The Test6.bin File is not exist!
+
 
 # Audio formats
 Supported:  
