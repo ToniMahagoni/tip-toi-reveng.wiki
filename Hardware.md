@@ -107,6 +107,8 @@ The pen shows up with this data when plugged into a Linux PC:
 
 ![right part of PCB](https://cloud.githubusercontent.com/assets/6303021/5909970/b113b6fc-a5b5-11e4-8fbd-47c433c06f64.jpg)
 
+![back side of PCB](https://cloud.githubusercontent.com/assets/6303021/6091853/051aae6e-aec0-11e4-95d3-6fd14e4cb3ee.jpg)
+
 # First generation
 (as found in Tiptoi pen sold in 2010 in Germany)
 That model is labeled "Tiptoi, 2010.3.26, 1391A4".
