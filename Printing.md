@@ -15,7 +15,7 @@ Here you can find information on how to sucessfully print OIDs along with a hard
 ### 
     #!/bin/bash
     # Usage: ./double-oid.sh oid-<nn>.png
-    # -> produces oit-<nn>-composite.png
+    # -> produces oid-<nn>-composite.png
     while [ $# -gt 0 ];do
        FILE=$1
        OUTPUT=${FILE%.*}"-composite.png"
