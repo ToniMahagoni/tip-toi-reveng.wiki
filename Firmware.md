@@ -1,8 +1,10 @@
 # Test mode
 Hold the volume-down button while pressing the power-on button to enter this mode. The pen must not be connected via USB!
 In this mode, pressing volume-up and volume-down switches between different testing modes:
-* Reading the recognized OID in Chinese
-* Test of the OID circuitry
+* reading the recognized OID in Chinese
+* test of the OID circuitry
+* play test tone
+* perform checksumming on some parts of the firmware and some testfiles
 
 (it would be helpful if someone capable of Chinese could translate the spoken texts)
 
@@ -10,19 +12,17 @@ In test mode you cannot change the volume or stop playback of test samples.
 
 New pens contain two dirs containing some test data (or results?):
 
-    3974     4096 Dez 25  2012 TestFile
     5196  1048576 Apr 13  2010 TestFile/Test1.bin
     5197  1048576 Apr 13  2010 TestFile/Test2.bin
     5198  1048576 Apr 13  2010 TestFile/Test3.bin
     5199  1048576 Apr 13  2010 TestFile/Test4.bin
     5200  1048576 Apr 13  2010 TestFile/Test5.bin
     5201  1048576 Apr 13  2010 TestFile/Test6.bin
-    3975     4096 Dez 25  2012 TestTone
     5203  1964880 Jan  5  2012 TestTone/Test1KHz.wav
 
-The files in the TestFile dir are 1MB in size. Their format seems quite random and has to been understood yet. The .wav file is a sample, it seems to come from one of the gme files on the pen.
+The files in the `TestFile` dir are 1MB in size. Their format is probably random data but their checksum seems to be contained in the firmware (see below). The `.wav` file is a test tone sample. If you remove those files they will be gone forever so better backup them. Who knows what they'll be good for in future?
 
-Another file belonging to test mode is `Prodtest.txt`. It will be recreated everytime the test is run. It starts with the byte 0x01 followed by one or more lines with the test results. Every line always ends in 0x0d 0x0a (Carriage Return and Linefeed). It normally looks contains one line only:
+When the tests are run the pen is unresponsive for some time (it even cannot be powered off). Just wait some time and it will come back to normal. The test results will be written in to a file called `Prodtest.txt`. It will be recreated everytime the test is run. It starts with the byte 0x01 followed by one or more lines with the test results. Every line always ends in 0x0d 0x0a (Carriage Return and Linefeed). Content after the first byte:
 
     The Program File's checksum=0X62fa5e0
     The Test1.bin File's checksum=0X51df7b1,checksum right!
@@ -32,7 +32,7 @@ Another file belonging to test mode is `Prodtest.txt`. It will be recreated ever
     The Test5.bin File's checksum=0X5447108,checksum right!
     The Test6.bin File's checksum=0X52c1349,checksum right!
 
-If you remove the TestFiles directory it changes to:
+If you remove the `TestFile` directory it changes to:
 
     The Program File's checksum=0X62fa5e0
     The Test1.bin File is not exist!
@@ -42,6 +42,19 @@ If you remove the TestFiles directory it changes to:
     The Test5.bin File is not exist!
     The Test6.bin File is not exist!
 
+And if you modify one of the files in the `TestFile` directory the pen detects that:
+
+    The Program File's checksum=0X62fa5e0
+    The Test1.bin File's checksum=0X51df60f,checksum wrong!
+    The Test2.bin File's checksum=0X57f5ac9,checksum right!
+    The Test3.bin File's checksum=0X5aade57,checksum right!
+    The Test4.bin File's checksum=0X51b659a,checksum right!
+    The Test5.bin File's checksum=0X5447108,checksum right!
+    The Test6.bin File's checksum=0X52c1349,checksum right!
+
+(the first byte of the file remains at 0x01)
+
+So obviously the checksums of the testfiles are contained in the firmware.
 
 # Audio formats
 Supported:  
