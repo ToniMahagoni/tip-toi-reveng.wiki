@@ -22,35 +22,35 @@ New pens contain two dirs containing some test data (or results?):
 
 The files in the `TestFile` dir are 1MB in size. Their format is probably random data but their checksum seems to be contained in the firmware (see below). The `.wav` file is a test tone sample. If you remove those files they will be gone forever so better backup them. Who knows what they'll be good for in future?
 
-When the tests are run the pen is unresponsive for some time (it even cannot be powered off). Just wait some time and it will come back to normal. The test results will be written in to a file called `Prodtest.txt`. It will be recreated everytime the test is run. It starts with the byte 0x01 followed by one or more lines with the test results. Every line always ends in 0x0d 0x0a (Carriage Return and Linefeed). Content after the first byte:
+When the tests are run the pen is unresponsive for some time (it even cannot be powered off). Just wait some time and it will come back to normal. The test results will be written in to a file called `Prodtest.txt`. It will be recreated everytime the test is run. It starts with the byte 0x01 followed by one or more lines with the test results. Every line always ends in 0x0d 0x0a (Carriage Return and Linefeed). Content:
 
-    The Program File's checksum=0X62fa5e0
-    The Test1.bin File's checksum=0X51df7b1,checksum right!
-    The Test2.bin File's checksum=0X57f5ac9,checksum right!
-    The Test3.bin File's checksum=0X5aade57,checksum right!
-    The Test4.bin File's checksum=0X51b659a,checksum right!
-    The Test5.bin File's checksum=0X5447108,checksum right!
-    The Test6.bin File's checksum=0X52c1349,checksum right!
+    <0x01>The Program File's checksum=0X62fa5e0<0x0d><0x0a>
+    The Test1.bin File's checksum=0X51df7b1,checksum right!<0x0d><0x0a>
+    The Test2.bin File's checksum=0X57f5ac9,checksum right!<0x0d><0x0a>
+    The Test3.bin File's checksum=0X5aade57,checksum right!<0x0d><0x0a>
+    The Test4.bin File's checksum=0X51b659a,checksum right!<0x0d><0x0a>
+    The Test5.bin File's checksum=0X5447108,checksum right!<0x0d><0x0a>
+    The Test6.bin File's checksum=0X52c1349,checksum right!<0x0d><0x0a>
 
 If you remove the `TestFile` directory it changes to:
 
-    The Program File's checksum=0X62fa5e0
-    The Test1.bin File is not exist!
-    The Test2.bin File is not exist!
-    The Test3.bin File is not exist!
-    The Test4.bin File is not exist!
-    The Test5.bin File is not exist!
-    The Test6.bin File is not exist!
+    <0x01>The Program File's checksum=0X62fa5e0<0x0d><0x0a>
+    The Test1.bin File is not exist!<0x0d><0x0a>
+    The Test2.bin File is not exist!<0x0d><0x0a>
+    The Test3.bin File is not exist!<0x0d><0x0a>
+    The Test4.bin File is not exist!<0x0d><0x0a>
+    The Test5.bin File is not exist!<0x0d><0x0a>
+    The Test6.bin File is not exist!<0x0d><0x0a>
 
 And if you modify one of the files in the `TestFile` directory the pen detects that:
 
-    The Program File's checksum=0X62fa5e0
-    The Test1.bin File's checksum=0X51df60f,checksum wrong!
-    The Test2.bin File's checksum=0X57f5ac9,checksum right!
-    The Test3.bin File's checksum=0X5aade57,checksum right!
-    The Test4.bin File's checksum=0X51b659a,checksum right!
-    The Test5.bin File's checksum=0X5447108,checksum right!
-    The Test6.bin File's checksum=0X52c1349,checksum right!
+    <0x01>The Program File's checksum=0X62fa5e0<0x0d><0x0a>
+    The Test1.bin File's checksum=0X51df60f,checksum wrong!<0x0d><0x0a>
+    The Test2.bin File's checksum=0X57f5ac9,checksum right!<0x0d><0x0a>
+    The Test3.bin File's checksum=0X5aade57,checksum right!<0x0d><0x0a>
+    The Test4.bin File's checksum=0X51b659a,checksum right!<0x0d><0x0a>
+    The Test5.bin File's checksum=0X5447108,checksum right!<0x0d><0x0a>
+    The Test6.bin File's checksum=0X52c1349,checksum right!<0x0d><0x0a>
 
 (the first byte of the file remains at 0x01)
 
@@ -66,10 +66,10 @@ AAC/MP4
 # Firmware updates
 Firmware updates are done by placing .upd files on the pen. There's a file called `LanguageInfo.txt` or `LanguageInfoMT.txt` (depending on the running firmware) on the pen which is supposed to define the names of the update files that the pen is looking for. The file contains a list like this:
 
-    3
-    999 GERMAN Update3202.upd
-    998 FRENCH Update3202_fr.upd
-    997 DUTCH Update3202_nl.upd
+    3<0x0d><0x0a>
+    999 GERMAN Update3202.upd<0x0d><0x0a>
+    998 FRENCH Update3202_fr.upd<0x0d><0x0a>
+    997 DUTCH Update3202_nl.upd<0x0d><0x0a>
 
 The first column indicates the language OID code (it is the OID that is used to initialize a new pen to use a specific language. Every new pen is delivered with an activation sheet with a printed field that contains that OID to be read (once) by the pen), the second column is the word the pen i slooking for in GME files to match the language of the pen. And the third column is - obviously - the name of the corresponding update file for that language. 
 
