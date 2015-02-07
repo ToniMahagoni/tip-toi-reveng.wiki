@@ -6,7 +6,6 @@ Chomptech ZC3202N (in version sold in 2010: ZC3201)
 64-pin LQFP, most probably an ASSP provided by Anyka  
 (based on AK10XXL with ARM926EJ-S, 200 MHz, no JTAG)  
 <http://www.anyka.com/mcu>  
-_It should be possible (to be confirmed!) to start up the pen in a dedicated firmware programming mode by preventing it to read data from flash memory._
 
 ## OID 1.5 image decoder
 Sonix SN9P601FG-301  
@@ -55,7 +54,7 @@ NAND 16 Gbit (2 Gbit x 8)
 Hynix HY27UF084G2B  
 NAND 4 Gbit (512 Mbit x 8))  
 <http://www.farnell.com/datasheets/1641691.pdf>  
-_The Chip Enable signal of the flash (pin 9) seems to be driven by general purpose I/O pin 13 (GPIO13 = pin 59) of the main controller. This control signal is accessible on a dedicated test pad on the back side of the PCB._
+The Chip Enable signal of the flash (pin 9) seems to be driven by general purpose I/O pin 13 (GPIO13 = pin 59) of the main controller. This control signal is accessible on a dedicated test pad on the back side of the PCB. If it's kept high, no reading from Flash is possible.
 
 ## EEPROM
 Shanghai Fudan Microelectronics FM24C02B  
