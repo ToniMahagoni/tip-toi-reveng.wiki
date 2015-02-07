@@ -25,8 +25,14 @@ The files in the TestFile dir are 1MB in size. Their format seems quite random a
 Another file belonging to test mode is `Prodtest.txt`. It will be recreated everytime the test is run. It starts with the byte 0x01 followed by one or more lines with the test results. Every line always ends in 0x0d 0x0a (Carriage Return and Linefeed). It normally looks contains one line only:
 
     The Program File's checksum=0X62fa5e0
+    The Test1.bin File's checksum=0X51df7b1,checksum right!
+    The Test2.bin File's checksum=0X57f5ac9,checksum right!
+    The Test3.bin File's checksum=0X5aade57,checksum right!
+    The Test4.bin File's checksum=0X51b659a,checksum right!
+    The Test5.bin File's checksum=0X5447108,checksum right!
+    The Test6.bin File's checksum=0X52c1349,checksum right!
 
-If you remove the TestFiles directory some additional lines appear:
+If you remove the TestFiles directory it changes to:
 
     The Program File's checksum=0X62fa5e0
     The Test1.bin File is not exist!
