@@ -10,6 +10,18 @@ Here you can find information on how to sucessfully print OIDs along with a hard
 * print background and OIDs in two passes, first the background, then the OIDs
 * try bigger dots in your OID graphics
 * avoid any zooming
+* try doubling OID dot size for 600dpi by overlay 3 further layers of the OID each shifted by one pixel (one layer right, one down, and one down+right). Here's a small shell script for achieving this using ImageMagick (by Sven Scholz) (save as double-oid.sh):
+
+    #!/bin/bash
+    # Usage: ./double-oid.sh oid-<nn>.png
+    # -> produces oit-<nn>-composite.png
+    while [ $# -gt 0 ];do
+      FILE=$1
+      OUTPUT=${FILE%.*}"-composite.png"
+      echo $FILE: $OUTPUT
+      convert $FILE $FILE -geometry +1+0 -composite $FILE -geometry +1+1 -composite $FILE -geometry +0+1 -composite $OUTPUT
+      shift
+    done
 
 # Success stories
 * HP Laserjet 1200 on Ubuntu 14.04
