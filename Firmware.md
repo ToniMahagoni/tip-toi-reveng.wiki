@@ -123,7 +123,7 @@ The pen shows up with this data when plugged into a Linux PC and can be used jus
 
 # USB Storage Boot Mode (firmware flashing)
 This mode _should_ (to be confirmed) allow to write a new firmware by the Anyka Burn Tool.  
-It's triggered by connecting GPIO13 for example via a 1 kOhm resistor to ground during start-up. This can be easily done by connecting the pads in the marked area via a 1 kOhm resistor. A direct connection may work too but this has not been tested yet.
+It's triggered by connecting GPIO13 for example via a 1 kOhm resistor to ground during start-up. This can be easily done by connecting the pads in the marked area via a 1 kOhm resistor. A direct connection may work too but this has not been tested yet.  
 To be confirmed: As these two pads are aligned with the two small holes in the battery compartment, it's not even necessary to open the pen to open the USB storage boot mode!
 
 ![](https://cloud.githubusercontent.com/assets/6303021/6094671/a39409c2-af34-11e4-8dc1-a68e617538de.jpg)  
