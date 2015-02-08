@@ -96,6 +96,18 @@ For some languages there are (additional) update files that are named differentl
 
 It is currently unknown what `MT` in some of the file names stands for (maybe there are different hardware revisions that need a slightly different firmware). The `3202` is the short name of the main processor Chomptech ZC3202N.
 
+# Storage Boot Mode
+This mode _should_ (to be confirmed) allow to write a new firmware by the Anyka Burn Tool.  
+It's triggered by connecting GPIO13 for example via a 1 kOhm resistor to ground during start-up. This can be easily done by connecting the pads in the marked area via a 1 kOhm resistor. A direct connection may work too but this has not been tested yet.
+
+![](https://cloud.githubusercontent.com/assets/6303021/6094671/a39409c2-af34-11e4-8dc1-a68e617538de.jpg)  
+
+After this, the pen is recognized by the computer like this:  
+
+![](https://cloud.githubusercontent.com/assets/6303021/6094668/8e8628c6-af34-11e4-8e17-63ef2af71007.gif)  
+
+The Storage Boot Mode can be left by restarting the pen.  
+
 # .tiptoi.log
 There's a hidden file on the pen which indicates the language of the stick. Here is the content of that file:
 
