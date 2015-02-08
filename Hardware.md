@@ -54,7 +54,7 @@ NAND 16 Gbit (2 Gbit x 8)
 Hynix HY27UF084G2B  
 NAND 4 Gbit (512 Mbit x 8))  
 <http://www.farnell.com/datasheets/1641691.pdf>  
-The Chip Enable signal of the flash (pin 9) seems to be driven by general purpose I/O pin 13 (GPIO13 = pin 59) of the main controller. This control signal is accessible on a dedicated test pad on the back side of the PCB. If it's kept high, no reading from Flash is possible.
+The Chip Enable signal of the flash (pin 9) seems to be driven by general purpose I/O pin 13 (GPIO13 = pin 59) of the main controller. This control signal is accessible on a dedicated test pad on the back side of the PCB. Pinning to "high" prevents that the flash is read.
 
 ## EEPROM
 Shanghai Fudan Microelectronics FM24C02B  
