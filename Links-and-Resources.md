@@ -23,6 +23,7 @@
     * [Educational products](http://www.zc-kidology.com)
 * [Anyka](http://www.anyka.com), the company that provided the main processor, crypto IC and [development platform](http://www.anyka.com/en/productInfo.aspx?id=102)
    * [Code repo for Anyka AK10XXL processors](https://github.com/jinlan100130/BTPhone/tree/master/lib_code/Driverlib_SnowbirdC/arch/ak10xxL)
+   * [A Linux kernel source repo for Anyka AK98XX cpus](https://github.com/stevezuo/ak98_kernel) It seems to cover more than one Anyka chip family
    * [A video](https://www.youtube.com/watch?v=SOUAX99RO6g) showing how to update the firmware by the program "Burntool". 
 * [Sonix](http://www.sonix.com.tw), the company that provided the OID solution (sensor module and image decoder)
 * [Joachim's blog posts regarding Tiptoi](https://www.joachim-breitner.de/blog/tag/Tiptoi)
