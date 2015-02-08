@@ -96,7 +96,32 @@ For some languages there are (additional) update files that are named differentl
 
 It is currently unknown what `MT` in some of the file names stands for (maybe there are different hardware revisions that need a slightly different firmware). The `3202` is the short name of the main processor Chomptech ZC3202N.
 
-# Storage Boot Mode
+#USB Mass Storage Mode (standard)
+The pen shows up with this data when plugged into a Linux PC and can be used just like an external USB stick:
+
+    usb 2-1: new high-speed USB device number 12 using ehci-pci
+    usb 2-1: New USB device found, idVendor=2546, idProduct=e301
+    usb 2-1: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+    usb 2-1: Product: tiptoi
+    usb 2-1: Manufacturer: tiptoi
+    usb 2-1: SerialNumber: USB 2.0
+    usb-storage 2-1:1.0: USB Mass Storage device detected
+    scsi12 : usb-storage 2-1:1.0
+    scsi 12:0:0:0: Direct-Access     Tiptoi   ZC3202N          V1.0 PQ: 0 ANSI: 2
+    sd 12:0:0:0: Attached scsi generic sg3 type 0
+    sd 12:0:0:0: [sdd] 3608576 512-byte logical blocks: (1.84 GB/1.72 GiB)
+    sd 12:0:0:0: [sdd] Write Protect is off
+    sd 12:0:0:0: [sdd] Mode Sense: 0b 00 00 08
+    sd 12:0:0:0: [sdd] No Caching mode page found
+    sd 12:0:0:0: [sdd] Assuming drive cache: write through
+    sd 12:0:0:0: [sdd] No Caching mode page found
+    sd 12:0:0:0: [sdd] Assuming drive cache: write through
+    sdd:
+    sd 12:0:0:0: [sdd] No Caching mode page found
+    sd 12:0:0:0: [sdd] Assuming drive cache: write through
+    sd 12:0:0:0: [sdd] Attached SCSI removable disk
+
+# USB Storage Boot Mode (firmware flashing)
 This mode _should_ (to be confirmed) allow to write a new firmware by the Anyka Burn Tool.  
 It's triggered by connecting GPIO13 for example via a 1 kOhm resistor to ground during start-up. This can be easily done by connecting the pads in the marked area via a 1 kOhm resistor. A direct connection may work too but this has not been tested yet.
 
@@ -108,7 +133,7 @@ After this, the pen is recognized by the computer like this:
 
 The Storage Boot Mode can be left by restarting the pen.  
 
-# .tiptoi.log
+# tiptoi.log
 There's a hidden file on the pen which indicates the language of the stick. Here is the content of that file:
 
     00000000  XX XX XX XX XX XX XX XX  ff ff ff ff ff ff ff ff  |XXXXXXXX........|
