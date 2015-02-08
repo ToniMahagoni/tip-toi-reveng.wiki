@@ -71,33 +71,7 @@ The first 48 bytes of the EEPROM content are read once about 2 s after power-on 
 
 ## Power button LED
 36-ms flashes with a period of 10.34 s  
-![LED flashing](https://cloud.githubusercontent.com/assets/6303021/5910182/ac68188a-a5b7-11e4-8090-0da07a4374b9.png)  
 (measured at the via next to the green cable on the switch PCB)
-
-##USB
-The pen shows up with this data when plugged into a Linux PC:
-
-    usb 2-1: new high-speed USB device number 12 using ehci-pci
-    usb 2-1: New USB device found, idVendor=2546, idProduct=e301
-    usb 2-1: New USB device strings: Mfr=1, Product=2, SerialNumber=3
-    usb 2-1: Product: tiptoi
-    usb 2-1: Manufacturer: tiptoi
-    usb 2-1: SerialNumber: USB 2.0
-    usb-storage 2-1:1.0: USB Mass Storage device detected
-    scsi12 : usb-storage 2-1:1.0
-    scsi 12:0:0:0: Direct-Access     Tiptoi   ZC3202N          V1.0 PQ: 0 ANSI: 2
-    sd 12:0:0:0: Attached scsi generic sg3 type 0
-    sd 12:0:0:0: [sdd] 3608576 512-byte logical blocks: (1.84 GB/1.72 GiB)
-    sd 12:0:0:0: [sdd] Write Protect is off
-    sd 12:0:0:0: [sdd] Mode Sense: 0b 00 00 08
-    sd 12:0:0:0: [sdd] No Caching mode page found
-    sd 12:0:0:0: [sdd] Assuming drive cache: write through
-    sd 12:0:0:0: [sdd] No Caching mode page found
-    sd 12:0:0:0: [sdd] Assuming drive cache: write through
-    sdd:
-    sd 12:0:0:0: [sdd] No Caching mode page found
-    sd 12:0:0:0: [sdd] Assuming drive cache: write through
-    sd 12:0:0:0: [sdd] Attached SCSI removable disk
 
 ***
 
@@ -109,7 +83,6 @@ The pen shows up with this data when plugged into a Linux PC:
 ![right part of PCB](https://cloud.githubusercontent.com/assets/6303021/5909970/b113b6fc-a5b5-11e4-8fbd-47c433c06f64.jpg)
 
 ![back side of PCB](https://cloud.githubusercontent.com/assets/6303021/6091853/051aae6e-aec0-11e4-95d3-6fd14e4cb3ee.jpg)
-
 
 ***
 
