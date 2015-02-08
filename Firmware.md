@@ -132,7 +132,16 @@ After this, the pen is recognized by the computer like this:
 
 ![](https://cloud.githubusercontent.com/assets/6303021/6094668/8e8628c6-af34-11e4-8e17-63ef2af71007.gif)  
 
-In this mode, the pen has PID 038D and VID 04D6. The mode can be left by restarting the pen.  
+In this mode, the pen has PID 038D and VID 04D6. Upon start-up, the string " Snowbird2_Massboot>" and some not yet decoded bytes are sent via UART protocol on GPIO13.  
+
+The mode can be left by restarting the pen.  
+
+The steps:
+1. Wait a few seconds after the last shut-down  
+2. Connect the pen via USB to the PC  
+3. Bridge GPIO13 and GND with a 1 kOhm resistor  
+4. Switch the pen on and remove the resistor quickly  
+5. Now the pen should be in the USB Mass Storage Mode and the PC announce that a new device was found  
 
 # tiptoi.log
 There's a hidden file on the pen which indicates the language of the stick. Here is the content of that file:
