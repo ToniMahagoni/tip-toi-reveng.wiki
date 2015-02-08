@@ -3,9 +3,8 @@
 
 ## Main controller
 Chomptech ZC3202N (in version sold in 2010: ZC3201)  
-64-pin LQFP, most probably an ASSP provided by Anyka  
-(based on AK10XXL with ARM926EJ-S, 200 MHz, no JTAG)  
-<http://www.anyka.com/mcu>  
+64-pin LQFP, most probably an SoC provided by Anyka based on AK11XX with ARM926EJ-S core    
+<http://www.anyka.com/en/productInfo.aspx?id=77>  
 
 ## OID 1.5 image decoder
 Sonix SN9P601FG-301  
