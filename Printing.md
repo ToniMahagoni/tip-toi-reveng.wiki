@@ -37,6 +37,8 @@ Here you can find information on how to sucessfully print OIDs along with a hard
   * Success after using the HP Laserjet 5i driver (black only printer)
   * No success at all with the detected original driver, nor HP Universal Printing PCL 6 or PCL 5 drivers
   * still trying from Ubuntu
+* HP Laserjet 5000N (600dpi) on Linux Ubuntu 14.04
+  * No success when trying with various different settings, PDF printing, Gimp Gutenprint, ...
 * Samsung CLP-670 Series PS
   * Success: using gimp, even printing colours and the patterns in one go.
 * Epson Home XP 322 on Windows 7
