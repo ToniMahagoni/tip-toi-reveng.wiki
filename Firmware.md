@@ -42,10 +42,11 @@ There's a hidden file on the pen which indicates the language of the stick. Here
     00000030  33 32 30 32 4e 00 00 00  00 00 ff ff ff ff ff ff  |3202N...........|
 
 This file consists of four "lines":
-1 the serial number of the pen (has been replaced by XX in this example).
-2 firmware version (a string that can be found in the firmware update files as well.) 
-3 the language of the pen's firmware
-4 the processor name
+
+* the serial number of the pen (has been replaced by XX in this example).
+* firmware version (a string that can be found in the firmware update files as well.) 
+* the language of the pen's firmware
+* the processor name
 
 If you remove the file .tiptoi.log the pen must be activated again using an activation sheet.
 
@@ -61,11 +62,10 @@ Clearly the first letter corresponds to the language except for the German firmw
 
 # Modes
 The pen can run in several modes:
-
-1 normal operation mode
-2 test mode (perform some tests)
-3 usb mass storage mode (read/write files from/to the pen)
-4 usb storage boot mode (flash firmware)
+* normal operation mode
+* test mode (perform some tests)
+* usb mass storage mode (read/write files from/to the pen)
+* usb storage boot mode (flash firmware)
 
 ## Test mode
 Hold the volume-down button while pressing the power-on button to enter this mode. The pen must not be connected via USB!
