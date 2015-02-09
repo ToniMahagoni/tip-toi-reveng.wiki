@@ -1,67 +1,3 @@
-# Test mode
-Hold the volume-down button while pressing the power-on button to enter this mode. The pen must not be connected via USB!
-In this mode, pressing volume-up and volume-down switches between different testing modes:
-* reading the recognized OID in Chinese
-* test of the OID circuitry
-* play test tone
-* perform checksumming on some parts of the firmware and some testfiles
-
-(it would be helpful if someone capable of Chinese could translate the spoken texts)
-
-In test mode you cannot change the volume or stop playback of test samples.
-
-New pens contain two dirs containing some test data (or results?):
-
-    5196  1048576 Apr 13  2010 TestFile/Test1.bin
-    5197  1048576 Apr 13  2010 TestFile/Test2.bin
-    5198  1048576 Apr 13  2010 TestFile/Test3.bin
-    5199  1048576 Apr 13  2010 TestFile/Test4.bin
-    5200  1048576 Apr 13  2010 TestFile/Test5.bin
-    5201  1048576 Apr 13  2010 TestFile/Test6.bin
-    5203  1964880 Jan  5  2012 TestTone/Test1KHz.wav
-
-The files in the `TestFile` dir are 1MB in size. Their format is probably random data but their checksum seems to be contained in the firmware (see below). The `.wav` file is a test tone sample. If you remove those files they will be gone forever so better backup them. Who knows what they'll be good for in future?
-
-When the tests are run the pen is unresponsive for some time (it even cannot be powered off). Just wait some time and it will come back to normal. The test results will be written in to a file called `Prodtest.txt`. It will be recreated everytime the test is run. It starts with the byte 0x01 followed by one or more lines with the test results. Every line always ends in 0x0d 0x0a (Carriage Return and Linefeed). Content:
-
-    <0x01>The Program File's checksum=0X62fa5e0<0x0d><0x0a>
-    The Test1.bin File's checksum=0X51df7b1,checksum right!<0x0d><0x0a>
-    The Test2.bin File's checksum=0X57f5ac9,checksum right!<0x0d><0x0a>
-    The Test3.bin File's checksum=0X5aade57,checksum right!<0x0d><0x0a>
-    The Test4.bin File's checksum=0X51b659a,checksum right!<0x0d><0x0a>
-    The Test5.bin File's checksum=0X5447108,checksum right!<0x0d><0x0a>
-    The Test6.bin File's checksum=0X52c1349,checksum right!<0x0d><0x0a>
-
-If you remove the `TestFile` directory it changes to:
-
-    <0x01>The Program File's checksum=0X62fa5e0<0x0d><0x0a>
-    The Test1.bin File is not exist!<0x0d><0x0a>
-    The Test2.bin File is not exist!<0x0d><0x0a>
-    The Test3.bin File is not exist!<0x0d><0x0a>
-    The Test4.bin File is not exist!<0x0d><0x0a>
-    The Test5.bin File is not exist!<0x0d><0x0a>
-    The Test6.bin File is not exist!<0x0d><0x0a>
-
-And if you modify one of the files in the `TestFile` directory the pen detects that:
-
-    <0x01>The Program File's checksum=0X62fa5e0<0x0d><0x0a>
-    The Test1.bin File's checksum=0X51df60f,checksum wrong!<0x0d><0x0a>
-    The Test2.bin File's checksum=0X57f5ac9,checksum right!<0x0d><0x0a>
-    The Test3.bin File's checksum=0X5aade57,checksum right!<0x0d><0x0a>
-    The Test4.bin File's checksum=0X51b659a,checksum right!<0x0d><0x0a>
-    The Test5.bin File's checksum=0X5447108,checksum right!<0x0d><0x0a>
-    The Test6.bin File's checksum=0X52c1349,checksum right!<0x0d><0x0a>
-
-(the first byte of the file remains at 0x01)
-
-So obviously the checksums of the testfiles are contained in the firmware.
-
-# Audio formats
-Supported:  
-OGG, MP3  (with a stereo sound quality at the headphone jack comparable to an MP3 player!)  
-
-Not supported:  
-AAC/MP4
 
 # Firmware updates
 Firmware updates are done by placing .upd files on the pen. There's a file called `LanguageInfo.txt` or `LanguageInfoMT.txt` (depending on the running firmware) on the pen which is supposed to define the names of the update files that the pen is looking for. The file contains a list like this:
@@ -123,7 +59,80 @@ The firmware version seems to consist of maximum 10 characters. Current firmware
 
 Clearly the first letter corresponds to the language except for the German firmware. Maybe this is because Germany was the first market and they introduced that naming scheme after the introduction on the German market. The 'N' in the German firmware could refer to the Chomptech processor being called ZC3202N.
 
-#USB Mass Storage Mode (standard)
+# Modes
+Then pen can run in several modes:
+1. normal operation mode
+2. test mode (perform some tests)
+3. usb mass storage mode (read/write files from/to the pen)
+4. usb storage boot mode (flash firmware)
+
+## Test mode
+Hold the volume-down button while pressing the power-on button to enter this mode. The pen must not be connected via USB!
+In this mode, pressing volume-up and volume-down switches between different testing modes:
+* reading the recognized OID in Chinese
+* test of the OID circuitry
+* play test tone
+* perform checksumming on some parts of the firmware and some testfiles
+
+(it would be helpful if someone capable of Chinese could translate the spoken texts)
+
+In test mode you cannot change the volume or stop playback of test samples.
+
+New pens contain two dirs containing some test data (or results?):
+
+    5196  1048576 Apr 13  2010 TestFile/Test1.bin
+    5197  1048576 Apr 13  2010 TestFile/Test2.bin
+    5198  1048576 Apr 13  2010 TestFile/Test3.bin
+    5199  1048576 Apr 13  2010 TestFile/Test4.bin
+    5200  1048576 Apr 13  2010 TestFile/Test5.bin
+    5201  1048576 Apr 13  2010 TestFile/Test6.bin
+    5203  1964880 Jan  5  2012 TestTone/Test1KHz.wav
+
+The files in the `TestFile` dir are 1MB in size. Their format is probably random data but their checksum seems to be contained in the firmware (see below). The `.wav` file is a test tone sample. If you remove those files they will be gone forever so better backup them. Who knows what they'll be good for in future?
+
+When the tests are run the pen is unresponsive for some time (it even cannot be powered off). Just wait some time and it will come back to normal. The test results will be written in to a file called `Prodtest.txt`. It will be recreated everytime the test is run. It starts with the byte 0x01 followed by one or more lines with the test results. Every line always ends in 0x0d 0x0a (Carriage Return and Linefeed). Content:
+
+    <0x01>The Program File's checksum=0X62fa5e0<0x0d><0x0a>
+    The Test1.bin File's checksum=0X51df7b1,checksum right!<0x0d><0x0a>
+    The Test2.bin File's checksum=0X57f5ac9,checksum right!<0x0d><0x0a>
+    The Test3.bin File's checksum=0X5aade57,checksum right!<0x0d><0x0a>
+    The Test4.bin File's checksum=0X51b659a,checksum right!<0x0d><0x0a>
+    The Test5.bin File's checksum=0X5447108,checksum right!<0x0d><0x0a>
+    The Test6.bin File's checksum=0X52c1349,checksum right!<0x0d><0x0a>
+
+If you remove the `TestFile` directory it changes to:
+
+    <0x01>The Program File's checksum=0X62fa5e0<0x0d><0x0a>
+    The Test1.bin File is not exist!<0x0d><0x0a>
+    The Test2.bin File is not exist!<0x0d><0x0a>
+    The Test3.bin File is not exist!<0x0d><0x0a>
+    The Test4.bin File is not exist!<0x0d><0x0a>
+    The Test5.bin File is not exist!<0x0d><0x0a>
+    The Test6.bin File is not exist!<0x0d><0x0a>
+
+And if you modify one of the files in the `TestFile` directory the pen detects that:
+
+    <0x01>The Program File's checksum=0X62fa5e0<0x0d><0x0a>
+    The Test1.bin File's checksum=0X51df60f,checksum wrong!<0x0d><0x0a>
+    The Test2.bin File's checksum=0X57f5ac9,checksum right!<0x0d><0x0a>
+    The Test3.bin File's checksum=0X5aade57,checksum right!<0x0d><0x0a>
+    The Test4.bin File's checksum=0X51b659a,checksum right!<0x0d><0x0a>
+    The Test5.bin File's checksum=0X5447108,checksum right!<0x0d><0x0a>
+    The Test6.bin File's checksum=0X52c1349,checksum right!<0x0d><0x0a>
+
+(the first byte of the file remains at 0x01)
+
+So obviously the checksums of the testfiles are contained in the firmware.
+
+### Audio formats
+Supported:  
+OGG, MP3  (with a stereo sound quality at the headphone jack comparable to an MP3 player!)  
+
+Not supported:  
+AAC/MP4
+
+
+##USB Mass Storage Mode (standard)
 The pen shows up with this data when plugged into a Linux PC and can be used just like an external USB stick:
 
     usb 2-1: new high-speed USB device number 12 using ehci-pci
@@ -148,7 +157,7 @@ The pen shows up with this data when plugged into a Linux PC and can be used jus
     sd 12:0:0:0: [sdd] Assuming drive cache: write through
     sd 12:0:0:0: [sdd] Attached SCSI removable disk
 
-# USB Storage Boot Mode (firmware flashing)
+## USB Storage Boot Mode (firmware flashing)
 This mode _should_ (to be confirmed) allow to write a new firmware by the Anyka Burn Tool.  
 It's triggered by connecting GPIO13 for example via a 1 kOhm resistor to ground during start-up. This can be easily done by connecting the pads in the marked area via a 1 kOhm resistor. A direct connection may work too but this has not been tested yet.  
 To be confirmed: As these two pads are aligned with the two small holes in the battery compartment, it's not even necessary to open the pen to open the USB storage boot mode!
