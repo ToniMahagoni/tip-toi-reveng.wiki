@@ -96,6 +96,33 @@ For some languages there are (additional) update files that are named differentl
 
 It is currently unknown what `MT` in some of the file names stands for (maybe there are different hardware revisions that need a slightly different firmware). The `3202` is the short name of the main processor Chomptech ZC3202N.
 
+
+# .tiptoi.log
+There's a hidden file on the pen which indicates the language of the stick. Here is the content of that file:
+
+    00000000  XX XX XX XX XX XX XX XX  ff ff ff ff ff ff ff ff  |XXXXXXXX........|
+    00000010  4e 30 30 33 38 00 00 00  00 00 ff ff ff ff ff ff  |N0038...........|
+    00000020  47 45 52 4d 41 4e 00 00  00 00 ff ff ff ff ff ff  |GERMAN..........|
+    00000030  33 32 30 32 4e 00 00 00  00 00 ff ff ff ff ff ff  |3202N...........|
+
+This file consists of four "lines":
+1 the serial number of the pen (has been replaced by XX in this example).
+2 firmware version (a string that can be found in the firmware update files as well.) 
+3 the language of the pen's firmware
+4 the processor name
+
+If you remove the file .tiptoi.log the pen must be activated again using an activation sheet.
+
+## firmware version
+The firmware version seems to consist of maximum 10 characters. Current firmwares have five or seven character versions. The all start with one letter followed by a four digit number, some of them have 'MT' appended to the number. Firmwares current at 2015-02-06 show these versions:
+* for Germany: "N0038" (20120419)
+* for France: "f0021" (20131120) or "f0023MT" (20131120)
+* for the Netherlands: "h0013" (20130117) or "h0013MT" (20131003)
+* for Italy: "i0010" (20140213) or "i0012MT" (20131203)
+* for Russia: "r0007MT" (20140912)
+
+Clearly the first letter corresponds to the language except for the German firmware. Maybe this is because Germany was the first market and they introduced that naming scheme after the introduction on the German market. The 'N' in the German firmware could refer to the Chomptech processor being called ZC3202N.
+
 #USB Mass Storage Mode (standard)
 The pen shows up with this data when plugged into a Linux PC and can be used just like an external USB stick:
 
@@ -141,29 +168,3 @@ The steps in summary:
 4. Switch the pen on and remove the resistor quickly  
 (the string "Snowbird2_Massboot>" and some not yet decoded bytes are sent via GPIO13 in UART protocol immediately after start-up)  
 5. Now the pen should be in the USB Mass Storage Mode and the PC announce that a new device was found  
-
-# .tiptoi.log
-There's a hidden file on the pen which indicates the language of the stick. Here is the content of that file:
-
-    00000000  XX XX XX XX XX XX XX XX  ff ff ff ff ff ff ff ff  |XXXXXXXX........|
-    00000010  4e 30 30 33 38 00 00 00  00 00 ff ff ff ff ff ff  |N0038...........|
-    00000020  47 45 52 4d 41 4e 00 00  00 00 ff ff ff ff ff ff  |GERMAN..........|
-    00000030  33 32 30 32 4e 00 00 00  00 00 ff ff ff ff ff ff  |3202N...........|
-
-This file consists of four "lines":
-1 the serial number of the pen (has been replaced by XX in this example).
-2 firmware version (a string that can be found in the firmware update files as well.) 
-3 the language of the pen's firmware
-4 the processor name
-
-If you remove the file .tiptoi.log the pen must be activated again using an activation sheet.
-
-## firmware version
-The firmware version seems to consist of maximum 10 characters. Current firmwares have five or seven character versions. The all start with one letter followed by a four digit number, some of them have 'MT' appended to the number. Firmwares current at 2015-02-06 show these versions:
-* for Germany: "N0038" (20120419)
-* for France: "f0021" (20131120) or "f0023MT" (20131120)
-* for the Netherlands: "h0013" (20130117) or "h0013MT" (20131003)
-* for Italy: "i0010" (20140213) or "i0012MT" (20131203)
-* for Russia: "r0007MT" (20140912)
-
-Clearly the first letter corresponds to the language except for the German firmware. Maybe this is because Germany was the first market and they introduced that naming scheme after the introduction on the German market. The 'N' in the German firmware could refer to the Chomptech processor being called ZC3202N.
