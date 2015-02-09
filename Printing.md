@@ -28,25 +28,25 @@ Here you can find information on how to sucessfully print OIDs along with a hard
 
 
 # Success stories
+* Brother DCP-7030 as a network printer (CUPS)
+  * Moderate Success with HQ 1200 mode (The HQ 1200 option uses resolution enhancement to achieve a 1'200dpi-like print)
+  * Recognition success dropped *after* changing toner cassette
+* Epson Home XP 322 on Windows 7
+  * Success: 600 dpi OID, printed with 'extra fine' settings
+  * seems to be the first ink-jet printer with reported success
 * HP Laserjet 1200 on Ubuntu 14.04
    * Success: using eog (Driver HP LaserJet 1200 pcl3, hpcups 3.14.3). Scale picture in printer settings to 100x100mm and set Quality to 'best'
    * Success: using gimp
 * HP Laserjet 4050 (600dpi) on Windows10, Windows7, Vista, Ubuntu 12.04, Ubuntu 14.04 
    * Success:  Using original HP-Toner, made Problems with cheap Replacement-Toner (drivers like recognized from operating system as network printer)
+* HP Laserjet 5000N (600dpi) on Linux Ubuntu 14.04
+  * No success when trying with various different settings, PDF printing, Gimp Gutenprint, ...
 * HP Laserjet 5500DN (600dpi) on Windows10, Windows7, Vista 
   * Success after using the HP Laserjet 5i driver (black only printer)
   * No success at all with the detected original driver, nor HP Universal Printing PCL 6 or PCL 5 drivers
   * still trying from Ubuntu
-* HP Laserjet 5000N (600dpi) on Linux Ubuntu 14.04
-  * No success when trying with various different settings, PDF printing, Gimp Gutenprint, ...
 * Samsung CLP-670 Series PS
   * Success: using gimp, even printing colours and the patterns in one go.
-* Epson Home XP 322 on Windows 7
-  * Success: 600 dpi OID, printed with 'extra fine' settings
-  * seems to be the first ink-jet printer with reported success
-* Brother DCP-7030 as a network printer (CUPS)
-  * Moderate Success with HQ 1200 mode (The HQ 1200 option uses resolution enhancement to achieve a 1'200dpi-like print)
-  * Recognition success dropped *after* changing toner cassette
 * Xerox WorkCentre (7xxx model)
   * Success with High Quality Print Setting (assume it's 1200 dpi)
   * Very well recognised by the pen
