@@ -61,10 +61,10 @@ Clearly the first letter corresponds to the language except for the German firmw
 
 # Modes
 Then pen can run in several modes:
-1. normal operation mode
-2. test mode (perform some tests)
-3. usb mass storage mode (read/write files from/to the pen)
-4. usb storage boot mode (flash firmware)
+1 normal operation mode
+2 test mode (perform some tests)
+3 usb mass storage mode (read/write files from/to the pen)
+4 usb storage boot mode (flash firmware)
 
 ## Test mode
 Hold the volume-down button while pressing the power-on button to enter this mode. The pen must not be connected via USB!
