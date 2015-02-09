@@ -60,7 +60,8 @@ The firmware version string seems to consist of maximum 10 characters. Current f
 Clearly the first letter corresponds to the language except for the German firmware. Maybe this is because Germany was the first market and they introduced that naming scheme after the introduction on the German market. The 'N' in the German firmware could refer to the Chomptech processor being called ZC3202N.
 
 # Modes
-Then pen can run in several modes:
+The pen can run in several modes:
+
 1 normal operation mode
 2 test mode (perform some tests)
 3 usb mass storage mode (read/write files from/to the pen)
