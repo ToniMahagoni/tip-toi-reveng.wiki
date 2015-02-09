@@ -142,7 +142,7 @@ The steps in summary:
 (the string "Snowbird2_Massboot>" and some not yet decoded bytes are sent via GPIO13 in UART protocol immediately after start-up)  
 5. Now the pen should be in the USB Mass Storage Mode and the PC announce that a new device was found  
 
-# tiptoi.log
+# .tiptoi.log
 There's a hidden file on the pen which indicates the language of the stick. Here is the content of that file:
 
     00000000  XX XX XX XX XX XX XX XX  ff ff ff ff ff ff ff ff  |XXXXXXXX........|
