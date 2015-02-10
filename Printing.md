@@ -51,3 +51,7 @@ Here you can find information on how to sucessfully print OIDs along with a hard
   * Success with High Quality Print Setting (assume it's 1200 dpi)
   * Very well recognised by the pen
   * Pattern is "visible" with naked eye
+* HP Color LaserJet Pro MFP M476dw PCL 6
+  * Success with High Quality Print Setting (test pdf-page form OIDProducer with sonix 1.5G 600dpi)
+  * Very well recognised by the pen (some more codes than 4x4 was recognized
+  * Pattern is "visible" with naked eye
