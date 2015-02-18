@@ -1,6 +1,10 @@
+# Revision C
+This model features 3.64 GB usable memory and is the currently sold model.  
+If possible, please provide further hardware details.
+
 # Revision B
-(as found in Tiptoi pen sold in December 2013 in Germany)
-That model is labeled "Tiptoi, 2012.2.14, 1391B6".
+(as found in Tiptoi pen sold in December 2013 in Germany)  
+This model features 1.71 GB usable memory and is labeled "Tiptoi, 2012.2.14, 1391B6".
 
 ## Main controller
 Chomptech ZC3202N (in version sold in 2010: ZC3201)  
@@ -88,8 +92,8 @@ The first 48 bytes of the EEPROM content are read once about 2 s after power-on 
 
 
 # Revision A
-(as found in Tiptoi pen sold in 2010 in Germany)
-That model is labeled "Tiptoi, 2010.3.26, 1391A4".
+(as found in Tiptoi pen sold in 2010 in Germany)  
+This model features 464 MB usable memory and is labeled "Tiptoi, 2010.3.26, 1391A4".
 The PCB has a different layout ans partly other components.
 DIC print is difficult to read because of glue. Most parts have been identifed:
 
