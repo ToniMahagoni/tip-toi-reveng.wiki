@@ -171,6 +171,8 @@ After this, the pen is recognized by the computer like this:
 
 In this mode, the pen has PID 038D and VID 04D6. The mode can be left by restarting the pen.  
 
+Unfortunately there seem to exist different types of Tiptois. The following will only work if your pen does not automatically start up when connected via USB. If it does the way to the Storage Boot Mode is currently unknown).
+
 The steps in summary:  
 1. Wait a few seconds after the last shut-down  
 2. Connect the pen via USB to the PC  
