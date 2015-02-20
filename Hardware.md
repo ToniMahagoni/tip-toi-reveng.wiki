@@ -2,7 +2,7 @@
 
 Here's a list of the hardware revision that have been seen so far. See below for further details.
 
-<sub>Feature/Model</sub>     | <sub>A4           | <sub>B5           | <sub>B6 (2GB)     | <sub>B6 (4GB)        |
+<sub>Feature/Model</sub> | <sub>A4           | <sub>B5           | <sub>B6 (2GB)     | <sub>B6 (4GB)    |
 ----------------- |--------------|--------------|--------------|-----------------|
 <sub>**Date**          | <sub>2010.3.26    | <sub>2010.11.29   | <sub>2012.2.14    | <sub>2012.2.14       |
 <sub>**Revision**      | <sub>1391A4       | <sub>1391B5       | <sub>1391B6       | <sub>1391B6          | <sub>**Controller**  | <sub>ZC3201       | <sub>ZC3202N      | <sub>ZC3202N      | <sub>ZC3202N         |
@@ -10,10 +10,10 @@ Here's a list of the hardware revision that have been seen so far. See below for
 <sub>**Flash type**    | <sub>HY27UF084G2B | <sub>HY27UF084G2B | <sub>H27UAG8T2BTR | <sub>MT29F32G08CBACA |
 <sub>**EEPROM**        | <sub>FM24C02B     | <sub>FM24C02B     | <sub>FM24C02B     | <sub>FM24C02B        |
 <sub>**Encryption IC** | <sub>ZC90         | <sub>ZC90         | <sub>ZC90B        | <sub>ZC90B           |
-<sub>**Amplifier**     | <sub>8891UL       |              | <sub>8891UL       | <sub>8891UL          |
-<sub>**Speaker**       | <sub>8 Ohm, 0.3 W |              |              |                 |
-<sub>**OID Decoder**   |              | <sub>SN9P601FG-301|<sub>SN9P601FG-301 | <sub>SN9P601FG-301   |
-<sub>**S/N**           |              | <sub>AD......     |              |                 |
+<sub>**Amplifier**     | <sub>8891UL       |                   | <sub>8891UL       | <sub>8891UL          |
+<sub>**Speaker**       | <sub>8 Ohm, 0.3 W |                   |                   |                 |
+<sub>**OID Decoder**   |              | <sub>SN9P601FG-301     |<sub>SN9P601FG-301 | <sub>SN9P601FG-301   |
+<sub>**S/N**           |              | <sub>AD......          |                   |                 |
 
 
 # Revision B6 (4GB)
