@@ -133,7 +133,7 @@ Not supported:
 AAC/MP4
 
 
-##USB Mass Storage Mode (standard)
+## USB Mass Storage Mode (standard)
 The pen shows up with this data when plugged into a Linux PC and can be used just like an external USB stick:
 
     usb 2-1: new high-speed USB device number 12 using ehci-pci
@@ -161,22 +161,20 @@ The pen shows up with this data when plugged into a Linux PC and can be used jus
 ## USB Storage Boot Mode (firmware flashing)
 This mode _should_ (to be confirmed) allow to write a new firmware by the Anyka Burn Tool.  
 It's triggered by connecting GPIO13 for example via a 1 kOhm resistor to ground during start-up. This can be easily done by connecting the pads in the marked area via a 1 kOhm resistor. A direct connection may work too but this has not been tested yet.  
-To be confirmed: As these two pads are aligned with the two small holes in the battery compartment, it's not even necessary to open the pen to open the USB storage boot mode!
-
+(To be confirmed:) As these two pads are aligned with the two small holes in the battery compartment, it's not even necessary to open the pen to open the USB storage boot mode. The downside: a foil protects the two pads to be accessed from the outside. With a slight modification of this foil, access via the two holes should be possible.
 ![](https://cloud.githubusercontent.com/assets/6303021/6094671/a39409c2-af34-11e4-8dc1-a68e617538de.jpg)  
 
-After this, the pen is recognized by the computer like this:  
-
+The pen has USB PID 038D and VID 04D6 in USB Storage Boot Mode and is recognized by the computer like this:  
 ![](https://cloud.githubusercontent.com/assets/6303021/6094668/8e8628c6-af34-11e4-8e17-63ef2af71007.gif)  
+(Technical detail: the string "Snowbird2_Massboot>" and some other bytes are sent via GPIO13 in UART protocol immediately after start-up)  
 
-In this mode, the pen has PID 038D and VID 04D6. The mode can be left by restarting the pen.  
-
-Unfortunately there seem to exist different types of Tiptois. The following will only work if your pen does not automatically start up when connected via USB. If it does the way to the Storage Boot Mode is currently unknown).
-
-The steps in summary:  
+The steps in one by one:  
 1. Wait a few seconds after the last shut-down  
 2. Connect the pen via USB to the PC  
 3. Bridge GPIO13 and GND with a 1 kOhm resistor  
-4. Switch the pen on and remove the resistor quickly  
-(the string "Snowbird2_Massboot>" and some not yet decoded bytes are sent via GPIO13 in UART protocol immediately after start-up)  
+4. Switch the pen on and remove the resistor as soon as the PC has detected the pen  
 5. Now the pen should be in the USB Mass Storage Mode and the PC announce that a new device was found  
+
+Unfortunately there seem to exist different types of Tiptois and the steps above will only work if your pen does not automatically start up (even without batteries!) when connected by USB. If it does, the way to enter the Storage Boot Mode is currently unknown.
+
+The USB Storage Boot Mode can be left by restarting the pen.  
