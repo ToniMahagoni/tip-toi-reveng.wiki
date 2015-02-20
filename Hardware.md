@@ -127,7 +127,4 @@ Most parts have been identifed:
 * Sonix OID 1.5 image decoder  
   LQFP48 (marking not readable)
 
-Voltage could be 3.3V. The NAND falsh likes that, the audio amp takes from 2.5V to 5.5V. Two
-LR03/AAA with 1.5V each fit into that theory. There seems to be now voltage converter as an IC, maybe that IC with the four pins (C33H; 33 = 3.3V?)?
-
-There are obvious test pads but two big interlayer connects.
+There are obvious test pads and two big vias.
