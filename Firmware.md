@@ -1,4 +1,3 @@
-
 # Firmware updates
 Firmware updates are done by placing .upd files on the pen. There's a file called `LanguageInfo.txt` or `LanguageInfoMT.txt` (depending on the running firmware) on the pen which is supposed to define the names of the update files that the pen is looking for. The file contains a list like this:
 
@@ -11,10 +10,15 @@ The first column indicates the language OID code (it is the OID that is used to 
 
 It is currently untested how strict this is and what happens when you feed an update file of a different language to your pen. 
 
-For some languages there are (additional) update files that are named differently. Upto now these have been identified/found on the Ravensburger site:
+For some languages there are (additional) update files that are named differently. In the scripts directory of od this project you'll find some scripts that take care of downloading most of the firmwares.
+Upto now these have been identified/found on the Ravensburger site. 
+
 * for Germany
     * Update3202.upd
+    * update3202_dl.upd (not linked on official download page; identical to Update3202.upd)
+    * update3202MT.upd (not linked on official download page)
     * update.upd
+    * update encrypt normal freq.upd (not linked on official download page; same as the update.upd)
 * for France
     * Update3202_fr.upd
     * Update3202MT_fr.upd
@@ -30,7 +34,7 @@ For some languages there are (additional) update files that are named differentl
 * for Russia
     * Update3202MT_ru.upd
 
-It is currently unknown what `MT` in some of the file names stands for (maybe there are different hardware revisions that need a slightly different firmware). The `3202` is the short name of the main processor Chomptech ZC3202N.
+It is currently unknown what `MT` in some of the file names stands for (maybe there are different hardware revisions that need a slightly different firmware; current suspision is that that MT firmware supports some mote Micron flash chips.). The `3202` is the short name of the main processor Chomptech ZC3202N.
 
 
 # .tiptoi.log
