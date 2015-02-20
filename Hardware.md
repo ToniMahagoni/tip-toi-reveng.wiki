@@ -1,20 +1,20 @@
 # Overview
 
-Here's a list of the hardware revision that have been seen so far:
+Here's a list of the hardware revision that have been seen so far. See below for further details.
 
-Feature/Model | A4           | B5           | B6 (2GB)     | B6 (4GB)        |
-------------- |--------------|--------------|--------------|-----------------|
-Date          | 2010.3.26    | 2010.11.29   | 2012.2.14    | 2012.2.14       |
-Revision      | 1391A4       | 1391B5       | 1391B6       | 1391B6          |
-Controller    | ZC3201       | ZC3202N      | ZC3202N      | ZC3202N         |
-Flash Size    | 512MB        | 512MB        | 2GB          | 4GB             |
-Flash Type    | HY27UF084G2B | HY27UF084G2B | H27UAG8T2BTR | MT29F32G08CBACA |
-EEPROM        | FM24C02B     | FM24C02B     | FM24C02B     | FM24C02B        |
-Encryption IC | ZC90         | ZC90         | ZC90B        | ZC90B           |
-Audio Amplifier | 8891UL     |              | 8891UL       | 8891UL          |
-Speaker       | 8 Ohm, 0.3 W |              |              |                 |
-OID Decoder   |              | SN9P601FG-301|SN9P601FG-301 | SN9P601FG-301   |
-S/N           |              | AD......     |              |                 |
+Feature/Model     | A4           | B5           | B6 (2GB)     | B6 (4GB)        |
+----------------- |--------------|--------------|--------------|-----------------|
+**Date**          | 2010.3.26    | 2010.11.29   | 2012.2.14    | 2012.2.14       |
+**Revision**      | 1391A4       | 1391B5       | 1391B6       | 1391B6          |
+**Controller**    | ZC3201       | ZC3202N      | ZC3202N      | ZC3202N         |
+**Flash size**    | 512MB        | 512MB        | 2GB          | 4GB             |
+**Flash type**    | HY27UF084G2B | HY27UF084G2B | H27UAG8T2BTR | MT29F32G08CBACA |
+**EEPROM**        | FM24C02B     | FM24C02B     | FM24C02B     | FM24C02B        |
+**Encryption IC** | ZC90         | ZC90         | ZC90B        | ZC90B           |
+**Amplifier**     | 8891UL       |              | 8891UL       | 8891UL          |
+**Speaker**       | 8 Ohm, 0.3 W |              |              |                 |
+**OID Decoder**   |              | SN9P601FG-301|SN9P601FG-301 | SN9P601FG-301   |
+**S/N**           |              | AD......     |              |                 |
 
 
 # Revision B6 (4GB)
