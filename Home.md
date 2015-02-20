@@ -7,4 +7,4 @@ If you have any more information about this amazing pen you like to share, we ap
 **IMPORTANT:**  
 tttool and these pages are neither offered nor supported by Ravensburger. All information shown here was consolidated by independent hobbyists and only for educational purposes. The authors do not take any liability for possible damages.
 
-![PCB overview](https://cloud.githubusercontent.com/assets/6303021/5909915/28065c3e-a5b5-11e4-84c3-bcb93c5d6bab.jpg)
+![PCB overview](https://cloud.githubusercontent.com/assets/6303021/6306394/88476610-b933-11e4-946e-32baa63ea3ab.jpg)
