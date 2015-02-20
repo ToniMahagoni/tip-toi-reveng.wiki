@@ -2,19 +2,18 @@
 
 Here's a list of the hardware revision that have been seen so far. See below for further details.
 
-Feature/Model     | A4           | B5           | B6 (2GB)     | B6 (4GB)        |
+<sub>Feature/Model</sub>     | <sub>A4           | <sub>B5           | <sub>B6 (2GB)     | <sub>B6 (4GB)        |
 ----------------- |--------------|--------------|--------------|-----------------|
-**Date**          | 2010.3.26    | 2010.11.29   | 2012.2.14    | 2012.2.14       |
-**Revision**      | 1391A4       | 1391B5       | 1391B6       | 1391B6          |
-**Controller**    | ZC3201       | ZC3202N      | ZC3202N      | ZC3202N         |
-**Flash size**    | 512MB        | 512MB        | 2GB          | 4GB             |
-**Flash type**    | HY27UF084G2B | HY27UF084G2B | H27UAG8T2BTR | MT29F32G08CBACA |
-**EEPROM**        | FM24C02B     | FM24C02B     | FM24C02B     | FM24C02B        |
-**Encryption IC** | ZC90         | ZC90         | ZC90B        | ZC90B           |
-**Amplifier**     | 8891UL       |              | 8891UL       | 8891UL          |
-**Speaker**       | 8 Ohm, 0.3 W |              |              |                 |
-**OID Decoder**   |              | SN9P601FG-301|SN9P601FG-301 | SN9P601FG-301   |
-**S/N**           |              | AD......     |              |                 |
+<sub>**Date**          | <sub>2010.3.26    | <sub>2010.11.29   | <sub>2012.2.14    | <sub>2012.2.14       |
+<sub>**Revision**      | <sub>1391A4       | <sub>1391B5       | <sub>1391B6       | <sub>1391B6          | <sub>**Controller**  | <sub>ZC3201       | <sub>ZC3202N      | <sub>ZC3202N      | <sub>ZC3202N         |
+<sub>**Flash size**    | <sub>512MB        | <sub>512MB        | <sub>2GB          | <sub>4GB             |
+<sub>**Flash type**    | <sub>HY27UF084G2B | <sub>HY27UF084G2B | <sub>H27UAG8T2BTR | <sub>MT29F32G08CBACA |
+<sub>**EEPROM**        | <sub>FM24C02B     | <sub>FM24C02B     | <sub>FM24C02B     | <sub>FM24C02B        |
+<sub>**Encryption IC** | <sub>ZC90         | <sub>ZC90         | <sub>ZC90B        | <sub>ZC90B           |
+<sub>**Amplifier**     | <sub>8891UL       |              | <sub>8891UL       | <sub>8891UL          |
+<sub>**Speaker**       | <sub>8 Ohm, 0.3 W |              |              |                 |
+<sub>**OID Decoder**   |              | <sub>SN9P601FG-301|<sub>SN9P601FG-301 | <sub>SN9P601FG-301   |
+<sub>**S/N**           |              | <sub>AD......     |              |                 |
 
 
 # Revision B6 (4GB)
