@@ -1,10 +1,27 @@
 # Revision C
 This model features 3.64 GB usable memory and is the currently sold model.  
-If possible, please provide further hardware details.
+If possible, please provide further hardware details.  
+
+Serial numbers of Revision C start with ???  
+
+There seem to be no changes from Revision B except the two times larger flash memory.
+
+## Flash Memory
+Micron 29F32G08CBACA  
+NAND 32 Gbit (32 Gbit x 8)  
+<http://www.micron.com/parts/nand-flash/mass-storage/mt29f32g08cbacawp>  
+
+![front side of PCB](https://cloud.githubusercontent.com/assets/6303021/6306394/88476610-b933-11e4-946e-32baa63ea3ab.jpg)  
+![back side of PCB](https://cloud.githubusercontent.com/assets/6303021/6306397/94943b5a-b933-11e4-9d2a-180674618de8.jpg)  
+
+***
+
 
 # Revision B
 (as found in Tiptoi pen sold in December 2013 in Germany)  
 This model features 1.71 GB usable memory and is labeled "Tiptoi, 2012.2.14, 1391B6".
+
+Serial numbers of Revision B start with "CD".
 
 ## Main controller
 Chomptech ZC3202N (in version sold in 2010: ZC3201)  
@@ -54,9 +71,6 @@ first: pin 4, second: pin 7
 ## Flash Memory
 Hynix H27UAG8T2BTR  
 NAND 16 Gbit (2 Gbit x 8)  
-(in version sold in 2010:  
-Hynix HY27UF084G2B  
-NAND 4 Gbit (512 Mbit x 8))  
 <http://www.farnell.com/datasheets/1641691.pdf>  
 The Chip Enable signal of the flash (pin 9) seems to be driven by general purpose I/O pin 13 (GPIO13 = pin 59) of the main controller. This control signal is accessible on a dedicated test pad on the back side of the PCB. Pinning to "high" prevents that the flash is read.
 
@@ -94,8 +108,11 @@ The first 48 bytes of the EEPROM content are read once about 2 s after power-on 
 # Revision A
 (as found in Tiptoi pen sold in 2010 in Germany)  
 This model features 464 MB usable memory and is labeled "Tiptoi, 2010.3.26, 1391A4".
-The PCB has a different layout ans partly other components.
-DIC print is difficult to read because of glue. Most parts have been identifed:
+
+Serial numbers of Revision A start with "AB" or "G0".
+
+The PCB has a different layout and partly different components.
+Most parts have been identifed:
 
 * Main processor:
   64-pin LQFP, Chomptech ZC3201
@@ -117,4 +134,4 @@ DIC print is difficult to read because of glue. Most parts have been identifed:
 Voltage could be 3.3V. The NAND falsh likes that, the audio amp takes from 2.5V to 5.5V. Two
 LR03/AAA with 1.5V each fit into that theory. There seems to be now voltage converter as an IC, maybe that IC with the four pins (C33H; 33 = 3.3V?)?
 
-There are obvious test pads but two big interlaxer connects.
+There are obvious test pads but two big interlayer connects.
