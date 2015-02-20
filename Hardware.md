@@ -13,7 +13,7 @@ Here's a list of the hardware revision that have been seen so far. See below for
 <sub>**Amplifier**     | <sub>8891UL       |                   | <sub>8891UL       | <sub>8891UL     |
 <sub>**Speaker**       | <sub>8 Ohm, 0.3 W |                   |                   |                 |
 <sub>**OID Decoder**   |         | <sub>SN9P601FG-301     |<sub>SN9P601FG-301 | <sub>SN9P601FG-301   |
-<sub>**S/N**           | <sub>AB......<br> G0......     | <sub>AD......          |                   |                 |
+<sub>**S/N**           | <sub>AB......<br> G0......     | <sub>AD......          | <sub>CC......     | |
 
 
 # Revision B6 (4GB)
