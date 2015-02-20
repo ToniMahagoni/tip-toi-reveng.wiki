@@ -124,15 +124,15 @@ The first 48 bytes of the EEPROM content are read once about 2 s after power-on 
 ***
 
 # Revision B5
-"1391B5", "2010.11.29"
-
-Flash: HY27UF084G2B (like Revision A4)
-Controller: ZC3202N (like Revision B6)
-ZC90 (like Revision A4)
-EEPROM 24C02
-OID 1.5 Decoder SN9P601FG-301
-S/N: AD......
-FW-Version: N0038
+* "1391B5", "2010.11.29"
+*
+* Flash: HY27UF084G2B (like Revision A4)
+* Controller: ZC3202N (like Revision B6)
+* ZC90 (like Revision A4)
+* EEPROM 24C02
+* OID 1.5 Decoder SN9P601FG-301
+* S/N: AD......
+* FW-Version: N0038
 
 
 
