@@ -1,3 +1,7 @@
+Jump to  
+  - [Revision A](https://github.com/entropia/tip-toi-reveng/wiki/Hardware#revision-a)
+  - [Revision B](https://github.com/entropia/tip-toi-reveng/wiki/Hardware#revision-b)
+
 # Revision C
 This model features 3.64 GB usable memory and is the currently sold model.  
 If possible, please provide further hardware details.  
