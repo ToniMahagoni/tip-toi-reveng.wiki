@@ -1,4 +1,23 @@
-# Revision C
+# Overview
+
+Here's a list of the hardware revision that have been seen so far:
+
+Feature/Model | A4           | B5           | B6 (2GB)     | B6 (4GB)        |
+------------- |--------------|--------------|--------------|-----------------|
+Date          | 2010.3.26    | 2010.11.29   | 2012.2.14    | 2012.2.14       |
+Revision      | 1391A4       | 1391B5       | 1391B6       | 1391B6          |
+Controller    | ZC3201       | ZC3202N      | ZC3202N      | ZC3202N         |
+Flash Size    | 512MB        | 512MB        | 2GB          | 4GB             |
+Flash Type    | HY27UF084G2B | HY27UF084G2B | H27UAG8T2BTR | MT29F32G08CBACA |
+EEPROM        | FM24C02B     | FM24C02B     | FM24C02B     | FM24C02B        |
+Encryption IC | ZC90         | ZC90         | ZC90B        | ZC90B           |
+Audio Amplifier | 8891UL     |              | 8891UL       | 8891UL          |
+Speaker       | 8 Ohm, 0.3 W |              |              |                 |
+OID Decoder   |              | SN9P601FG-301|SN9P601FG-301 | SN9P601FG-301   |
+S/N           |              | AD......     |              |                 |
+
+
+# Revision B6 (4GB)
 This model features 3.64 GB usable memory and is the currently sold model.  
 If possible, please provide further hardware details.  
 
@@ -17,7 +36,7 @@ NAND 32 Gbit (32 Gbit x 8)
 ***
 
 
-# Revision B
+# Revision B6 (2GB)
 (as found in Tiptoi pen sold in December 2013 in Germany)  
 This model features 1.71 GB usable memory and is labeled "Tiptoi, 2012.2.14, 1391B6".
 
@@ -104,8 +123,20 @@ The first 48 bytes of the EEPROM content are read once about 2 s after power-on 
 
 ***
 
+# Revision B5
+"1391B5", "2010.11.29"
 
-# Revision A
+Flash: HY27UF084G2B (like Revision A4)
+Controller: ZC3202N (like Revision B6)
+ZC90 (like Revision A4)
+EEPROM 24C02
+OID 1.5 Decoder SN9P601FG-301
+S/N: AD......
+FW-Version: N0038
+
+
+
+# Revision A4
 (as found in Tiptoi pen sold in 2010 in Germany)  
 This model features 464 MB usable memory and is labeled "Tiptoi, 2010.3.26, 1391A4".
 
