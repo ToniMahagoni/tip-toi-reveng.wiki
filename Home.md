@@ -1,6 +1,8 @@
 ## Welcome to the tip-toi-reveng wiki!
 
-Please select one of the categories on the right and feel invited to contribute and extend this knowledge.
+Please select one of the categories on the right and feel invited to contribute and extend this knowledge. 
+If you have any more information about this amazing pen you like to share, we appreciate if you send an email. Please write to <mailto:tiptoi@lists.nomeata.de>.
+
 
 **IMPORTANT:**  
 tttool and these pages are neither offered nor supported by Ravensburger. All information shown here was consolidated by independent hobbyists and only for educational purposes. The authors do not take any liability for possible damages.
