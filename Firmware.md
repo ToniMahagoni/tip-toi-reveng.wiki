@@ -54,7 +54,7 @@ This file consists of four "lines":
 
 If you remove the file .tiptoi.log the pen must be activated again using an activation sheet.
 
-# firmware version string
+# Firmware Version String
 The firmware version string seems to consist of maximum 10 characters. Current firmwares have five or seven character versions. The all start with one letter followed by a four digit number, some of them have 'MT' appended to the number. Firmwares current at 2015-02-06 show these versions:
 * for Germany: "N0038" (20120419)
 * for France: "f0021" (20131120) or "f0023MT" (20131120)
