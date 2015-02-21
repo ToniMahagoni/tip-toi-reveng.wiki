@@ -1,6 +1,6 @@
 # Revision Overview
 
-Here's a list of the hardware revision that have been seen so far. See below for further details.
+Here is a list of the hardware revision that have been seen so far. See below for [component details](https://github.com/entropia/tip-toi-reveng/wiki/Hardware#component-details).
 
 <sub>Feature/Revision</sub> | <sub>A4         | <sub>B5           | <sub>B6 (2GB)     | <sub>B6 (4GB)   |
 -----------------------|-------------------|-------------------|-------------------|-----------------|
