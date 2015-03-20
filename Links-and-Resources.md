@@ -5,6 +5,7 @@
 * [Tierfiguren by Pronwan](http://youtu.be/Yic57Y9VORA) showing self-made Tiptoi animal figurines. Also shows a way to implement randomness in games
 * [Printing tutorial by Pronwan](https://www.youtube.com/watch?v=4AjvjFM8GzM) (German with English subtitles)
 * [Pronwan's prototype of a Monkey Island Adventure for Tiptoi] (https://www.youtube.com/watch?v=UieoGOHULVw&feature=youtu.be)
+* [Article about tttool in c't 08/15](http://www.heise.de/ct/ausgabe/2015-8-Eigene-Buecher-und-Spiele-fuer-den-Tiptoi-vertonen-2578001.html)
 
 
 # Software
