@@ -11,11 +11,11 @@ Here is a list of the hardware revision that have been seen so far. See below fo
 <sub>**Flash type**  | <sub>HY27UF084G2B | <sub>HY27UF084G2B | <sub>H27UAG8T2BTR | <sub>MT29F32G08CBACA |
 <sub>**EEPROM**        | <sub>FM24C02B     | <sub>FM24C02B     | <sub>FM24C02B     | <sub>FM24C02B   |
 <sub>**Encryption IC** | <sub>ZC90         | <sub>ZC90         | <sub>ZC90B        | <sub>ZC90B      |
+<sub>**Protection thermistor (?) RT1**|<sub>no|<sub>yes|<sub>yes|<sub>yes|
 <sub>**Amplifier**     | <sub>8891UL       |                   | <sub>8891UL       | <sub>8891UL     |
 <sub>**Speaker**       | <sub>8 Ohm, 0.3 W |                   |                   |                 |
 <sub>**OID Decoder**   |         | <sub>SN9P601FG-301     |<sub>SN9P601FG-301 | <sub>SN9P601FG-301   |
 <sub>**S/N**           | <sub>AB......<br> G0......     | <sub>AD......          | <sub>CA......?<br> CC......<br> CD......     | <sub>DC......?<br> DD......?|
-
 ***
 
 # Revision A4
