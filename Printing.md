@@ -58,3 +58,7 @@ Here you can find information on how to sucessfully print OIDs along with a hard
 * Kyocera 4551ci 
   * Success: using gimp, (600 dpi)
   * bei Bildbearbeitung im Druckersetup "Text schwarz drucken" und "Grautöne mit schwarzen Toner drucken" anhaken
+* HP OfficeJet 4620
+  * If you using original HP-Ink ...
+    Success with generate pdf-page form OIDProducer 726a with sonix 1.5G 600dpi
+  * Pattern is "visible" with naked eye
