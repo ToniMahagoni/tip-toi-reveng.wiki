@@ -28,12 +28,17 @@ Here you can find information on how to sucessfully print OIDs along with a hard
 
 
 # Success stories
+Brother
 * Brother DCP-7030 as a network printer (CUPS)
   * Moderate Success with HQ 1200 mode (The HQ 1200 option uses resolution enhancement to achieve a 1'200dpi-like print)
   * Recognition success dropped *after* changing toner cassette
+
+Epson
 * Epson Home XP 322 on Windows 7
   * Success: 600 dpi OID, printed with 'extra fine' settings
   * seems to be the first ink-jet printer with reported success
+
+HP
 * HP Laserjet 1200 on Ubuntu 14.04
    * Success: using eog (Driver HP LaserJet 1200 pcl3, hpcups 3.14.3). Scale picture in printer settings to 100x100mm and set Quality to 'best'
    * Success: using gimp
@@ -45,20 +50,35 @@ Here you can find information on how to sucessfully print OIDs along with a hard
   * Success after using the HP Laserjet 5i driver (black only printer)
   * No success at all with the detected original driver, nor HP Universal Printing PCL 6 or PCL 5 drivers
   * still trying from Ubuntu
-* Samsung CLP-670 Series PS
-  * Success: using gimp, even printing colours and the patterns in one go.
-* Xerox WorkCentre (7xxx model)
-  * Success with High Quality Print Setting (assume it's 1200 dpi)
-  * Very well recognised by the pen
-  * Pattern is "visible" with naked eye
 * HP Color LaserJet Pro MFP M476dw PCL 6
   * Success with High Quality Print Setting (test pdf-page form OIDProducer with sonix 1.5G 600dpi)
   * Very well recognised by the pen (some more codes than 4x4 was recognized
   * Pattern is "visible" with naked eye
-* Kyocera 4551ci 
-  * Success: using gimp, (600 dpi)
-  * bei Bildbearbeitung im Druckersetup "Text schwarz drucken" und "Grautöne mit schwarzen Toner drucken" anhaken
 * HP OfficeJet 4620
   * If you using original HP-Ink ...
     Success with generate pdf-page form OIDProducer 726a with sonix 1.5G 600dpi
   * Pattern is "visible" with naked eye
+* HP Laserjet 5
+  * Success on Windows 7 with HP driver
+    Printer Settings: 600x600dpi; Enhanced Print Functions ON; Print Optimizer ON; Economy-Mode OFF; REt ON; Graphic-Mode HP-GL/2
+    Gimp-Settings: Picture-Settings x&y-Resolution 600dpi; Ignore Page magins  
+    
+Kyocera
+* Kyocera 4551ci 
+  * Success: using gimp, (600 dpi)
+  * bei Bildbearbeitung im Druckersetup "Text schwarz drucken" und "Grautöne mit schwarzen Toner drucken" anhaken
+
+Samsung
+* Samsung CLP-670 Series PS
+  * Success: using gimp, even printing colours and the patterns in one go.
+
+Sharp
+* Sharp MX-3610N 
+  * Success on windows 7 prof with original Sharp Network driver
+
+Xerox
+* Xerox WorkCentre (7xxx model)
+  * Success with High Quality Print Setting (assume it's 1200 dpi)
+  * Very well recognised by the pen
+  * Pattern is "visible" with naked eye
+
