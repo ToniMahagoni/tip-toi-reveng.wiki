@@ -11,7 +11,7 @@ Here is a list of the hardware revision that have been seen so far. See below fo
 <sub>**Flash type**  | <sub>HY27UF084G2B | <sub>HY27UF084G2B | <sub>H27UAG8T2BTR | <sub>MT29F32G08CBACA |
 <sub>**EEPROM**        | <sub>FM24C02B     | <sub>FM24C02B     | <sub>FM24C02B     | <sub>FM24C02B   |
 <sub>**Encryption IC** | <sub>ZC90         | <sub>ZC90         | <sub>ZC90B        | <sub>ZC90B      |
-<sub>**Protection thermistor (?) RT1**|<sub>no|<sub>yes|<sub>yes|<sub>yes|
+<sub>**Fuse RT1**|<sub>no|<sub>yes|<sub>yes|<sub>yes|
 <sub>**Amplifier**     | <sub>8891UL       |                   | <sub>8891UL       | <sub>8891UL     |
 <sub>**Speaker**       | <sub>8 Ohm, 0.3 W |                   |                   |                 |
 <sub>**OID Decoder**   |         | <sub>SN9P601FG-301     |<sub>SN9P601FG-301 | <sub>SN9P601FG-301   |
@@ -131,6 +131,14 @@ first: pin 4, second: pin 7
 ## Power button
 36-ms flashes with a period of 10.34 s  
 (measured at the via next to the green cable on the switch PCB)
+
+## Fuse
+This fuse protects the internal circuitry against overcurrents. It should have a resistance of 0 Ohm.
+If it's blown for example because lines were shortcut during measurements, it has an extremely high resistance. In this case the pen is dead because it is not supplied by the battery voltage.
+
+The fuse can be replaced for example by a Bourns SingleFuse SF-0603F100 (1 A) which is available from Voelkner.de.
+
+![RT1](https://cloud.githubusercontent.com/assets/6303021/7401115/de24633a-eec1-11e4-8ced-8bce48484f00.jpg)
 
 
 
