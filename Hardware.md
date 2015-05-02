@@ -101,9 +101,20 @@ Shanghai Fudan Microelectronics FM24C02B
 The first 48 bytes of the EEPROM content are read once about 2 s after power-on (probably for reading of OID configuration data).  
 
 ## OID 1.5 sensor module
-Sonix SNM9S102C2000B (not yet confirmed by IC marking)  
-0 - 35° reading angle, 8-bit ADC, 7000 Lux  
-<http://www.sonix.com.tw/sonix/oid15.jsp>
+Sonix SNM9S102C3000A (not yet confirmed by IC marking)  
+0 - 35° reading angle, 7000 Lux  
+* Voltage operation range of sensor IC: 3.0 to 3.6 V  
+* Low power dissipation: 12 mA (typ)  
+* Standby current: 50 µA (typ)  
+* Maximum master clock input: 8 MHz  
+* 12-pin package with sensor module interface in 10 pins  
+* Output directly wire to SN9P601/SN9P701 series  
+* Programmable exposure/gain control through serial bus  
+* Data output: 2-bit nibble format  
+* A/D resolution: 8-bit  
+* Build in IR LEDs  
+
+<http://www.sonix.com.cn/article-tw-1648-6661>
 
 ## Encryption IC
 Chomptech ZC90B (in version sold in 2010: ZC90)  
