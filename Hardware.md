@@ -78,8 +78,7 @@ NAND 32 Gbit (32 Gbit x 8)
 ## OID 1.5 image decoder
 Sonix SN9P601FG-301  
 LQFP48, crystal/RC, LVD & LDO built in, 2-wire interface V2 data output  
-<http://www.sonix.com.tw/sonix/oid15.jsp>  
-(documentation about the OID2.0 version, SN9P701FG, can be found easily on the Internet)  
+<http://www.sonix.com.cn/article-tw-1639-6656>  
 
 7 test vias next to Sonix SN9P601FG-301:  
 (via 1 = located next to the tip of the pen)  
