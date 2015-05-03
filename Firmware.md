@@ -165,7 +165,7 @@ The pen shows up with this data when plugged into a Linux PC and can be used jus
 ## USB Storage Boot Mode (firmware flashing)
 This mode _should_ (to be confirmed) allow to write a new firmware by the Anyka Burn Tool.  
 
-It's triggered by connecting GPIO13 for example via a 1 kOhm resistor to ground during start-up. This can be easily done by connecting the pads in the marked area via a 1 kOhm resistor. A direct connection may work too but might maybe damage the pen.  
+It's triggered by shortly connecting during start-up GPIO13 for example via a 1 kOhm resistor to ground. This can be easily done by connecting the pads in the marked area via a 1 kOhm resistor. A direct connection may work too but might maybe damage the pen.  For best reproduceability, the batteries should be removed for USB Storage Boot Mode.  
 
 As these two pads on the PCB are aligned with the two small holes in the battery compartment, it's not even necessary to open the pen to enter USB storage boot mode. The downside: a foil protects in older versions of the pen the two pads from outside access. With a slight modification of this foil, access via the two holes should be possible. For version B6 (4 GB) this workaround is not necessary because the foil has a cutout at right place.
 
@@ -176,11 +176,10 @@ The pen has USB PID 038D and VID 04D6 in USB Storage Boot Mode and is recognized
 (Technical detail: the string "Snowbird2_Massboot>" and some other bytes are sent via GPIO13 in UART protocol immediately after start-up)  
 
 The steps in one by one:  
-1. Wait a few seconds after the last shut-down  
+1. Remove the batteries  
 2. Connect the pen via USB to the PC  
 3. Bridge GPIO13 and GND with a 1 kOhm resistor  
-4. Switch the pen on and remove the resistor as soon as the PC has detected the pen  
-5. Now the pen should be in the USB Mass Storage Mode and the PC announce that a new device was found  
+4. Push the power button and remove the resistor after about 2 seconds. Now the pen should be in the USB Mass Storage Mode and the PC announce that a new device was found  
 
 Unfortunately there seem to exist different types of Tiptois and the steps above will only work if your pen does not automatically start up (even without batteries!) when connected by USB. If it does, the way to enter the Storage Boot Mode is currently unknown.
 
