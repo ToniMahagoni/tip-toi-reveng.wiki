@@ -98,6 +98,7 @@ Shanghai Fudan Microelectronics FM24C02B
 2 Kbit (256 x 8 bit)  
 <http://www.fmsh.com/xqitadmin/uploadFiles/20120306113321.pdf>  
 The first 48 bytes of the EEPROM content are read once about 2 s after power-on (probably for reading of OID configuration data).  
+As the EEPROM is connected directly to the OID decoder and only control codes and OID codes are transmitted between OID decoder and MCU, the EEPROM seems not to be used for storing MCU relevant information.  
 
 ## OID 1.5 sensor module
 Sonix SNM9S102C3000A (not yet confirmed by IC marking)  
@@ -112,6 +113,7 @@ Sonix SNM9S102C3000A (not yet confirmed by IC marking)
 * Data output: 2-bit nibble format  
 * A/D resolution: 8-bit  
 * Build in IR LEDs  
+* Samples image every 0.2 seconds
 
 <http://www.sonix.com.cn/article-tw-1648-6661>
 
@@ -143,7 +145,7 @@ first: pin 4, second: pin 7
 (measured at the via next to the green cable on the switch PCB)
 
 ## Fuse
-This fuse protects the internal circuitry against overcurrents. It should have a resistance of 0 Ohm.
+This fuse protects the internal circuitry against overcurrent. It should have a resistance of 0 Ohm.
 If it's blown for example because lines were shortcut during measurements, it has an extremely high resistance. In this case the pen is dead because it is not supplied by the battery voltage.
 
 The fuse can be replaced for example by a Bourns SingleFuse SF-0603F100 (1 A) which is available from Voelkner.de.
