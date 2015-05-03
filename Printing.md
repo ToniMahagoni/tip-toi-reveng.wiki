@@ -39,29 +39,29 @@ Epson
   * seems to be the first ink-jet printer with reported success
 
 HP
+* HP Color LaserJet Pro MFP M476dw PCL 6
+  * Success with High Quality Print Setting (test pdf-page form OIDProducer with sonix 1.5G 600dpi)
+  * Very well recognised by the pen (some more codes than 4x4 was recognized
+  * Pattern is "visible" with naked eye
 * HP Laserjet 1200 on Ubuntu 14.04
    * Success: using eog (Driver HP LaserJet 1200 pcl3, hpcups 3.14.3). Scale picture in printer settings to 100x100mm and set Quality to 'best'
    * Success: using gimp
 * HP Laserjet 4050 (600dpi) on Windows10, Windows7, Vista, Ubuntu 12.04, Ubuntu 14.04 
    * Success:  Using original HP-Toner, made Problems with cheap Replacement-Toner (drivers like recognized from operating system as network printer)
-* HP Laserjet 5000N (600dpi) on Linux Ubuntu 14.04
+* HP Laserjet 5
+  * Success on Windows 7 with HP driver
+    Printer Settings: 600x600dpi; Enhanced Print Functions ON; Print Optimizer ON; Economy-Mode OFF; REt ON; * HP Laserjet 5000N (600dpi) on Linux Ubuntu 14.04
   * No success when trying with various different settings, PDF printing, Gimp Gutenprint, ...
 * HP Laserjet 5500DN (600dpi) on Windows10, Windows7, Vista 
   * Success after using the HP Laserjet 5i driver (black only printer)
   * No success at all with the detected original driver, nor HP Universal Printing PCL 6 or PCL 5 drivers
   * still trying from Ubuntu
-* HP Color LaserJet Pro MFP M476dw PCL 6
-  * Success with High Quality Print Setting (test pdf-page form OIDProducer with sonix 1.5G 600dpi)
-  * Very well recognised by the pen (some more codes than 4x4 was recognized
-  * Pattern is "visible" with naked eye
+Graphic-Mode HP-GL/2
+    Gimp-Settings: Picture-Settings x&y-Resolution 600dpi; Ignore Page magins  
 * HP OfficeJet 4620
   * If you using original HP-Ink ...
     Success with generate pdf-page form OIDProducer 726a with sonix 1.5G 600dpi
   * Pattern is "visible" with naked eye
-* HP Laserjet 5
-  * Success on Windows 7 with HP driver
-    Printer Settings: 600x600dpi; Enhanced Print Functions ON; Print Optimizer ON; Economy-Mode OFF; REt ON; Graphic-Mode HP-GL/2
-    Gimp-Settings: Picture-Settings x&y-Resolution 600dpi; Ignore Page magins  
     
 Kyocera
 * Kyocera 4551ci 
