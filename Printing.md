@@ -58,10 +58,6 @@ HP
   * still trying from Ubuntu
 Graphic-Mode HP-GL/2
     Gimp-Settings: Picture-Settings x&y-Resolution 600dpi; Ignore Page magins  
-* HP OfficeJet 4620
-  * If you using original HP-Ink ...
-    Success with generate pdf-page form OIDProducer 726a with sonix 1.5G 600dpi
-  * Pattern is "visible" with naked eye
     
 Kyocera
 * Kyocera 4551ci 
