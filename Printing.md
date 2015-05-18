@@ -50,7 +50,8 @@ HP
    * Success:  Using original HP-Toner, made Problems with cheap Replacement-Toner (drivers like recognized from operating system as network printer)
 * HP Laserjet 5
   * Success on Windows 7 with HP driver
-    Printer Settings: 600x600dpi; Enhanced Print Functions ON; Print Optimizer ON; Economy-Mode OFF; REt ON; * HP Laserjet 5000N (600dpi) on Linux Ubuntu 14.04
+    Printer Settings: 600x600dpi; Enhanced Print Functions ON; Print Optimizer ON; Economy-Mode OFF; REt ON; 
+* HP Laserjet 5000N (600dpi) on Linux Ubuntu 14.04
   * No success when trying with various different settings, PDF printing, Gimp Gutenprint, ...
 * HP Laserjet 5500DN (600dpi) on Windows10, Windows7, Vista 
   * Success after using the HP Laserjet 5i driver (black only printer)
