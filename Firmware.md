@@ -10,7 +10,7 @@ The first column indicates the language OID code (it is the OID that is used to 
 
 It is currently untested how strict this is and what happens when you feed an update file of a different language to your pen. 
 
-For some languages there are (additional) update files that are named differently. In the scripts directory of od this project you'll find some scripts that take care of downloading most of the firmwares.
+For some languages there are (additional) update files that are named differently. In the scripts directory of this project you'll find some scripts that take care of downloading most of the firmwares.
 Upto now these have been identified/found on the Ravensburger site. 
 
 * for Germany
@@ -34,7 +34,7 @@ Upto now these have been identified/found on the Ravensburger site.
 * for Russia
     * Update3202MT_ru.upd
 
-It is currently unknown what `MT` in some of the file names stands for (maybe there are different hardware revisions that need a slightly different firmware; current suspision is that that MT firmware supports some mote Micron flash chips.). The `3202` is the short name of the main processor Chomptech ZC3202N.
+It is currently unknown what `MT` in some of the file names stands for (maybe there are different hardware revisions that need a slightly different firmware; current suspicion is that the MT firmware supports some more Micron flash chips.). The `3202` is the short name of the main processor Chomptech ZC3202N.
 
 
 # .tiptoi.log
@@ -62,7 +62,7 @@ The firmware version string seems to consist of maximum 10 characters. Current f
 * for Italy: "i0010" (20140213) or "i0012MT" (20131203)
 * for Russia: "r0007MT" (20140912)
 
-Clearly the first letter corresponds to the language except for the German firmware. Maybe this is because Germany was the first market and they introduced that naming scheme after the introduction on the German market. The 'N' in the German firmware could refer to the Chomptech processor being called ZC3202N.
+Clearly the first letter corresponds to the language except for the German firmware. Maybe this is because Germany was the first market and they added that naming scheme after the introduction on the German market. The 'N' in the German firmware could refer to the Chomptech processor being called ZC3202N.
 
 # Modes
 The pen can run in several modes:
@@ -165,7 +165,7 @@ The pen shows up with this data when plugged into a Linux PC and can be used jus
 ## USB Storage Boot Mode (firmware flashing)
 This mode _should_ (to be confirmed) allow to write a new firmware by the Anyka Burn Tool.  
 
-It's triggered by shortly connecting during start-up GPIO13 for example via a 1 kOhm resistor to ground. This can be easily done by connecting the pads in the marked area via a 1 kOhm resistor. A direct connection may work too but might maybe damage the pen.  For best reproduceability, the batteries should be removed for USB Storage Boot Mode.  
+It's triggered by shortly connecting GPIO13  during start-up, for example via a 1 kOhm resistor to ground. This can be easily done by connecting the pads in the marked area via a 1 kOhm resistor. A direct connection may work too but might maybe damage the pen.  For best reproduceability, the batteries should be removed for USB Storage Boot Mode.  
 
 As these two pads on the PCB are aligned with the two small holes in the battery compartment, it's not even necessary to open the pen to enter USB storage boot mode. The downside: a foil protects in older versions of the pen the two pads from outside access. With a slight modification of this foil, access via the two holes should be possible. For version B6 (4 GB) this workaround is not necessary because the foil has a cutout at right place.
 
