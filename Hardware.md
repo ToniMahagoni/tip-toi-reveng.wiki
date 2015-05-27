@@ -35,7 +35,7 @@ Changes from previous revision:
 
 # Revision B6 (2 GB)
 Changes from previous revision:
-* larger flash memore (2 GB instead of 512 MB)
+* larger flash memory (2 GB instead of 512 MB)
 * new version of encryption IC (ZC90B instead of ZC90)
 
 ![PCB overview](https://cloud.githubusercontent.com/assets/6303021/5909915/28065c3e-a5b5-11e4-84c3-bcb93c5d6bab.jpg)
@@ -46,7 +46,7 @@ Changes from previous revision:
 
 # Revision B6 (4 GB)
 
-* larger flash memore (4 GB instead of 2 GB)
+* larger flash memory (4 GB instead of 2 GB)
 
 ![front side of PCB](https://cloud.githubusercontent.com/assets/6303021/6306394/88476610-b933-11e4-946e-32baa63ea3ab.jpg)  
 ![back side of PCB](https://cloud.githubusercontent.com/assets/6303021/6306397/94943b5a-b933-11e4-9d2a-180674618de8.jpg)  
