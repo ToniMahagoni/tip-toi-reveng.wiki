@@ -181,7 +181,7 @@ The steps in one by one (method 1)
 3. Bridge GPIO13 and GND with a 1 kOhm resistor  
 4. Push the power button and remove the resistor after about 2 seconds. Now the pen should be in the USB Mass Storage Mode and the PC announce that a new device was found  
 
-Unfortunately there seem to exist different types of Tiptois and the steps above will only work if your pen does not automatically start up (even without batteries!) when connected by USB. If it does, the way to enter the Storage Boot Mode should be this (no power button involved):
+There seem to exist different types of Tiptois and the steps above will only work if your pen does not automatically start up (even without batteries!) when connected by USB. If it does, the way to enter the Storage Boot Mode should be this (no power button involved):  
 
 The steps in one by one (method 2)  
 1. Insert batteries  
