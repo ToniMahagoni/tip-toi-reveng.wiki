@@ -175,7 +175,7 @@ The pen has USB PID 038D and VID 04D6 in USB Storage Boot Mode and is recognized
 ![](https://cloud.githubusercontent.com/assets/6303021/6094668/8e8628c6-af34-11e4-8e17-63ef2af71007.gif)  
 (Technical detail: the string "Snowbird2_Massboot>" and some other bytes are sent via GPIO13 in UART protocol immediately after start-up)  
 
-The steps in one by one (method 1)
+The steps in one by one (method 1)  
 1. Remove the batteries  
 2. Connect the pen via USB to the PC  
 3. Bridge GPIO13 and GND with a 1 kOhm resistor  
