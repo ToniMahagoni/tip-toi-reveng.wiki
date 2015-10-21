@@ -183,7 +183,7 @@ The steps in one by one (method 1)
 
 Unfortunately there seem to exist different types of Tiptois and the steps above will only work if your pen does not automatically start up (even without batteries!) when connected by USB. If it does, the way to enter the Storage Boot Mode should be this (no power button involved):
 
-The steps in one by one (method 2)
+The steps in one by one (method 2)  
 1. Insert batteries  
 2. Turn on Tiptoi  
 3. Turn off Tiptoi  
