@@ -6,6 +6,7 @@
 * [Printing tutorial by Pronwan](https://www.youtube.com/watch?v=4AjvjFM8GzM) (German with English subtitles)
 * [Pronwan's prototype of a Monkey Island Adventure for Tiptoi] (https://www.youtube.com/watch?v=UieoGOHULVw&feature=youtu.be)
 * [Article about tttool in c't 08/15](http://www.heise.de/ct/ausgabe/2015-8-Eigene-Buecher-und-Spiele-fuer-den-Tiptoi-vertonen-2578001.html) (German)
+* [TipToi GPN15 Presentation by Joachim Breitner] (https://entropia.de/wiki/images/b/b3/GPN15-Tiptoi.pdf)
 
 
 # Software
@@ -16,7 +17,7 @@
 * [Here](http://husmanns.ch/?page_id=7) you can see how to replace a broken speaker.
 * [How to repair a broken Tiptoi speaker](https://www.youtube.com/watch?v=LfQDjs2rB0g) (German)
 * [Tiptoi hardware description] (https://books.google.de/books?id=xr5mqyeBUrQC&pg=PA74&lpg=PA74&dq=tiptoi+firmware&source=bl&ots=_qy1jaiefQ&sig=LtA403-5b3L9GNEampoz7AfBK8I&hl=de&sa=X&ei=2fSvVI3eJMm3PKWHgIgB&ved=0CEAQ6AEwBTgU#v=onepage&q=tiptoi%20firmware&f=false) Excerpt of a book that describes some details fo the Tiptoi hardware. It states the CPU is a ARM9 cpu.
-* a suitable replacement speaker is offered by Conrad: [Miniaturlautsprecher Geräusch-Entwicklung: 89 ± 3 dB 8 Ω Nennbelastbarkeit: 0.5 W 560 Hz ± 20 % Inhalt: 1 St., Bestell-Nr. 716777 - 62](http://www.conrad.de/ce/de/product/716777/Miniaturlautsprecher-Geraeusch-Entwicklung-89-3-dB-8-Nennbelastbarkeit-05-W-560-Hz-20-Inhalt-1-St?ref=searchDetail) 
+* a suitable replacement speaker is offered by Conrad: [Miniaturlautsprecher Geräusch-Entwicklung: 89 ± 3 dB 8 Ω Nennbelastbarkeit: 0.5 W 560 Hz ± 20 % Inhalt: 1 St., Bestell-Nr. 716777 - 62](http://www.conrad.de/ce/de/product/716777/Miniaturlautsprecher-Geraeusch-Entwicklung-89-3-dB-8-Nennbelastbarkeit-05-W-560-Hz-20-Inhalt-1-St?ref=searchDetail) 
 
 #Others
 * [Ravensburger](http://www.ravensburger.de), the vendor of the Tiptoi pen and related products.
