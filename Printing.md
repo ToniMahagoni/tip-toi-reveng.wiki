@@ -10,7 +10,7 @@ Here you can find information on how to sucessfully print OIDs along with a hard
 * print background and OIDs in two passes, first the background, then the OIDs
 * try bigger dots in your OID graphics
 * avoid any zooming
-* try doubling OID dot size for 600dpi. This can be done by specifying tttool oid-code -d 600d or -d 1200d. Alternatively (for example for existing PNG files) you can use this small shell script for achieving this using ImageMagick (by Sven Scholz) (save as double-oid.sh). This will overlay 3 further layers of the OID each shifted by one pixel (one layer right, one down, and one down+right):
+* try doubling OID dot size for 600dpi. This can be done by specifying `tttool oid-code -d 600d or -d 1200d`. Alternatively (for example for existing PNG files) you can use this small shell script for achieving this using ImageMagick (by Sven Scholz) (save as double-oid.sh). This will overlay 3 further layers of the OID each shifted by one pixel (one layer right, one down, and one down+right):
 
 ### 
     #!/bin/bash
