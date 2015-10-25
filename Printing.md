@@ -32,9 +32,9 @@ Brother
 * Brother DCP-7030 as a network printer (CUPS)
   * Moderate Success with HQ 1200 mode (The HQ 1200 option uses resolution enhancement to achieve a 1'200dpi-like print)
   * Recognition success dropped *after* changing toner cassette
-* Brother MFC-9340CDW as network printer from Mac OS X
+* Brother MFC-9340CDW as network printer from Mac OS X or Windows 7
   * Success with 600 dpi and doubled pixel size (tttool oid-code -d 600d), printed with Gimp. In Gimp set the resolution manually to 600 dpi for printing. 1200 dpi (neither plain nor doubled) did not work. Works on white background and fully saturated red/blue/green backgrounds at least.
-  * No success printing with Preview. I was unable to set the scaling so that it was printed unscaled at 600 dpi, always resulting in distortion which destroyed the OID patterns.
+  * No success printing with Mac OS X Preview. I was unable to set the scaling so that it was printed unscaled at 600 dpi, always resulting in distortion which destroyed the OID patterns.
 
 Epson
 * Epson Home XP 322 on Windows 7
