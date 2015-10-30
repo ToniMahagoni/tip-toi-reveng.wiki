@@ -178,7 +178,7 @@ The pen has USB PID 038D and VID 04D6 in USB Storage Boot Mode and is recognized
 The steps in one by one (method 1)  
 1. Remove the batteries  
 2. Connect the pen via USB to the PC  
-3. Bridge GPIO13 and GND with a 1 kOhm resistor  
+3. Bridge GPIO13 and GND with a ~1 kOhm (820 Ohm also works) resistor  
 4. Push the power button and remove the resistor after about 2 seconds. Now the pen should be in the USB Mass Storage Mode and the PC announce that a new device was found  
 
 There seem to exist different types of Tiptois and the steps above will only work if your pen does not automatically start up (even without batteries!) when connected by USB. If it does, the way to enter the Storage Boot Mode should be this (no power button involved):  
@@ -189,6 +189,6 @@ The steps in one by one (method 2)
 3. Turn off Tiptoi  
 4. Wait for ~10s  
 5. Connect the pen via USB to the PC  
-6. Bridge GPIO13 and GND with a 1 kOhm resistor  
+6. Bridge GPIO13 and GND with a ~1 kOhm (820 Ohm also works) resistor  
 
 The USB Storage Boot Mode can be left by restarting the pen.
