@@ -13,9 +13,9 @@ The tttool accepts non-raw OID codes to identify products and items.
 The codes seem to be used in the following way (please correct if wrong):
 * 0 onwards: Product Ids (WWW_Bauernhof 1, WWW_Weltatlas 45, ...)
 * 999 downwards: Languages
-* 1000..16383: Items.
+* 1000..14999: Items.
 
 For your own projects, it is suggested to use:
 * 900 onwards: Product Ids.
-* 1000..16383: Items.
+* 1000..14999: Items.
 
