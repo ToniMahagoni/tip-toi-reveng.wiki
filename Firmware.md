@@ -48,14 +48,14 @@ There's a hidden file on the pen which indicates the language of the stick. Here
 This file consists of four "lines":
 
 * the serial number of the pen (has been replaced by XX in this example).
-* firmware version (a string that can be found in the firmware update files as well.) 
+* firmware version (a string that can be found in the firmware update files as well.)  This is updated on every boot of the pen.
 * the language of the pen's firmware
 * the processor name
 
 If you remove the file .tiptoi.log the pen must be activated again using an activation sheet.
 
 # Firmware Version String
-The firmware version string seems to consist of maximum 10 characters. Current firmwares have five or seven character versions. The all start with one letter followed by a four digit number, some of them have 'MT' appended to the number. Firmwares current at 2015-02-06 show these versions:
+The firmware version string seems to consist of maximum 10 characters. Current firmwares have five or seven character versions. The all start with one letter followed by a four digit number, some of them have 'MT' appended to the number. Firmwares for ZC3202N based devices show these versions (last check: 2015-02-06)
 * for Germany: "N0038" (20120419)
 * for France: "f0021" (20131120) or "f0023MT" (20131120)
 * for the Netherlands: "h0013" (20130117) or "h0013MT" (20131003)
@@ -63,6 +63,8 @@ The firmware version string seems to consist of maximum 10 characters. Current f
 * for Russia: "r0007MT" (20140912)
 
 Clearly the first letter corresponds to the language except for the German firmware. Maybe this is because Germany was the first market and they added that naming scheme after the introduction on the German market. The 'N' in the German firmware could refer to the Chomptech processor being called ZC3202N.
+
+For the ZC3201 based devices the current firmware is v136 (last check 2015-02-06).
 
 # Modes
 The pen can run in several modes:
@@ -181,7 +183,7 @@ The steps in one by one (method 1)
 3. Bridge GPIO13 and GND with a ~1 kOhm (820 Ohm also works) resistor  
 4. Push the power button and remove the resistor after about 2 seconds. Now the pen should be in the USB Mass Storage Mode and the PC announce that a new device was found  
 
-There seem to exist different types of Tiptois and the steps above will only work if your pen does not automatically start up (even without batteries!) when connected by USB. If it does, the way to enter the Storage Boot Mode should be this (no power button involved):  
+For the ZC3201 bases devices this procedure will not work. These pens do automatically start up (even without batteries!) when connected by USB. The way to enter the Storage Boot Mode should then be this (no power button involved):  
 
 The steps in one by one (method 2)  
 1. Insert batteries  
