@@ -8,8 +8,6 @@ Firmware updates are done by placing .upd files on the pen. There's a file calle
 
 The first column indicates the language OID code (it is the OID that is used to initialize a new pen to use a specific language. Every new pen is delivered with an activation sheet with a printed field that contains that OID to be read (once) by the pen), the second column is the word the pen is looking for in GME files to match the language of the pen. And the third column is - obviously - the name of the corresponding update file for that language. 
 
-It is currently untested how strict this is and what happens when you feed an update file of a different language to your pen. 
-
 For some languages there are (additional) update files that are named differently. In the scripts directory of this project you'll find some scripts that take care of downloading most of the firmwares.
 Upto now these have been identified/found on the Ravensburger site. 
 
@@ -62,9 +60,14 @@ The firmware version string seems to consist of maximum 10 characters. Current f
 * for Italy: "i0010" (20140213) or "i0012MT" (20131203)
 * for Russia: "r0007MT" (20140912)
 
-Clearly the first letter corresponds to the language except for the German firmware. Maybe this is because Germany was the first market and they added that naming scheme after the introduction on the German market. The 'N' in the German firmware could refer to the Chomptech processor being called ZC3202N.
+Clearly the first character corresponds to the language except for the German firmware (Maybe the reason for this is Germany was the first market and they added that naming scheme after the introduction on the German market). The 'N' in the German firmware could refer to the Chomptech processor being called ZC3202N.
 
 For the ZC3201 based devices the current firmware is v136 (last check 2015-02-06).
+
+#Switch the language of the pen
+* swap the number of the desired language with the number of the current language in `LanguageInfo.txt`. If the file is missing you can create one yourself, see above for the format
+* place the update file of the new language on the pen (the correct filename is to be found in `LanguageInfo.txt`) 
+* boot pen. It will tell you (in the new language) that is updating, then reboot
 
 # Modes
 The pen can run in several modes:
