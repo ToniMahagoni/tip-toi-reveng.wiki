@@ -175,7 +175,7 @@ As these two pads on the PCB are aligned with the two small holes in the battery
 
 The pen has USB PID 038D and VID 04D6 in USB Storage Boot Mode and is recognized by the computer like this:  
 ![](https://cloud.githubusercontent.com/assets/6303021/6094668/8e8628c6-af34-11e4-8e17-63ef2af71007.gif)  
-(Technical detail: the string "Snowbird2_Massboot>" and some other bytes are sent via GPIO13 in UART protocol immediately after start-up)  
+(Technical detail: the string "Snowbird2_Massboot>" and some other bytes are sent via GPIO13 in UART protocol with 38400 bps immediately after start-up)  
 
 The steps in one by one (method 1)  
 1. Remove the batteries  
