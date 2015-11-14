@@ -180,15 +180,22 @@ The pen has USB PID 038D and VID 04D6 in USB Storage Boot Mode and is recognized
 ![](https://cloud.githubusercontent.com/assets/6303021/6094668/8e8628c6-af34-11e4-8e17-63ef2af71007.gif)  
 (Technical detail: the string "Snowbird2_Massboot>" and some other bytes are sent via GPIO13 in UART protocol with 38400 bps immediately after start-up)  
 
-The steps in one by one (method 1)  
+The steps in one by one (method 1, for B6 models)  
 1. Remove the batteries  
 2. Connect the pen via USB to the PC  
 3. Bridge GPIO13 and GND with a ~1 kOhm (820 Ohm also works) resistor  
 4. Push the power button and remove the resistor after about 2 seconds. Now the pen should be in the USB Mass Storage Mode and the PC announce that a new device was found  
 
+The steps in one by one (method 2, for B5 models)  
+1. Remove the batteries  
+2. Insert the batteries
+3. Connect the pen via USB to the PC  
+4. Bridge GPIO13 and GND with a ~1 kOhm (820 Ohm also works) resistor  
+5. Push the power button and remove the resistor after about 2 seconds. Now the pen should be in the USB Mass Storage Mode and the PC announce that a new device was found  
+
 For the ZC3201 bases devices this procedure will not work. These pens do automatically start up (even without batteries!) when connected by USB. The way to enter the Storage Boot Mode should then be this (no power button involved):  
 
-The steps in one by one (method 2)  
+The steps in one by one (method 3, for A4 models)
 1. Insert batteries  
 2. Turn on Tiptoi  
 3. Turn off Tiptoi  
