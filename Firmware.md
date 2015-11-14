@@ -195,7 +195,7 @@ The steps in one by one (method 2, for B5 models)
 
 For the ZC3201 bases devices this procedure will not work. These pens do automatically start up (even without batteries!) when connected by USB. The way to enter the Storage Boot Mode should then be this (no power button involved):  
 
-The steps in one by one (method 3, for A4 models)
+The steps in one by one (method 3, for A4 models)  
 1. Insert batteries  
 2. Turn on Tiptoi  
 3. Turn off Tiptoi  
