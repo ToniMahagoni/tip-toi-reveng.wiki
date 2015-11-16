@@ -77,7 +77,7 @@ The pen can run in several modes:
 * usb storage boot mode (flash firmware)
 
 ## Test mode
-Hold the volume-down button while pressing the power-on button to enter this mode. The pen must not be connected via USB!
+Hold the volume-down button while pressing the power-on button to enter this mode (with the new Player Stick you might want to hold the skip-backwards button while pressing the power-on button to do so). The pen must not be connected via USB!
 In this mode, pressing volume-up and volume-down switches between different testing modes:
 * reading the recognized OID in Chinese
 * test of the OID circuitry
