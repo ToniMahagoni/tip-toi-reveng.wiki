@@ -5,30 +5,36 @@ Here is a list of the hardware revision that have been seen so far. See below fo
 <sub>Feature/Revision</sub> | <sub>A4         | <sub>B5           | <sub>B6 (2GB)     | <sub>B6 (4GB)   | <sub>(new pen with mp3 player) (4GB) |
 -----------------------|-------------------|-------------------|-------------------|-----------------|-----------------|
 <sub>**Date**          | <sub>2010.3.26    | <sub>2010.11.29   | <sub>2012.2.14    | <sub>2012.2.14  | ? |
-<sub>**PCB Revision**  | <sub>1391A4  | <sub>1391B5       | <sub>1391B6       | <sub>1391B6  | ? |
-<sub>**Controller**  | <sub>ZC3201       | <sub>ZC3202N      | <sub>ZC3202N      | <sub>ZC3202N      | ? |
-<sub>**Flash size**    | <sub>512 MB        | <sub>512 MB        | <sub>2 GB          | <sub>4 GB        | ? |
-<sub>**Usable flash size** | <sub>464 MB | <sub>464 MB | <sub>1.71 GB | <sub> | ? |
-<sub>**Flash type**  | <sub>HY27UF084G2B | <sub>HY27UF084G2B | <sub>H27UAG8T2BTR | <sub>MT29F32G08CBACA | ? |
+<sub>**PCB Revision**  | <sub>1391A4       | <sub>1391B5       | <sub>1391B6       | <sub>1391B6     | ? |
+<sub>**Controller**    | <sub>ZC3201       | <sub>ZC3202N      | <sub>ZC3202N      | <sub>ZC3202N    | ? |
+<sub>**Quartz**        | <sub>24 MHz       | <sub>?            | <sub>12 MHz       | <sub>12 Mhz     | ? |
+<sub>**Flash size**    | <sub>512 MB       | <sub>512 MB       | <sub>2 GB         | <sub>4 GB       | ? |
+<sub>**Usable flash size** | <sub>464 MB   | <sub>464 MB       | <sub>1.71 GB      | <sub>           | ? |
+<sub>**Flash type**    | <sub>HY27UF084G2B | <sub>HY27UF084G2B | <sub>H27UAG8T2BTR | <sub>MT29F32G08CBACA | ? |
 <sub>**EEPROM**        | <sub>FM24C02B     | <sub>FM24C02B     | <sub>FM24C02B     | <sub>FM24C02B   | ? |
 <sub>**Encryption IC** | <sub>ZC90         | <sub>ZC90         | <sub>ZC90B        | <sub>ZC90B      | ? |
-<sub>**Fuse RT1**|<sub>no|<sub>yes|<sub>yes|<sub>yes| ? |
+<sub>**Fuse RT1**      |<sub>no            | <sub>yes          |<sub>yes           | <sub>yes         | ? |
 <sub>**Amplifier**     | <sub>8891UL       |                   | <sub>8891UL       | <sub>8891UL     | ? |
 <sub>**Speaker**       | <sub>8 Ohm, 0.3 W |                   |                   |                 | ? |
-<sub>**OID Decoder**   |         | <sub>SN9P601FG-301     |<sub>SN9P601FG-301 | <sub>SN9P601FG-301   | ? |
+<sub>**OID Decoder**   | <sub>SN9P601FG-301| <sub>SN9P601FG-301|<sub>SN9P601FG-301 | <sub>SN9P601FG-301   | ? |
 <sub>**S/N**           | <sub>AB......<br> G0......     | <sub>AD......          | <sub>CA......?<br> CC......<br> CD......     | <sub>DC......?<br> DD......?| ? |
 ***
 
 # Revision A4
 This is the first version which was available on the market.
 
-(please provide images of front and back side)
+![front of PCB](https://cloud.githubusercontent.com/assets/6303021/11637874/590dbcd4-9d24-11e5-9c74-2b9de0e0331b.jpg)
+
+![back of PCB](https://cloud.githubusercontent.com/assets/6303021/11637884/61e3328a-9d24-11e5-8a6c-05dcce3eb808.jpg)
+
 
 ***
 
 # Revision B5
 Changes from previous revision:
-* improved controller (ZC3202N instead of ZC3201)  
+* improved controller ZC3202N instead of ZC3201  
+  * 10 x 10 mm² body size -> 7 x 7 mm² body size  
+  * 0.5 mm pin pitch -> 0.4 mm pin pitch
 
 (please provide images of front and back side)
 
@@ -39,9 +45,9 @@ Changes from previous revision:
 * larger flash memory (2 GB instead of 512 MB)
 * new version of encryption IC (ZC90B instead of ZC90)
 
-![PCB overview](https://cloud.githubusercontent.com/assets/6303021/5909915/28065c3e-a5b5-11e4-84c3-bcb93c5d6bab.jpg)
+![front of PCB](https://cloud.githubusercontent.com/assets/6303021/5909915/28065c3e-a5b5-11e4-84c3-bcb93c5d6bab.jpg)
 
-![back side of PCB](https://cloud.githubusercontent.com/assets/6303021/6091853/051aae6e-aec0-11e4-95d3-6fd14e4cb3ee.jpg)
+![back of PCB](https://cloud.githubusercontent.com/assets/6303021/6091853/051aae6e-aec0-11e4-95d3-6fd14e4cb3ee.jpg)
 
 ***
 
