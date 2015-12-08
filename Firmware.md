@@ -78,13 +78,16 @@ The pen can run in several modes:
 
 ## Test mode
 Hold the volume-down button while pressing the power-on button to enter this mode (with the new Player Stick you might want to hold the skip-backwards button while pressing the power-on button to do so). The pen must not be connected via USB!
-In this mode, pressing volume-up and volume-down switches between different testing modes:
-* reading the recognized OID in Chinese
-* test of the OID circuitry
-* play test tone
-* perform checksumming on some parts of the firmware and some testfiles
 
-(it would be helpful if someone capable of Chinese could translate the spoken texts)
+When entering that mode you first hear (in chinese) "Testmode" ("Toshe mo she"), "Start test of program" (Cashe toshe ton tjio") followed by "Program test pass" ("ton tjio toshe dchin tao") or "Program test fail" ("ton tjio toshe she by"). You can now run some tests by pressing "+". Each press leads to the next test (in the order described here) being started:
+   * "Start test of the tip of the pen" ("cashe toshe beat ho") followed by "Test of the tip of the pen passed" ("beat ho toshe dchin tao") or "Communication to the tip of the pen failed" ("beat ho toshe she by")
+   * "Start test of encryption procedure"  ("cashe toshe dja mee"), afterwards it takes some time where no action is possible, then you'll hear "Encryption procedure test passed" ("dja mee toshe dchang gung") or "Encryption procedure test failed" ("dja mee toshe she by"). This possibly uses the `TestFile` directory on the pen.
+   * `TestTone/Test1KHz.wav` is played three times.
+   * nothing happens any more
+
+Instead of pressing "+" you can also press "-" to start these tests in order:
+   * "Start test of UDISK file" ("Cashe toshe upau in dje") followed by "Test of UDISK file passed"  ("jon de toshe dchin tao") or "Test of UDISK file failed" ("jon de toshe she by")
+   * "if you want to hear the manual for that game tip the info sign on the game plan" (not in chinese but in the language of the pen) in a loop. Sometimes you can leave this mode by pressing "+" and the pen will jump to   one of the tests described in the "+" section.
 
 In test mode you cannot change the volume or stop playback of test samples.
 
