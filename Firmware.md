@@ -191,7 +191,7 @@ The steps in one by one (method 1, for B6 models)
 
 The steps in one by one (method 2, for B5 models)  
 1. Remove the batteries  
-2. Insert the batteries
+2. Insert the batteries  
 3. Connect the pen via USB to the PC  
 4. Bridge GPIO13 and GND with a ~1 kOhm (820 Ohm also works) resistor  
 5. Push the power button and remove the resistor after about 2 seconds. Now the pen should be in the USB Mass Storage Mode and the PC announce that a new device was found  
