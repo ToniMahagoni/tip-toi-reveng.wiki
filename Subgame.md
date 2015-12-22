@@ -3,9 +3,9 @@
 ## Header
 
     000170ff  00 00 00 00 00 00 01 00  01 00 00 00 00 00 00 00 
-              uu uu uu uu uu uu uu uu  uu uu uu uu uu uu uu uu
+              u0 u0 u1 u1 u2 u2 u3 u3  u4 u4 u5 u5 u6 u6 u7 u7
     0001710f  00 00 00 00 02 00 8e 05  9f 05 00 00 21 00 79 05 
-              uu uu uu uu aa aa bb bb  bb bb cc cc ee ee ff ff
+              u8 u8 u9 u9 aa aa bb bb  bb bb cc cc ee ee ff ff
     0001711f  7a 05 7b 05 7c 05 7d 05  83 05 84 05 85 05 86 05
               ff ff ff ff ff ff ff ff  ff ff ff ff ff ff ff ff
     0001712f  87 05 88 05 89 05 8a 05  8b 05 8c 05 8d 05 8e 05 
@@ -21,7 +21,16 @@
     0001717f  33 77 01 00 
               gg gg gg gg
 
-**u:** 20 byte, unknown  
+**u0:** 16bit, unknown  
+**u1:** 16bit, unknown  
+**u2:** 16bit, unknown  
+**u3:** 16bit, unknown  
+**u4:** 16bit, unknown  
+**u5:** 16bit, unknown  
+**u6:** 16bit, unknown  
+**u7:** 16bit, unknown  
+**u8:** 16bit, unknown  
+**u9:** 16bit, unknown  
 **a:** 16bit count  
 **b:** a * 16bit oids, OIDs that represent a correct answer  
 **c:** 16bit count  
