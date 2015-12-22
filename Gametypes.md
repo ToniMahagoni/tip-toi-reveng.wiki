@@ -1,19 +1,19 @@
 * **gametype 0**  
 ?!?
 * **gametype 1**  
-basic game, find one ore more of the correct OID
+basic game, find the correct OID or a list of OIDs
 * **gametype 2**  
 "ich sehe was, was du nicht siehst", find the correct OID, get x hints in x+1 tries
 * **gametype 3**  
-only in "Bauernhof" (in different languages)  
+only in "Bauernhof" (in different languages): "find the animal babies"  
 * **gametype 4**  
-"ich packe meinen koffer"  
+find 1 to n objects   
 1st round: find object a  
 2nd round: find objects a,b  
 3rd round: find objects a,b,c  
 and so on  
 * **gametype 5**  
-only in "Bauernhof" (in different languages)  
+only in "Bauernhof" (in different languages): "find the different cereals"  
 * **gametype 6**  
 basic game with bonus-game  
 [[Examples|Gametype-6---Examples]]
