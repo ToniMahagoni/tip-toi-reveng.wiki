@@ -65,7 +65,7 @@ For each playlist in the playlistlist g u contains a 16bit value. At the end of 
 Example: u contains [5,3,1,0,0,0,0,0,0,0].  
 This means: If the player has 5 or more correct answers, the first playlist of g is played, when the player has 3 or 4 correct answers, the second playlist is played, if he has at least one correct answer, playlist 3 is played else playlist 4.  
 **For gametype 6 the behaviour is different.**  
-The first two values are about the main game, the others about the bonus game.
+The first two values are about the main game, the others about the bonus game.  
 Example: u contains [8,0,1,0,0,0,0,0,0,0].  
 This means: If the player has 8 or more correct answers in the main game, the 1st playlist of g is played, else the 2nd playlist is played.  
 If the player has 1 or more correct answers in the bonus game, the 3rd playlist of g is played, else the 4th.  
