@@ -25,7 +25,7 @@
 **u1:** 16bit, unknown  
 **u2:** 16bit, unknown  
 **u3:** 16bit, unknown, maybe, how often this subgame may be triggered per game  
-**u4:** 16bit, unknown, in gametype 2 it seems to be the maximum number of tries (e.g. 4 means three wrong tries with trhee hints and then one more try left)  
+**u4:** 16bit, unknown, in gametype 2 it seems to be the maximum number of tries (e.g. 4 means for 3 wrong tries you get a hint and the 4th wrong try ends the game)  
 **u5:** 16bit, unknown  
 **u6:** 16bit, unknown  
 **u7:** 16bit, unknown  
