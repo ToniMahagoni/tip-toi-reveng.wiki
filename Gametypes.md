@@ -22,7 +22,7 @@ Bauernhof 8th game, Straßenverkehr 8th game
 fun-fact: you can start a game on any other page and then point to one of the stars to switch the game  
 * **gametype 9** 
 ?!?
-* **gametype 10 **  
+* **gametype 10**  
 only used in "Englisch-Detektive" and "Musik" (in different languages)  
 * **gametype 11**  
 only used in "Englisch-Detektive" (in different languages)  
