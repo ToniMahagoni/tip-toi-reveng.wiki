@@ -41,19 +41,19 @@
 **Playlistlist 1:**  
 startsound for subgame  
 **Playlistlist 2:**  
-correct answer, difference to playlistlist 9 unknown (gametype 3)  
+correct answer, difference to playlistlist 9 unknown
 **Playlistlist 3:**  
-unknown  
+wrong answer, difference to playlistlist 8 unknown
 **Playlistlist 4:**  
 wrong page (OID not in list f, usually: "please flip back to page xx")  
 **Playlistlist 5:**  
-correct answer, but not for the first time (OID in list b, but has already been pointed to) [Gametype 3]  
+gametype 3: correct answer, but not for the first time (OID in list b, but has already been pointed to)  
 **Playlistlist 6:**  
 gametype 1: invalid OID on this page (OID in list f, but not in list b or list d)  
-gametype 2: list of hints to find the correct object, played from left to right (after 1st, 2nd, 3rd... try)  
+gametype 2: list of hints to find the correct OID, played from left to right (after 1st, 2nd, 3rd... try)  
 **Playlistlist 7:**  
-correct answer, subgame finished (OID in list b and no more to find)  
+correct answer, subgame finished (OID in list b and no more OIDs to find)  
 **Playlistlist 8:**  
 wrong answer (OID in list d)  
 **Playlistlist 9:**  
-correct answer, difference to playlistlist 2 unknown (gametype 3)  
+correct answer, difference to playlistlist 2 unknown
