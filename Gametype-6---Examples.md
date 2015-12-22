@@ -1,4 +1,5 @@
 ### Straßenverkehr, 5th game
+7 subgames, 7 rounds, 3 bonus-subgames, 3 bonus-rounds
 
     0x000177C0:                         06 00 07 00 07 00 03 00
                                         aa aa bb bb rr rr cc cc
@@ -24,6 +25,7 @@
                 gg gg jj jj jj jj
 
 ###Straßenverkehr, 10th game
+10 subgames, 10 rounds, 2 bonus-subgames, 1 bonus-round
 
     0x00018EF0:                         06 00 0A 00 0A 00 02 00
                                         aa aa bb bb rr rr cc cc
@@ -42,6 +44,8 @@
     0x00018F90: 01 00 16 97 01 00 18 97 01 00 1A 97 01 00
  
 ###Bauernhof, 6th game
+5 subgames, 5 rounds, 4 bonus-subgames, 3 bonus-rounds
+
      0x00018EE0:                      06 00 05 00 05 00 04 00 03
                                       aa aa bb bb rr rr cc cc ss
      0x00018EF0: 00 05 00 00 00 04 00 03 00 49 06 00 00 6F 00 DE
@@ -66,6 +70,7 @@
                  jj
 
 ###Bauernhof, 7th game
+8 subgames, 3 rounds, 0 bonus-subgames
 
     0x00019740:                                              07
                                                              aa
@@ -89,6 +94,7 @@
                 gg jj jj jj jj
 
 ###Musik, 3rd game
+9 subgames, 5 rounds, 8 bonus-subgames, 5 bonus-rounds
 
     0x0001DA60:       06 00 09 00 05 00 08 00 05 00 03 00 00 00
                       aa aa bb bb rr rr cc cc ss ss tt tt ii ii
@@ -116,6 +122,7 @@
                 gg gg gg gg gg gg gg gg jj jj jj jj
 
 ###Musik, 5th game
+9 subgames, 5 rounds, 1 bonus-subgame, 1 bonus-round
 
     0x0001F240:                         06 00 09 00 05 00 01 00
                                         aa aa bb bb rr rr cc cc
