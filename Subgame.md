@@ -1,8 +1,9 @@
-subgame
+Subgame
 -------
     000170ff  00 00 00 00 00 00 01 00  01 00 00 00 00 00 00 00 
+              uu uu uu uu uu uu uu uu  uu uu uu uu uu uu uu uu
     0001710f  00 00 00 00 02 00 8e 05  9f 05 00 00 21 00 79 05 
-                          aa aa bb bb  bb bb cc cc ee ee ff ff
+              uu uu uu uu aa aa bb bb  bb bb cc cc ee ee ff ff
     0001711f  7a 05 7b 05 7c 05 7d 05  83 05 84 05 85 05 86 05
               ff ff ff ff ff ff ff ff  ff ff ff ff ff ff ff ff
     0001712f  87 05 88 05 89 05 8a 05  8b 05 8c 05 8d 05 8e 05 
@@ -18,11 +19,23 @@ subgame
     0001717f  33 77 01 00 
               gg gg gg gg
 
-unknown = 20 byte  
-a = 16bit count  
-b = a * 16bit oids : OIDs that represent a correct answer   
-c = 16bit count  
-d = c * 16bit oid : unknown  
-e = 16bit count  
-f = e * 16bit oid : all OIDs of the page the game belongs to. Pointing at an OID that is not contained in this list results in "please flip back to page xx" being played (4th playlist in g)   
-g = 9 (seems hardcoded) * 32bit pointer to playlistlist  
+**u:** 20 byte, unknown  
+**a:** 16bit count  
+**b:** a * 16bit oids : OIDs that represent a correct answer   
+**c:** 16bit count  
+**d:** c * 16bit oid : Optional: OIDs that represent a wrong answer (e.g. red star=correct, green star=wrong)
+**e:** 16bit count  
+**f:** e * 16bit oid : all OIDs of the page the game belongs to.
+**g:** 9 (seems hardcoded) * 32bit pointer to playlistlist  
+
+Playlistlists
+-------
+**Playlistlist 1:** startsound for subgame  
+**Playlistlist 2:** correct answer, difference to playlistlist 9 unknown (gametype 3)  
+**Playlistlist 3:**  
+**Playlistlist 4:** wrong page (OID not in list f, usually: "please flip back to page xx")  
+**Playlistlist 5:** correct answer, but not for the first time (OID in list b, but has already been pointed to) [Gametype 3]  
+**Playlistlist 6:** invalid OID on this page (OID in list f, but not in list b or list d)  
+**Playlistlist 7:** correct answer, subgame over (OID in list b and no more to find)  
+**Playlistlist 8:** wrong answer (OID in list d)  
+**Playlistlist 9:** correct answer, difference to playlistlist 2 unknown (gametype 3)  
