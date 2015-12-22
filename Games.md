@@ -25,7 +25,7 @@ Example (Bauernhof, 6th game):
     0x00018F80: 00
                 jj
 
-* **a:** 16bit type (type 253 is special see below)  
+* **a:** 16bit **[[gametype|gametypes]]**  
 * **b:** 16bit count: number of **[[subgames]]**  
 * **r:** 16bit number of rounds to play in this game  
 * **c:** 16bit for **[[gametype 6|Gametype-6---Examples]]**: number of subgames of the bonusgame; possible values for other gametypes are 0 and 1  
@@ -101,8 +101,6 @@ now it differs on gametype
 
 **other gametypes**  
 * nothing
-
-### [[Gametypes]]
 
 ### playlistlist
 Example:
