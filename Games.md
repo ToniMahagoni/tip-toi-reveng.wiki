@@ -29,7 +29,7 @@ Example: Bauernhof 6th game
 **b:** 16bit count: number of subgames  
 **r:** 16bit number of rounds to play in this game  
 **c:** 16bit count, for gametype 6 followed by c*16bit; seen values for other gametyptes are 0 and 1  
-**i:** c*16bit
+**i:** c*16bit  
 **z:** 16bit: number of rounds to start with the "pre next round" sound, after that play the "pre last round" sound  
 **y:** 16bit: this defines the OID that triggers the "repeat last media" action  
 **x:** 16bit unknown (3151 in "Englisch Detektive")  
