@@ -88,6 +88,7 @@ Type 253 is special and only consists of the value 0x00fd. It is supposed that t
 
 ### playlistlist
 Example:
+
     000176f1 01 00 f7 76 01 00
              aa aa bb bb bb bb
 
@@ -96,24 +97,29 @@ Example:
 
 ### playlist
 Example:
+
     000176f7 02 00 b3 01 ba 01
              aa aa bb bb bb bb
-**a:** 16bit count
-**b:** a * 16bit id of media to be played
+
+**a:** 16bit count  
+**b:** a * 16bit id of media to be played  
 
 ### oidlist
 Example:
+
     0x00019FA0:                            03 00 96 06 97 06 98
                                            aa aa bb bb bb bb bb
     0x00019FB0: 06
                 bb
-**a:** 16bit count
-**b:** a * 16bit oids
+
+**a:** 16bit count  
+**b:** a * 16bit oids  
 
 ###gameidlist
-
 Example:
+
     0x00019FB0:    03 00 09 00 0A 00 0B 00
                    aa aa bb bb bb bb bb bb
-**a:** 16bit count
-**b:** a * 16bit game ids
+
+**a:** 16bit count  
+**b:** a * 16bit game ids  
