@@ -82,7 +82,7 @@ now it differs on gametype
 * **j:** 1 * 32bit pointer to playlist  
 
 **gametype 7**  
-* **j:** 1 * 32bit pointer to playlistlist  
+* **j:** 1 * 32bit pointer to subgamelistlist
 
 **gametype 8**  
 * **j:** 1 * 32bit pointer to oidlist  
