@@ -40,11 +40,11 @@ Example (Bauernhof 6th game):
 * **v:** 16bit, unknown (222 in all Bauernhof games, 3150 in "Englisch Detektive")  
 222 is not a valid OID for "Bauernhof", 3150 is an empty script in "Englisch Detektive"  
 * **d:** 5 (seems hardcoded) * 32bit pointers to playlistlist
-* * playlistslist 1: played when the game starts  
-* * playlistslist 2: played when the next level has been reached (game types 1, 4 and 40)  
-* * playlistslist 3: played after the game is finished (one playlist is selected randomly)  
-* * playlistslist 4: played at the beginning of a round  
-* * playlistslist 5: played at beginning to the last round  
+ * playlistslist 1: played when the game starts  
+ * playlistslist 2: played when the next level has been reached (game types 1, 4 and 40)  
+ * playlistslist 3: played after the game is finished (one playlist is selected randomly)  
+ * playlistslist 4: played at the beginning of a round  
+ * playlistslist 5: played at beginning to the last round  
 * **h:** 2 * 32bit pointers to playlistlist (only for game type 6, not in this example). Judging from the referenced media found here in some products these playlists seem to be ignored. Sometimes the playlists are identical to the last two of the d.  
  * playlists at the beginning of a round  
  * playlists played at beginning to the last round   
