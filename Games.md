@@ -27,56 +27,57 @@ Example (Bauernhof 6th game):
 
 * **a:** 16bit type (type 253 is special see below)  
 * **b:** 16bit count: number of subgames  
-**r:** 16bit number of rounds to play in this game  
-**c:** 16bit count, for gametype 6 followed by c * 16bit; seen values for other gametyptes are 0 and 1  
-**i:** c * 16bit  
-**z:** 16bit: number of rounds to start with the "pre next round" sound, after that play the "pre last round" sound  
-**y:** 16bit: this defines the OID that triggers the "repeat last media" action  
-**x:** 16bit, unknown (3151 in "Englisch Detektive")  
+* **r:** 16bit number of rounds to play in this game  
+* **c:** 16bit count, for gametype 6 followed by c * 16bit; seen values for other gametyptes are 0 and 1  
+* **i:** c * 16bit  
+* **z:** 16bit: number of rounds to start with the "pre next round" sound, after that play the "pre last round" sound  
+* **y:** 16bit: this defines the OID that triggers the "repeat last media" action  
+* **x:** 16bit, unknown (3151 in "Englisch Detektive")  
 3151 is an empty script in "Englisch Detektive"  
-**w:** 16bit, unknown (111 in all "Bauernhof" games, 3152 in "Englisch Detektive")  
-111 is not a valid OID for "Bauernhof", 3152 is an empty script in "Englisch Detektive"  
-**v:** 16bit, unknown (222 in all Bauernhof games, 3150 in "Englisch Detektive")  
+* **w:** 16bit, unknown (111 in all "Bauernhof" games, 3152 in "Englisch Detektive")  
+111 is not a valid OID for "Bauernhof"  
+3152 is an empty script in "Englisch Detektive"  
+* **v:** 16bit, unknown (222 in all Bauernhof games, 3150 in "Englisch Detektive")  
 222 is not a valid OID for "Bauernhof", 3150 is an empty script in "Englisch Detektive"  
-**d:** 5 (seems hardcoded) * 32bit pointers to playlistlist
-playlistslist 1: played when the game starts  
-playlistslist 2: played when the next level has been reached (game types 1, 4 and 40)  
-playlistslist 3: played after the game is finished (one playlist is selected randomly)  
-playlistslist 4: played at the beginning of a round  
-playlistslist 5: played at beginning to the last round  
-**h:** 2 * 32bit pointers to playlistlist (only for game type 6, not in this example). Judging from the referenced media found here in some products these playlists seem to be ignored. Sometimes the playlists are identical to the last two of the d.  
-    - playlists at the beginning of a round  
-    - playlists played at beginning to the last round   
-**e:** b * 32bit pointers to [[subgames]]  
-**f:** c * 32bit pointers to second set of subgames  
-**u:** 10 (this seems hardcoded) * 16bit. For each playlist in the playlistlist g u contains a 16bit value. At the end of the game u is checked from left to right. Each number in u is compared against the number of correct answers that the player has achieved throughout the game. The first number in u that is <= the number of correct answers defines the playlist to be played. u must be ordered in descending order. Example: u contains [5,3,1,0,0,0,0,0,0,0]. This means: if the player has 5 or more correct answers, the first playlist of g is played, when the player has 3 or 4 correct answers, the second playlist is played, if he has at least one correct answer, playlist 3 is played else playlist 4.  
-**g:** 10 (seems hardcoded) * 32bit pointer to playlistlist  
+* **d:** 5 (seems hardcoded) * 32bit pointers to playlistlist
+* * playlistslist 1: played when the game starts  
+* * playlistslist 2: played when the next level has been reached (game types 1, 4 and 40)  
+* * playlistslist 3: played after the game is finished (one playlist is selected randomly)  
+* * playlistslist 4: played at the beginning of a round  
+* * playlistslist 5: played at beginning to the last round  
+* **h:** 2 * 32bit pointers to playlistlist (only for game type 6, not in this example). Judging from the referenced media found here in some products these playlists seem to be ignored. Sometimes the playlists are identical to the last two of the d.  
+* * playlists at the beginning of a round  
+* * playlists played at beginning to the last round   
+* **e:** b * 32bit pointers to [[subgames]]  
+* **f:** c * 32bit pointers to second set of subgames  
+* **u:** 10 (this seems hardcoded) * 16bit. For each playlist in the playlistlist g u contains a 16bit value. At the end of the game u is checked from left to right. Each number in u is compared against the number of correct answers that the player has achieved throughout the game. The first number in u that is <= the number of correct answers defines the playlist to be played. u must be ordered in descending order. Example: u contains [5,3,1,0,0,0,0,0,0,0]. This means: if the player has 5 or more correct answers, the first playlist of g is played, when the player has 3 or 4 correct answers, the second playlist is played, if he has at least one correct answer, playlist 3 is played else playlist 4.  
+* **g:** 10 (seems hardcoded) * 32bit pointer to playlistlist  
 
 
 now it differs on gametype  
 **gametype 6**  
-**j:** 1 * 32bit pointer to playlist  
+* **j:** 1 * 32bit pointer to playlist  
 
 **gametype 7**  
-**j:** 1 * 32bit pointer to playlistlist  
+* **j:** 1 * 32bit pointer to playlistlist  
 
 **gametype 8**  
-**j:** 1 * 32bit pointer to oidlist  
-**k:** 1 * 32bit pointer to gameidlist  
-**l:** 2 * 32bit pointer to playlistlist  
+* **j:** 1 * 32bit pointer to oidlist  
+* **k:** 1 * 32bit pointer to gameidlist  
+* **l:** 2 * 32bit pointer to playlistlist  
 
 **gametype 9**  
-**j:** 75 * 32bit pointer to playlistlist  
+* **j:** 75 * 32bit pointer to playlistlist  
 
 **gametype 10**  
-**j:** 1 * 32bit pointer to playlistlist  
+* **j:** 1 * 32bit pointer to playlistlist  
 
 **gametype 16**  
-**j:** 1 * 32bit pointer to oidlist  
-**k:** 3 * 32bit pointer to playlistlist  
+* **j:** 1 * 32bit pointer to oidlist  
+* **k:** 3 * 32bit pointer to playlistlist  
 
 **other gametypes**  
-nothing
+* nothing
 
 ### gametype 253
 
@@ -92,8 +93,8 @@ Example:
     000176f1 01 00 f7 76 01 00
              aa aa bb bb bb bb
 
-**a:** 16bit count (can be zero than no b is present)  
-**b:** a * 32bit pointer to playlist  
+* **a:** 16bit count (can be zero than no b is present)  
+* **b:** a * 32bit pointer to playlist  
 
 ### playlist
 Example:
@@ -101,8 +102,8 @@ Example:
     000176f7 02 00 b3 01 ba 01
              aa aa bb bb bb bb
 
-**a:** 16bit count  
-**b:** a * 16bit id of media to be played  
+* **a:** 16bit count  
+* **b:** a * 16bit id of media to be played  
 
 ### oidlist
 Example:
@@ -112,8 +113,8 @@ Example:
     0x00019FB0: 06
                 bb
 
-**a:** 16bit count  
-**b:** a * 16bit oids  
+* **a:** 16bit count  
+* **b:** a * 16bit oids  
 
 ###gameidlist
 Example:
@@ -121,5 +122,5 @@ Example:
     0x00019FB0:    03 00 09 00 0A 00 0B 00
                    aa aa bb bb bb bb bb bb
 
-**a:** 16bit count  
-**b:** a * 16bit game ids  
+* **a:** 16bit count  
+* **b:** a * 16bit game ids  
