@@ -24,7 +24,7 @@
 **u0:** 16bit, unknown  
 **u1:** 16bit, unknown  
 **u2:** 16bit, unknown  
-**u3:** 16bit, unknown, maybe, how often this subgame may be triggered per game
+**u3:** 16bit, unknown, maybe, how often this subgame may be triggered per game  
 **u4:** 16bit, unknown, in gametype 2 it seems to be the maximum number of tries  
 **u5:** 16bit, unknown  
 **u6:** 16bit, unknown  
