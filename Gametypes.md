@@ -14,9 +14,10 @@ only in "Bauernhof" (in different languages)
 and so on  
 * **gametype 5**  
 only in "Bauernhof" (in different languages)  
-* **[[gametype 6|Gametype-6---Examples]]**  
+* **gametype 6**  
 universal game  
 bonus-games possible  
+[[Examples|Gametype-6---Examples]]
 * **gametype 7**  
 * **gametype 8**  
 used to choose betweeen other games. Examples:
