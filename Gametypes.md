@@ -17,7 +17,8 @@ only in "Bauernhof" (in different languages)
 * **gametype 6**  
 universal game  
 bonus-games possible  
-sometimes used to choose betweeen other games:  
+* **gametype 6**  
+used to choose betweeen other games:  
 Bauernhof 8th game, Straßenverkehr 8th game  
 fun-fact: you can switch to game-mode on any other page and then point to one of the stars to switch the game  
 * **gametype 9** 
