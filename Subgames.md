@@ -22,7 +22,7 @@
 **u0:** 16bit, unknown  
 **u1:** 16bit, unknown  
 **u2:** 16bit, unknown  
-**u3:** 16bit, unknown, maybe how often this subgame may be triggered per game?  
+**u3:** 16bit, unknown, maybe how many OIDs in b have to be found? 0 could mean all of them  
 **u4:** 16bit, unknown, in gametype 2 it seems to be the maximum number of tries (e.g. 4 means for 3 wrong tries you get a hint and the 4th wrong try ends the game)  
 **u5:** 16bit, unknown  
 **u6:** 16bit, unknown  
