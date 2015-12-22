@@ -28,8 +28,9 @@ Example (Bauernhof 6th game):
 * **a:** 16bit type (type 253 is special see below)  
 * **b:** 16bit count: number of subgames  
 * **r:** 16bit number of rounds to play in this game  
-* **c:** 16bit number of bonus-subgames for gametype 6; seen values for other gametypes are 0 and 1  
-* **s:** 16bit number of rounds to play in the bonusgame **(exists only for gametype 6 and c > 0)**  
+* **c:** 16bit for gametype 6: number of subgames of the bonusgame; possible values for other gametypes are 0 and 1  
+* **s:** **exists only for gametype 6 and c > 0: **  
+16bit number of rounds to play in the bonusgame  
 * **t:** 16bit number of correct answers in the main game to access the bonusgame **(exists only for gametype 6 and c > 0)**  
 * **i:** c * 16bit **(exists only for gametype 6 and c > 0)**  
 * **z:** 16bit: number of rounds to start with the "pre next round" sound, after that play the "pre last round" sound  
