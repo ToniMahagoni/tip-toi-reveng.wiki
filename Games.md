@@ -40,14 +40,21 @@ Example (Bauernhof 6th game):
 * **v:** 16bit, unknown (222 in all Bauernhof games, 3150 in "Englisch Detektive")  
 222 is not a valid OID for "Bauernhof", 3150 is an empty script in "Englisch Detektive"  
 * **d:** 5 (seems hardcoded) * 32bit pointers to playlistlist
- * playlistslist 1: played when the game starts  
- * playlistslist 2: played when the next level has been reached (game types 1, 4 and 40)  
- * playlistslist 3: played after the game is finished (one playlist is selected randomly)  
- * playlistslist 4: played at the beginning of a round  
- * playlistslist 5: played at beginning to the last round  
+ * playlistslist 1:  
+played when the game starts  
+ * playlistslist 2:  
+played when the next level has been reached (game types 1, 4 and 40)  
+ * playlistslist 3:  
+played after the game is finished (one playlist is selected randomly)  
+ * playlistslist 4:  
+played at the beginning of a round  
+ * playlistslist 5:  
+played at beginning to the last round  
 * **h:** 2 * 32bit pointers to playlistlist (only for game type 6, not in this example). Judging from the referenced media found here in some products these playlists seem to be ignored. Sometimes the playlists are identical to the last two of the d.  
- * playlists at the beginning of a round  
- * playlists played at beginning to the last round   
+ * playlistslist 1:  
+played at the beginning of a round  
+ * playlistslist 2:  
+played at beginning to the last round   
 * **e:** b * 32bit pointers to [[subgames]]  
 * **f:** c * 32bit pointers to second set of subgames  
 * **u:** 10 (this seems hardcoded) * 16bit. For each playlist in the playlistlist g u contains a 16bit value. At the end of the game u is checked from left to right. Each number in u is compared against the number of correct answers that the player has achieved throughout the game. The first number in u that is <= the number of correct answers defines the playlist to be played. u must be ordered in descending order. Example: u contains [5,3,1,0,0,0,0,0,0,0]. This means: if the player has 5 or more correct answers, the first playlist of g is played, when the player has 3 or 4 correct answers, the second playlist is played, if he has at least one correct answer, playlist 3 is played else playlist 4.  
