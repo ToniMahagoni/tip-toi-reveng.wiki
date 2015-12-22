@@ -1,23 +1,7 @@
 ### header
 -----------
-    00017071  01 00 0b 00 05 00 00 00  04 00 81 05 00 00 6f 00
-              aa aa bb bb rr rr cc cc  zz zz yy yy xx xx ww ww   
-    00017081  de 00 97 76 01 00 a9 76  01 00 ab 76 01 00 ad 76 
-              vv vv dd dd dd dd dd dd  dd dd dd dd dd dd dd dd
-    00017091  01 00 b9 76 01 00 ff 70  01 00 83 71 01 00 05 72
-              dd dd dd dd dd dd ee ee  ee ee ee ee ee ee ee ee
-    000170a1  01 00 87 72 01 00 09 73  01 00 8b 73 01 00 0d 74
-              ee ee ee ee ee ee ee ee  ee ee ee ee ee ee ee ee
-    000170b1  01 00 8f 74 01 00 11 75  01 00 93 75 01 00 15 76 
-              ee ee ee ee ee ee ee ee  ee ee ee ee ee ee ee ee
-    000170c1  01 00 03 00 00 00 00 00  00 00 00 00 00 00 00 00
-              ee ee uu uu uu uu uu uu  uu uu uu uu uu uu uu uu
-    000170d1  00 00 00 00 00 00 c5 76  01 00 d3 76 01 00 e1 76
-              uu uu uu uu uu uu gg gg  gg gg gg gg gg gg gg gg
-    000170e1  01 00 e3 76 01 00 e5 76  01 00 e7 76 01 00 e9 76 
-              gg gg gg gg gg gg gg gg  gg gg gg gg gg gg gg gg
-    000170f1  01 00 eb 76 01 00 ed 76  01 00 ef 76 01 00 
-              gg gg gg gg gg gg gg gg  gg gg gg gg gg gg
+    
+Example: Bauernhof 6th game  
 
     0x00018EE0:                      06 00 05 00 05 00 04 00 03
                                      aa aa bb bb rr rr cc cc ii
