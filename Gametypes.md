@@ -46,7 +46,7 @@ only used in "Wir lernen Englisch" (in different languages)
 only used in "Wir lernen Englisch" (in different languages)  
 * **gametype 21**  
 only used in "Wir lernen Englisch" (in different languages)  
-* **gametype 22 **  
+* **gametype 22**  
 only used in "Wald" and "Piraten" (in different languages)  
 * **gametype 23**  
 only used in "Wald" (in different languages)  
