@@ -19,10 +19,34 @@
     000170f1  01 00 eb 76 01 00 ed 76  01 00 ef 76 01 00 
               gg gg gg gg gg gg gg gg  gg gg gg gg gg gg
 
+    0x00018EE0:                      06 00 05 00 05 00 04 00 03
+                                     aa aa bb bb rr rr cc cc ii
+    0x00018EF0: 00 05 00 00 00 04 00 03 00 49 06 00 00 6F 00 DE
+                ii ii ii ii ii ii ii zz zz yy yy xx xx ww ww vv
+    0x00018F00: 00 F7 93 01 00 03 94 01 00 05 94 01 00 07 94 01
+                vv dd dd dd dd dd dd dd dd dd dd dd dd dd dd dd
+    0x00018F10: 00 13 94 01 00 1F 94 01 00 2B 94 01 00 7B 91 01
+                dd dd dd dd dd hh hh hh hh hh hh hh hh ee ee ee
+    0x00018F20: 00 81 8F 01 00 FF 8F 01 00 7D 90 01 00 FB 90 01
+                ee ee ee ee ee ee ee ee ee ee ee ee ee ee ee ee
+    0x00018F30: 00 FD 91 01 00 7D 92 01 00 FB 92 01 00 79 93 01
+                ee ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff
+    0x00018F40: 00 03 00 00 00 03 00 00 00 00 00 00 00 00 00 00
+                ff uu uu uu uu uu uu uu uu uu uu uu uu uu uu uu
+    0x00018F50: 00 00 00 00 00 37 94 01 00 49 94 01 00 57 94 01
+                uu uu uu uu uu gg gg gg gg gg gg gg gg gg gg gg
+    0x00018F60: 00 65 94 01 00 73 94 01 00 75 94 01 00 77 94 01
+                gg gg gg gg gg gg gg gg gg gg gg gg gg gg gg gg
+    0x00018F70: 00 79 94 01 00 7B 94 01 00 7D 94 01 00 7F 94 01
+                gg gg gg gg gg gg gg gg gg gg gg gg gg jj jj jj
+    0x00018F80: 00
+                jj
+
 **a:** 16bit type (type 253 is special see below)  
 **b:** 16bit count: number of subgames  
 **r:** 16bit number of rounds to play in this game  
-**c:** 16bit count, for gametype 6 followed by c*16bit, other gametyptes: c=0 or c=1  
+**c:** 16bit count, for gametype 6 followed by c*16bit; seen values for other gametyptes are 0 and 1  
+**i:** c*16bit
 **z:** 16bit: number of rounds to start with the "pre next round" sound, after that play the "pre last round" sound  
 **y:** 16bit: this defines the OID that triggers the "repeat last media" action  
 **x:** 16bit unknown (3151 in "Englisch Detektive")  
@@ -41,33 +65,37 @@ playlistslist 5: played at beginning to the last round
     - playlists at the beginning of a round  
     - playlists played at beginning to the last round   
 **e:** b * 32bit pointers to [[subgames]]
-**f:** c * 32bit pointers to subgame (not existant in this example game)  
+**f:** c * 32bit pointers to second set of subgames
 **u:** 10 (this seems hardcoded) * 16bit. For each playlist in the playlistlist g u contains a 16bit value. At the end of the game u is checked from left to right. Each number in u is compared against the number of correct answers that the player has achieved throughout the game. The first number in u that is <= the number of correct answers defines the playlist to be played. u must be ordered in descending order. Example: u contains [5,3,1,0,0,0,0,0,0,0]. This means: if the player has 5 or more correct answers, the first playlist of g is played, when the player has 3 or 4 correct answers, the second playlist is played, if he has at least one correct answer, playlist 3 is played else playlist 4.  
-**g:** 10 (this seems hardcoded) * 32bit pointer to playlistlist  
+**g:** 10 (seems hardcoded) * 32bit pointer to playlistlist  
 
 
-now it differs on type  
-if ( type == 6 )  
-          1 * 32bit pointer to playlist  
-if ( type == 7 )  
-          1 * 32bit pointer to playlistlist  
-if ( type == 8 )  
-          1 * 32bit pointer to oidlist  
-          1 * 32bit pointer to gameidlist  
-          2 * 32bit pointer to playlistlist  
-if ( type == 9 )  
-          75 * 32bit pointer to playlistlist  
-if ( type == 10 )  
-          1 * 32bit pointer to playlistlist  
-if ( type == 16 )  
-          1 * 32bit pointer to oidlist  
-          3 * 32bit pointer to playlistlist
-nothing for other types  
-end of block  
+now it differs on gametype  
+**gametype 6**  
+**j:** 1 * 32bit pointer to playlist  
 
+**gametype 7**  
+**j:** 1 * 32bit pointer to playlistlist  
 
-type 253
---------
+**gametype 8**  
+**j:** 1 * 32bit pointer to oidlist  
+**k:** 1 * 32bit pointer to gameidlist  
+**l:** 2 * 32bit pointer to playlistlist  
+
+**gametype 9**  
+**j:** 75 * 32bit pointer to playlistlist  
+
+**gametype 10**  
+**j:** 1 * 32bit pointer to playlistlist  
+
+**gametype 16**  
+**j:** 1 * 32bit pointer to oidlist  
+**k:** 3 * 32bit pointer to playlistlist  
+
+**other gametypes**  
+nothing
+
+### gametype 253
 
 Type 253 is special and only consists of the value 0x00fd. It is supposed that this is some kind of (additional) "end of games" marker although this is redundant because the number of games can be found in the game table, too.
 
