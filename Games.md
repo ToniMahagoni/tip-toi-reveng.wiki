@@ -1,6 +1,6 @@
 ### header
     
-Example: Bauernhof 6th game  
+Example (Bauernhof 6th game):
 
     0x00018EE0:                      06 00 05 00 05 00 04 00 03
                                      aa aa bb bb rr rr cc cc ii
