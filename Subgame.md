@@ -24,8 +24,8 @@
 **u0:** 16bit, unknown  
 **u1:** 16bit, unknown  
 **u2:** 16bit, unknown  
-**u3:** 16bit, unknown  
-**u4:** 16bit, unknown  
+**u3:** 16bit, unknown, maybe, how often this subgame may be triggered per game
+**u4:** 16bit, unknown, in gametype 2 it seems to be the maximum number of tries  
 **u5:** 16bit, unknown  
 **u6:** 16bit, unknown  
 **u7:** 16bit, unknown  
@@ -34,7 +34,7 @@
 **a:** 16bit count  
 **b:** a * 16bit oids, OIDs that represent a correct answer  
 **c:** 16bit count  
-**d:** c * 16bit oid, Optional: OIDs that represent a wrong answer (e.g. red star=correct, green star=wrong)  
+**d:** c * 16bit oid, optional for gametype 1, OIDs that represent a wrong answer (e.g. red star=correct, green star=wrong)  
 **e:** 16bit count  
 **f:** e * 16bit oid, all OIDs of the page the game belongs to.  
 **g:** 9 (seems hardcoded) * 32bit pointer to playlistlist  
@@ -51,7 +51,8 @@ wrong page (OID not in list f, usually: "please flip back to page xx")
 **Playlistlist 5:**  
 correct answer, but not for the first time (OID in list b, but has already been pointed to) [Gametype 3]  
 **Playlistlist 6:**  
-invalid OID on this page (OID in list f, but not in list b or list d)  
+gametype 1: invalid OID on this page (OID in list f, but not in list b or list d)  
+gametype 2: list of hints to find the correct object, played from left to right (after 1st, 2nd, 3rd... try)  
 **Playlistlist 7:**  
 correct answer, subgame over (OID in list b and no more to find)  
 **Playlistlist 8:**  
