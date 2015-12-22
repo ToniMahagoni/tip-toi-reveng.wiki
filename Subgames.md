@@ -49,7 +49,7 @@ wrong page (OID not in list f, usually: "please flip back to page xx")
 **Playlistlist 5:**  
 correct answer, but not for the first time (OID in list b, but has already been pointed to)  
 **Playlistlist 6:**  
-gametype 1: invalid OID on this page (OID in list f, but not in list b or list d)  
+wrong answer (OID in list f, but not in list b or list d)  
 gametype 2: list of hints to find the correct OID, played from left to right (after 1st, 2nd, 3rd... try)  
 **Playlistlist 7:**  
 correct answer, subgame finished (OID in list b and no more OIDs to find)  
