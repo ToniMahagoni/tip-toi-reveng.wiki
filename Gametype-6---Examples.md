@@ -76,29 +76,7 @@
      0x00018F80: 00
                  jj
 
-###Bauernhof, 7th game
-8 subgames, 3 rounds, 0 bonus-subgames
 
-    0x00019740:                                              07
-                                                             aa
-    0x00019750: 00 08 00 03 00 00 00 03 00 71 06 00 00 6F 00 DE
-                aa bb bb rr rr cc cc zz zz yy yy xx xx ww ww vv
-    0x00019760: 00 11 9C 01 00 2B 9C 01 00 2D 9C 01 00 3B 9C 01
-                vv dd dd dd dd dd dd dd dd dd dd dd dd dd dd dd
-    0x00019770: 00 45 9C 01 00 D5 97 01 00 5D 98 01 00 E3 98 01
-                dd dd dd dd dd ee ee ee ee ee ee ee ee ee ee ee
-    0x00019780: 00 67 99 01 00 ED 99 01 00 83 9A 01 00 09 9B 01
-                ee ee ee ee ee ee ee ee ee ee ee ee ee ee ee ee 
-    0x00019790: 00 8D 9B 01 00 00 00 00 00 00 00 00 00 00 00 00
-                ee ee ee ee ee uu uu uu uu uu uu uu uu uu uu uu
-    0x000197A0: 00 00 00 00 00 00 00 00 00 47 9C 01 00 49 9C 01
-                uu uu uu uu uu uu uu uu uu gg gg gg gg gg gg gg
-    0x000197B0: 00 4B 9C 01 00 4D 9C 01 00 4F 9C 01 00 51 9C 01
-                gg gg gg gg gg gg gg gg gg gg gg gg gg gg gg gg
-    0x000197C0: 00 53 9C 01 00 55 9C 01 00 57 9C 01 00 59 9C 01
-                gg gg gg gg gg gg gg gg gg gg gg gg gg gg gg gg
-    0x000197D0: 00 5B 9C 01 00
-                gg jj jj jj jj
 
 ###Musik, 3rd game
 9 subgames, 5 rounds, 8 bonus-subgames, 5 bonus-rounds
