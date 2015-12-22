@@ -41,7 +41,7 @@
     0x00018F80: 01 00 0E 97 01 00 10 97 01 00 12 97 01 00 14 97
     0x00018F90: 01 00 16 97 01 00 18 97 01 00 1A 97 01 00
  
-###Bauernhof 5
+###Bauernhof, 6th game
      0x00018EE0:                      06 00 05 00 05 00 04 00 03
                                       aa aa bb bb rr rr cc cc ss
      0x00018EF0: 00 05 00 00 00 04 00 03 00 49 06 00 00 6F 00 DE
@@ -65,7 +65,7 @@
      0x00018F80: 00
                  jj
 
-###Bauernhof 6
+###Bauernhof 7th game
 
     0x00019740:                                              07
                                                              aa
@@ -88,7 +88,7 @@
     0x000197D0: 00 5B 9C 01 00
                 gg jj jj jj jj
 
-###Musik 2
+###Musik, 3rd game
 
     0x0001DA60:       06 00 09 00 05 00 08 00 05 00 03 00 00 00
                       aa aa bb bb rr rr cc cc ss ss tt tt ii ii
@@ -115,7 +115,7 @@
     0x0001DB10: 2E E5 01 00 30 E5 01 00 32 E5 01 00
                 gg gg gg gg gg gg gg gg jj jj jj jj
 
-###Musik 4
+###Musik, 5th game
 
     0x0001F240:                         06 00 09 00 05 00 01 00
                                         aa aa bb bb rr rr cc cc
