@@ -30,12 +30,12 @@
 **u8:** 16bit, unknown  
 **u9:** 16bit, unknown  
 **a:** 16bit count  
-**b:** a * 16bit oids, OIDs that represent a correct answer  
+**b:** a \* 16bit oids, OIDs that represent a correct answer  
 **c:** 16bit count  
-**d:** c * 16bit oid, optional for gametype 1, OIDs that represent a wrong answer (e.g. red star=correct, green star=wrong)  
+**d:** c \* 16bit oid, optional for gametype 1, OIDs that represent a wrong answer (e.g. red star=correct, green star=wrong)  
 **e:** 16bit count  
-**f:** e * 16bit oid, all OIDs of the page the game belongs to.  
-**g:** 9 (seems hardcoded) * 32bit pointer to playlistlist  
+**f:** e \* 16bit oid, all OIDs of the page the game belongs to.  
+**g:** 9 (seems hardcoded) \* 32bit pointer to playlistlist  
 
 ### Playlistlists
 **Playlistlist 1:**  
