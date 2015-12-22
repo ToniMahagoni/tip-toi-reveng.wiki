@@ -1,5 +1,7 @@
-Subgame
--------
+# Subgame
+
+## Header
+
     000170ff  00 00 00 00 00 00 01 00  01 00 00 00 00 00 00 00 
               uu uu uu uu uu uu uu uu  uu uu uu uu uu uu uu uu
     0001710f  00 00 00 00 02 00 8e 05  9f 05 00 00 21 00 79 05 
@@ -28,14 +30,22 @@ Subgame
 **f:** e * 16bit oid : all OIDs of the page the game belongs to.  
 **g:** 9 (seems hardcoded) * 32bit pointer to playlistlist  
 
-Playlistlists
--------
-**Playlistlist 1:** startsound for subgame  
-**Playlistlist 2:** correct answer, difference to playlistlist 9 unknown (gametype 3)  
+##Playlistlists
+**Playlistlist 1:**  
+startsound for subgame  
+**Playlistlist 2:**  
+correct answer, difference to playlistlist 9 unknown (gametype 3)  
 **Playlistlist 3:**  
-**Playlistlist 4:** wrong page (OID not in list f, usually: "please flip back to page xx")  
-**Playlistlist 5:** correct answer, but not for the first time (OID in list b, but has already been pointed to) [Gametype 3]  
-**Playlistlist 6:** invalid OID on this page (OID in list f, but not in list b or list d)  
-**Playlistlist 7:** correct answer, subgame over (OID in list b and no more to find)  
-**Playlistlist 8:** wrong answer (OID in list d)  
-**Playlistlist 9:** correct answer, difference to playlistlist 2 unknown (gametype 3)  
+unknown  
+**Playlistlist 4:**  
+wrong page (OID not in list f, usually: "please flip back to page xx")  
+**Playlistlist 5:**  
+correct answer, but not for the first time (OID in list b, but has already been pointed to) [Gametype 3]  
+**Playlistlist 6:**  
+invalid OID on this page (OID in list f, but not in list b or list d)  
+**Playlistlist 7:**  
+correct answer, subgame over (OID in list b and no more to find)  
+**Playlistlist 8:**  
+wrong answer (OID in list d)  
+**Playlistlist 9:**  
+correct answer, difference to playlistlist 2 unknown (gametype 3)  
