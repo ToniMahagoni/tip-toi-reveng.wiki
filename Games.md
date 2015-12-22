@@ -28,15 +28,15 @@ Example: Bauernhof 6th game
 **a:** 16bit type (type 253 is special see below)  
 **b:** 16bit count: number of subgames  
 **r:** 16bit number of rounds to play in this game  
-**c:** 16bit count, for gametype 6 followed by c*16bit; seen values for other gametyptes are 0 and 1  
-**i:** c*16bit  
+**c:** 16bit count, for gametype 6 followed by c * 16bit; seen values for other gametyptes are 0 and 1  
+**i:** c * 16bit  
 **z:** 16bit: number of rounds to start with the "pre next round" sound, after that play the "pre last round" sound  
 **y:** 16bit: this defines the OID that triggers the "repeat last media" action  
-**x:** 16bit unknown (3151 in "Englisch Detektive")  
+**x:** 16bit, unknown (3151 in "Englisch Detektive")  
 3151 is an empty script in "Englisch Detektive"  
-**w:** 16bit unknown (111 in all "Bauernhof" games, 3152 in "Englisch Detektive")  
+**w:** 16bit, unknown (111 in all "Bauernhof" games, 3152 in "Englisch Detektive")  
 111 is not a valid OID for "Bauernhof", 3152 is an empty script in "Englisch Detektive"  
-**v:** 16bit unknown, sometimes v=2*w (222 in all Bauernhof games, 3150 in "Englisch Detektive")  
+**v:** 16bit, unknown (222 in all Bauernhof games, 3150 in "Englisch Detektive")  
 222 is not a valid OID for "Bauernhof", 3150 is an empty script in "Englisch Detektive"  
 **d:** 5 (seems hardcoded) * 32bit pointers to playlistlist
 playlistslist 1: played when the game starts  
