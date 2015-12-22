@@ -61,12 +61,10 @@ played at beginning to the last round
 * **e:** b * 32bit pointers to [[subgames]]  
 * **f:** c * 32bit pointers to second set of subgames  
 * **u:** 10 (this seems hardcoded) * 16bit.  
-For each playlist in the playlistlist g u contains a 16bit value. At the end of the game u is checked from left to right. Each number in u is compared against the number of correct answers that the player has achieved throughout the game. The first number in u that is <= the number of correct answers defines the playlist to be played. u must be ordered in descending order.
-
+For each playlist in the playlistlist g u contains a 16bit value. At the end of the game u is checked from left to right. Each number in u is compared against the number of correct answers that the player has achieved throughout the game. The first number in u that is <= the number of correct answers defines the playlist to be played. u must be ordered in descending order.  
 Example: u contains [5,3,1,0,0,0,0,0,0,0].  
 This means: If the player has 5 or more correct answers, the first playlist of g is played, when the player has 3 or 4 correct answers, the second playlist is played, if he has at least one correct answer, playlist 3 is played else playlist 4.  
-
-For gametype 6 the behaviour is different.  
+**For gametype 6 the behaviour is different.**  
 The first two values are about the main game, the others about the bonus game.
 Example: u contains [8,0,1,0,0,0,0,0,0,0].  
 This means: If the player has 8 or more correct answers in the main game, the 1st playlist of g is played, else the 2nd playlist is played.  
