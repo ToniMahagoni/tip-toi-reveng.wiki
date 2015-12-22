@@ -23,7 +23,7 @@
     0x00017860: 01 00 AC 7D 01 00
                 gg gg jj jj jj jj
 
-###Straßenverkehr 10th game
+###Straßenverkehr, 10th game
 
     0x00018EF0:                         06 00 0A 00 0A 00 02 00
                                         aa aa bb bb rr rr cc cc
@@ -65,7 +65,7 @@
      0x00018F80: 00
                  jj
 
-###Bauernhof 7th game
+###Bauernhof, 7th game
 
     0x00019740:                                              07
                                                              aa
