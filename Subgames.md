@@ -41,9 +41,9 @@
 **Playlistlist 1:**  
 startsound for subgame  
 **Playlistlist 2:**  
-correct answer, difference to playlistlist 9 unknown
+correct answer, difference to playlistlist 9 unknown  
 **Playlistlist 3:**  
-wrong answer, difference to playlistlist 8 unknown
+wrong answer, difference to playlistlist 8 unknown  
 **Playlistlist 4:**  
 wrong page (OID not in list f, usually: "please flip back to page xx")  
 **Playlistlist 5:**  
