@@ -50,7 +50,7 @@ Example (Bauernhof, 6th game):
  * **playlistlist 1:**  
 played when the game starts  
  * **playlistlist 2:**  
-played at the end of round 1 to r - from left to right 
+played at the end of round 1 to r (from left to right)  
  * **playlistlist 3:**  
 played after the game is finished (one playlist is selected randomly)  
  * **playlistlist 4:**  
