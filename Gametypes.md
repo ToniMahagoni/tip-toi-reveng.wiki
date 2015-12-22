@@ -14,12 +14,12 @@ only in "Bauernhof" (in different languages)
 and so on  
 * **gametype 5**  
 only in "Bauernhof" (in different languages)  
-* **gametype 6**  
+* **[[gametype 6|Gametype-6---Examples]]**  
 universal game  
 bonus-games possible  
 * **gametype 7**  
 * **gametype 8**  
-used to choose betweeen other games:  
+used to choose betweeen other games. Examples:
 Bauernhof 8th game, Straßenverkehr 8th game  
 fun-fact: you can switch to game-mode on any other page and then point to one of the stars to switch the game  
 * **gametype 9** 
