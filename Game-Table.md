@@ -1,5 +1,3 @@
-# game table
-
 Offset to the game table lies at '0x0010'
 
 Example from WWW Bauernhof
