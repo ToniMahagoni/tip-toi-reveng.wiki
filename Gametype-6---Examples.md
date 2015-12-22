@@ -1,0 +1,143 @@
+
+Straßenverkehr 4
+At 0x000177C8 Size      158: Header/Games/4
+   0x000177C0:                         06 00 07 00 07 00 03 00
+                                       aa aa bb bb rr rr cc cc
+   0x000177D0: 03 00 07 00 00 00 06 00 02 00 91 04 00 00 00 00
+               ii ii ii ii ii ii zz zz qq qq yy yy xx xx ww ww
+   0x000177E0: 00 00 02 7D 01 00 14 7D 01 00 16 7D 01 00 30 7D
+               vv vv dd dd dd dd dd dd dd dd dd dd dd dd dd dd
+   0x000177F0: 01 00 32 7D 01 00 3C 7D 01 00 3E 7D 01 00 2A 7B
+               dd dd dd dd dd dd hh hh hh hh hh hh hh hh ee ee
+   0x00017800: 01 00 66 78 01 00 DC 78 01 00 52 79 01 00 C8 79
+               ee ee ee ee ee ee ee ee ee ee ee ee ee ee ee ee
+   0x00017810: 01 00 3E 7A 01 00 B4 7A 01 00 A0 7B 01 00 16 7C
+               ee ee ee ee ee ee ff ff ff ff ff ff ff ff ff ff
+   0x00017820: 01 00 8C 7C 01 00 07 00 00 00 03 00 02 00 01 00
+               ff ff ff ff ff ff uu uu uu uu uu uu uu uu uu uu
+   0x00017830: 00 00 00 00 00 00 00 00 00 00 48 7D 01 00 56 7D
+               uu uu uu uu uu uu uu uu uu uu gg gg gg gg gg gg
+   0x00017840: 01 00 58 7D 01 00 6A 7D 01 00 7E 7D 01 00 92 7D
+               gg gg gg gg gg gg gg gg gg gg gg gg gg gg gg gg
+   0x00017850: 01 00 A4 7D 01 00 A6 7D 01 00 A8 7D 01 00 AA 7D
+               gg gg gg gg gg gg gg gg gg gg gg gg gg gg gg gg
+   0x00017860: 01 00 AC 7D 01 00
+               gg gg jj jj jj jj
+
+Straßenverkehr 9
+At 0x00018EF8 Size      166: Header/Games/9
+   0x00018EF0:                         06 00 0A 00 0A 00 02 00
+                                       aa aa bb bb rr rr cc cc
+   0x00018F00: 01 00 08 00 00 00 09 00 00 00 09 05 00 00 00 00
+               ss ss tt tt ii ii zz zz qq qq yy yy xx xx ww ww
+   0x00018F10: 00 00 7C 96 01 00 8C 96 01 00 8E 96 01 00 AC 96
+               vv vv dd dd dd dd dd dd dd dd dd dd dd dd dd dd
+   0x00018F20: 01 00 AE 96 01 00 BA 96 01 00 BC 96 01 00 34 94
+               dd dd dd dd dd dd dd dd dd dd dd dd dd dd 
+   0x00018F30: 01 00 9E 8F 01 00 30 90 01 00 C6 90 01 00 58 91
+   0x00018F40: 01 00 EA 91 01 00 7E 92 01 00 10 93 01 00 A2 93
+   0x00018F50: 01 00 C6 94 01 00 58 95 01 00 EA 95 01 00 08 00
+   0x00018F60: 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00
+   0x00018F70: 00 00 BE 96 01 00 D4 96 01 00 E2 96 01 00 F8 96
+   0x00018F80: 01 00 0E 97 01 00 10 97 01 00 12 97 01 00 14 97
+   0x00018F90: 01 00 16 97 01 00 18 97 01 00 1A 97 01 00
+   
+Bauernhof 5
+   At 0x00018EE7 Size      154: Header/Games/5
+    0x00018EE0:                      06 00 05 00 05 00 04 00 03
+                                     aa aa bb bb rr rr cc cc ss
+    0x00018EF0: 00 05 00 00 00 04 00 03 00 49 06 00 00 6F 00 DE
+                ss tt tt ii ii zz zz qq qq yy yy xx xx ww ww vv
+    0x00018F00: 00 F7 93 01 00 03 94 01 00 05 94 01 00 07 94 01
+                vv dd dd dd dd dd dd dd dd dd dd dd dd dd dd dd
+    0x00018F10: 00 13 94 01 00 1F 94 01 00 2B 94 01 00 7B 91 01
+                dd dd dd dd dd hh hh hh hh hh hh hh hh ee ee ee
+    0x00018F20: 00 81 8F 01 00 FF 8F 01 00 7D 90 01 00 FB 90 01
+                ee ee ee ee ee ee ee ee ee ee ee ee ee ee ee ee
+    0x00018F30: 00 FD 91 01 00 7D 92 01 00 FB 92 01 00 79 93 01
+                ee ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff
+    0x00018F40: 00 03 00 00 00 03 00 00 00 00 00 00 00 00 00 00
+                ff uu uu uu uu uu uu uu uu uu uu uu uu uu uu uu
+    0x00018F50: 00 00 00 00 00 37 94 01 00 49 94 01 00 57 94 01
+                uu uu uu uu uu gg gg gg gg gg gg gg gg gg gg gg
+    0x00018F60: 00 65 94 01 00 73 94 01 00 75 94 01 00 77 94 01
+                gg gg gg gg gg gg gg gg gg gg gg gg gg gg gg gg
+    0x00018F70: 00 79 94 01 00 7B 94 01 00 7D 94 01 00 7F 94 01
+                gg gg gg gg gg gg gg gg gg gg gg gg gg jj jj jj
+    0x00018F80: 00
+                jj
+
+Bauernhof 6
+At 0x0001974F Size      134: Header/Games/6
+   0x00019740:                                              07
+                                                            aa
+   0x00019750: 00 08 00 03 00 00 00 03 00 71 06 00 00 6F 00 DE
+               aa bb bb rr rr cc cc zz zz yy yy xx xx ww ww vv
+   0x00019760: 00 11 9C 01 00 2B 9C 01 00 2D 9C 01 00 3B 9C 01
+               vv dd dd dd dd dd dd dd dd dd dd dd dd dd dd dd
+   0x00019770: 00 45 9C 01 00 D5 97 01 00 5D 98 01 00 E3 98 01
+               dd dd dd dd dd ee ee ee ee ee ee ee ee ee ee ee
+   0x00019780: 00 67 99 01 00 ED 99 01 00 83 9A 01 00 09 9B 01
+               ee ee ee ee ee ee ee ee ee ee ee ee ee ee ee ee 
+   0x00019790: 00 8D 9B 01 00 00 00 00 00 00 00 00 00 00 00 00
+               ee ee ee ee ee uu uu uu uu uu uu uu uu uu uu uu
+   0x000197A0: 00 00 00 00 00 00 00 00 00 47 9C 01 00 49 9C 01
+               uu uu uu uu uu uu uu uu uu gg gg gg gg gg gg gg
+   0x000197B0: 00 4B 9C 01 00 4D 9C 01 00 4F 9C 01 00 51 9C 01
+               gg gg gg gg gg gg gg gg gg gg gg gg gg gg gg gg
+   0x000197C0: 00 53 9C 01 00 55 9C 01 00 57 9C 01 00 59 9C 01
+               gg gg gg gg gg gg gg gg gg gg gg gg gg gg gg gg
+   0x000197D0: 00 5B 9C 01 00
+               gg jj jj jj jj
+
+Musik 2
+At 0x0001DA62 Size      186: Header/Games/2
+   0x0001DA60:       06 00 09 00 05 00 08 00 05 00 03 00 00 00
+                     aa aa bb bb rr rr cc cc ss ss tt tt ii ii
+   0x0001DA70: 04 00 04 00 EA 0C 00 00 00 00 00 00 9C E4 01 00
+               zz zz qq qq yy yy xx xx ww ww vv vv dd dd dd dd
+   0x0001DA80: AE E4 01 00 B0 E4 01 00 B2 E4 01 00 BC E4 01 00
+               dd dd dd dd dd dd dd dd dd dd dd dd dd dd dd dd
+   0x0001DA90: C8 E4 01 00 D2 E4 01 00 8E DF 01 00 1C DB 01 00
+               hh hh hh hh hh hh hh hh ee ee ee ee ee ee ee ee
+   0x0001DAA0: AA DB 01 00 38 DC 01 00 C6 DC 01 00 54 DD 01 00
+               ee ee ee ee ee ee ee ee ee ee ee ee ee ee ee ee
+   0x0001DAB0: E2 DD 01 00 70 DE 01 00 FE DE 01 00 1C E0 01 00
+               ee ee ee ee ee ee ee ee ee ee ee ee ff ff ff ff
+   0x0001DAC0: AC E0 01 00 3C E1 01 00 CC E1 01 00 5C E2 01 00
+               ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff ff
+   0x0001DAD0: EC E2 01 00 7C E3 01 00 0C E4 01 00 03 00 00 00
+               ff ff ff ff ff ff ff ff ff ff ff ff uu uu uu uu
+   0x0001DAE0: 03 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+               uu uu uu uu uu uu uu uu uu uu uu uu uu uu uu uu
+   0x0001DAF0: DE E4 01 00 F6 E4 01 00 06 E5 01 00 18 E5 01 00
+               gg gg gg gg gg gg gg gg gg gg gg gg gg gg gg gg
+   0x0001DB00: 26 E5 01 00 28 E5 01 00 2A E5 01 00 2C E5 01 00
+               gg gg gg gg gg gg gg gg gg gg gg gg gg gg gg gg
+   0x0001DB10: 2E E5 01 00 30 E5 01 00 32 E5 01 00
+               gg gg gg gg gg gg gg gg jj jj jj jj
+
+Musik 4
+At 0x0001F248 Size      158: Header/Games/4
+   0x0001F240:                         06 00 09 00 05 00 01 00
+                                       aa aa bb bb rr rr cc cc
+   0x0001F250: 01 00 03 00 00 00 04 00 00 00 EA 0C 00 00 00 00
+               ss ss tt tt ii ii zz zz qq qq yy yy xx xx ww ww
+   0x0001F260: 00 00 3E F8 01 00 4E F8 01 00 50 F8 01 00 52 F8
+               vv vv dd dd dd dd dd dd dd dd dd dd dd dd dd dd
+   0x0001F270: 01 00 5C F8 01 00 68 F8 01 00 6A F8 01 00 2C F7
+               dd dd dd dd dd dd hh hh hh hh hh hh hh hh ee ee
+   0x0001F280: 01 00 E6 F2 01 00 6E F3 01 00 F6 F3 01 00 7E F4
+               ee ee ee ee ee ee ee ee ee ee ee ee ee ee ee ee
+   0x0001F290: 01 00 08 F5 01 00 90 F5 01 00 1A F6 01 00 A2 F6
+               ee ee ee ee ee ee ee ee ee ee ee ee ee ee ee ee
+   0x0001F2A0: 01 00 B4 F7 01 00 03 00 00 00 01 00 00 00 00 00
+               ee ee ff ff ff ff uu uu uu uu uu uu uu uu uu uu
+   0x0001F2B0: 00 00 00 00 00 00 00 00 00 00 6C F8 01 00 7C F8
+               uu uu uu uu uu uu uu uu uu uu gg gg gg gg gg gg
+   0x0001F2C0: 01 00 8C F8 01 00 9C F8 01 00 AE F8 01 00 B0 F8
+               gg gg gg gg gg gg gg gg gg gg gg gg gg gg gg gg
+   0x0001F2D0: 01 00 B2 F8 01 00 B4 F8 01 00 B6 F8 01 00 B8 F8
+               gg gg gg gg gg gg gg gg gg gg gg gg gg gg gg gg
+   0x0001F2E0: 01 00 BA F8 01 00
+               gg gg jj jj jj jj
