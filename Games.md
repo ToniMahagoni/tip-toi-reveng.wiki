@@ -88,8 +88,9 @@ Type 253 is special and only consists of the value 0x00fd. It is supposed that t
 
 ### playlistlist
 Example:
-    000176f1 01 00 f7 76 01 00 
-             aa aa bb bb bb bb         
+    000176f1 01 00 f7 76 01 00
+             aa aa bb bb bb bb
+
 **a:** 16bit count (can be zero than no b is present)  
 **b:** a * 32bit pointer to playlist  
 
@@ -108,8 +109,6 @@ Example:
                 bb
 **a:** 16bit count
 **b:** a * 16bit oids
-
-TODO: add live example
 
 ###gameidlist
 
