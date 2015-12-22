@@ -15,8 +15,7 @@ and so on
 * **gametype 5**  
 only in "Bauernhof" (in different languages)  
 * **gametype 6**  
-universal game  
-bonus-games possible  
+basic game with bonus-game  
 [[Examples|Gametype-6---Examples]]
 * **gametype 7**  
 * **gametype 8**  
