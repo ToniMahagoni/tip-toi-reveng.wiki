@@ -22,4 +22,9 @@
 23 (nur Wald in verschiedenen Sprachen)
 30 (nur Leserabe Pony)
 40
-253 (immer vorhanden und leer)
+
+### type 253
+
+Type 253 is special and only consists of the value 0x00fd. It is supposed that this is some kind of (additional) "end of games" marker although this is redundant because the number of games can be found in the game table, too.
+
+[In an earlier version of this document it was noted that the playlistlist for the power on sound that directly follows the 0x00fd belongs to this game. But as this playlistlist is referenced in the header (0x0071) this seems wrong now.]
