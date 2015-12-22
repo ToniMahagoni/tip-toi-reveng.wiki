@@ -48,7 +48,7 @@ playlistslist 5: played at beginning to the last round
     - playlists at the beginning of a round  
     - playlists played at beginning to the last round   
 **e:** b * 32bit pointers to [[subgames]]  
-**f:** c * 32bit pointers to second set of subgames
+**f:** c * 32bit pointers to second set of subgames  
 **u:** 10 (this seems hardcoded) * 16bit. For each playlist in the playlistlist g u contains a 16bit value. At the end of the game u is checked from left to right. Each number in u is compared against the number of correct answers that the player has achieved throughout the game. The first number in u that is <= the number of correct answers defines the playlist to be played. u must be ordered in descending order. Example: u contains [5,3,1,0,0,0,0,0,0,0]. This means: if the player has 5 or more correct answers, the first playlist of g is played, when the player has 3 or 4 correct answers, the second playlist is played, if he has at least one correct answer, playlist 3 is played else playlist 4.  
 **g:** 10 (seems hardcoded) * 32bit pointer to playlistlist  
 
@@ -86,43 +86,36 @@ Type 253 is special and only consists of the value 0x00fd. It is supposed that t
 
 
 
-playlistlist
-------------
-000176f1 01 00 f7 76 01 00 
-         aa aa bb bb bb bb
+### playlistlist
+Example:
+    000176f1 01 00 f7 76 01 00 
+             aa aa bb bb bb bb
          
-a = 16bit count (can be zero than no b is present)
-b = a * 32bit pointer to playlist
+**a:** 16bit count (can be zero than no b is present)
+**b:** a * 32bit pointer to playlist
 
-
-playlist
---------
-000176f7 02 00 b3 01 ba 01
-         aa aa bb bb bb bb
-
-a = 16bit count
-b = a * 16bit id of media to be played
-
-
-oidlist
---------
+### playlist
 Example:
-          03 00 b2 06 b3 06 b4 06
-          aa aa bb bb bb bb bb bb
-a = 16bit count
-b = a * 16bit oids
+    000176f7 02 00 b3 01 ba 01
+             aa aa bb bb bb bb
+**a:** 16bit count
+**b:** a * 16bit id of media to be played
+
+### oidlist
+Example:
+    0x00019FA0:                            03 00 96 06 97 06 98
+                                           aa aa bb bb bb bb bb
+    0x00019FB0: 06
+                bb
+**a:** 16bit count
+**b:** a * 16bit oids
 
 TODO: add live example
 
-
-gameidlist
-----------
+###gameidlist
 
 Example:
-          03 00 0a 00 0b 00 0c 00
-          aa aa bb bb bb bb bb bb
-a = 16bit count
-b = a * 16bit game ids
-
-TODO: add live example
-
+    0x00019FB0:    03 00 09 00 0A 00 0B 00
+                   aa aa bb bb bb bb bb bb
+**a:** 16bit count
+**b:** a * 16bit game ids
