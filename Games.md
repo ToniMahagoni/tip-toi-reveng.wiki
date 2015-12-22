@@ -22,7 +22,7 @@
 **a:** 16bit type (type 253 is special see below)  
 **b:** 16bit count: number of subgames  
 **r:** 16bit number of rounds to play in this game  
-**c:** 16bit count (if type == 6) followed by c*16bit; (if type != 6) c=0 or c=1
+**c:** 16bit count (if type == 6) followed by c*16bit; (if type != 6) c=0 or c=1  
 **z:** 16bit: number of rounds to start with the "pre next round" sound, after that play the "pre last round" sound  
 **y:** 16bit: this defines the OID that triggers the "repeat last media" action  
 **x:** 16bit unknown  
