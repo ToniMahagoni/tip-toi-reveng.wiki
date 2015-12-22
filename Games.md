@@ -50,13 +50,13 @@ Example (Bauernhof, 6th game):
  * **playlistlist 1:**  
 played when the game starts  
  * **playlistlist 2:**  
-played when the next level has been reached (game types 1, 4 and 40)  
+played at the end of round 1 to r - from left to right 
  * **playlistlist 3:**  
 played after the game is finished (one playlist is selected randomly)  
  * **playlistlist 4:**  
-played at the beginning of a round  
+played at the beginning of round 2 to z
  * **playlistlist 5:**  
-played at beginning to the last round  
+played at beginning of round z+1
 * **h:** 2 * 32bit pointers to playlistlist (only for game type 6, not in this example). Judging from the referenced media found here in some products these playlists seem to be ignored. Sometimes the playlists are identical to the last two of the d.  
  * **playlistlist 1:**  
 played at the beginning of a round  
