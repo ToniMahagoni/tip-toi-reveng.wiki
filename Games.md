@@ -26,7 +26,7 @@ Example (Bauernhof, 6th game):
                 jj
 
 * **a:** 16bit type (type 253 is special see below)  
-* **b:** 16bit count: number of subgames  
+* **b:** 16bit count: number of **[[subgames]]**  
 * **r:** 16bit number of rounds to play in this game  
 * **c:** 16bit for **[[gametype 6|Gametype-6---Examples]]**: number of subgames of the bonusgame; possible values for other gametypes are 0 and 1  
 * **s:** 16bit number of rounds to play in the bonusgame  
@@ -63,7 +63,7 @@ played at beginning of round z+1
 played at the beginning of a round  
  * **playlistlist 2:**  
 played at beginning to the last round   
-* **e:** b * 32bit pointers to ** [[subgames]]**  
+* **e:** b * 32bit pointers to subgames  
 * **f:** c * 32bit pointers to second set of subgames  
 * **u:** 10 (this seems hardcoded) * 16bit  
 For each playlist in the playlistlist g u contains a 16bit value. At the end of the game u is checked from left to right. Each number in u is compared against the number of correct answers. The first number in u that is <= the number of correct answers defines the playlist to be played. u must be ordered in descending order.  
