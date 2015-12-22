@@ -28,16 +28,16 @@ Example (Bauernhof 6th game):
 * **a:** 16bit type (type 253 is special see below)  
 * **b:** 16bit count: number of subgames  
 * **r:** 16bit number of rounds to play in this game  
-* **c:** 16bit for gametype 6: number of subgames of the bonusgame; possible values for other gametypes are 0 and 1  
+* **c:** 16bit for [[gametype 6|Gametype-6---Examples]]: number of subgames of the bonusgame; possible values for other gametypes are 0 and 1  
 * **s:** 16bit number of rounds to play in the bonusgame  
-**[s exists only for gametype 6 and c > 0]**  
+**(s exists only for gametype 6 and c > 0)**  
 * **t:** 16bit number of correct answers in the main game to access the bonusgame  
-**[t exists only for gametype 6 and c > 0]**  
+**(t exists only for gametype 6 and c > 0)**  
 * **i:** c * 16bit  
-**[i exists only for gametype 6 and c > 0]**  
+**(i exists only for gametype 6 and c > 0)**  
 * **z:** 16bit: number of rounds to start with the "pre next round" sound, after that play the "pre last round" sound  
 * **q:** 16bit, unknown  
-**[q exists only for gametype 6 and c > 0]**  
+**(q exists only for gametype 6 and c > 0)**  
 * **y:** 16bit: this defines the OID that triggers the "repeat last media" action  
 * **x:** 16bit, unknown (3151 in "Englisch Detektive")  
 3151 is an empty script in "Englisch Detektive"  
