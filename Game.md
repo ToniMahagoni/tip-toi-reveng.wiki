@@ -1,6 +1,4 @@
-# Game
-
-game header
+### header
 -----------
     00017071  01 00 0b 00 05 00 00 00  04 00 81 05 00 00 6f 00
               aa aa bb bb rr rr cc cc  zz zz yy yy xx xx ww ww   
