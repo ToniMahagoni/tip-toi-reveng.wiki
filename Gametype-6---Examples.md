@@ -34,14 +34,21 @@
     0x00018F10: 00 00 7C 96 01 00 8C 96 01 00 8E 96 01 00 AC 96
                 vv vv dd dd dd dd dd dd dd dd dd dd dd dd dd dd
     0x00018F20: 01 00 AE 96 01 00 BA 96 01 00 BC 96 01 00 34 94
-                dd dd dd dd dd dd dd dd dd dd dd dd dd dd 
+                dd dd dd dd dd dd hh hh hh hh hh hh hh hh ee ee
     0x00018F30: 01 00 9E 8F 01 00 30 90 01 00 C6 90 01 00 58 91
+                ee ee ee ee ee ee ee ee ee ee ee ee ee ee ee ee
     0x00018F40: 01 00 EA 91 01 00 7E 92 01 00 10 93 01 00 A2 93
+                ee ee ee ee ee ee ee ee ee ee ee ee ee ee ee ee
     0x00018F50: 01 00 C6 94 01 00 58 95 01 00 EA 95 01 00 08 00
+                ee ee ee ee ee ee ff ff ff ff ff ff ff ff uu uu
     0x00018F60: 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00
+                uu uu uu uu uu uu uu uu uu uu uu uu uu uu uu uu
     0x00018F70: 00 00 BE 96 01 00 D4 96 01 00 E2 96 01 00 F8 96
+                uu uu gg gg gg gg gg gg gg gg gg gg gg gg gg gg
     0x00018F80: 01 00 0E 97 01 00 10 97 01 00 12 97 01 00 14 97
+                gg gg gg gg gg gg gg gg gg gg gg gg gg gg gg gg
     0x00018F90: 01 00 16 97 01 00 18 97 01 00 1A 97 01 00
+                gg gg gg gg gg gg gg gg gg gg jj jj jj jj
  
 ###Bauernhof, 6th game
 5 subgames, 5 rounds, 4 bonus-subgames, 3 bonus-rounds
