@@ -1,3 +1,7 @@
+[Gametype 6](#gametype-6)
+
+
+
 ## Gametype 6
 ***
 
