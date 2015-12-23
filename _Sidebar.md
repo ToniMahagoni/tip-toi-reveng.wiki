@@ -6,7 +6,6 @@
     * [[Gametypes]]  
     * [[Game-Examples]]  
   2. [[Subgames]]  
-    * [[Subgame-Examples]]  
 * **[[Hardware]]**  
 * **[[Ideas]]**  
 * **[[Links and Resources]]**  
