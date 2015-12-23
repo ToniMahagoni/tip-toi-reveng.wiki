@@ -1,4 +1,4 @@
-### * [[Game-Table]]
+* **[[Game-Table]]**
   * [[Games]]  
     * [[Gametypes]]  
     * [[Game-Examples]]  
