@@ -232,23 +232,23 @@ switcher game for 3 games
 
 ### Englisch-Detektive, 2nd game  
 
-   0x00002190:          0A 00 0A 00 00 00 00 00 00 00 00 00 4F
-                        aa aa bb bb rr rr cc cc zz zz yy yy xx
-   0x000021A0: 0C 50 0C 4E 0C CD 25 00 00 E1 25 00 00 EB 25 00
-               xx ww ww vv vv dd dd dd dd dd dd dd dd dd dd dd
-   0x000021B0: 00 FB 25 00 00 FD 25 00 00 21 22 00 00 7F 22 00
-               dd dd dd dd dd dd dd dd dd ee ee ee ee ee ee ee
-   0x000021C0: 00 DD 22 00 00 3B 23 00 00 99 23 00 00 F7 23 00
-               ee ee ee ee ee ee ee ee ee ee ee ee ee ee ee ee
-   0x000021D0: 00 55 24 00 00 B3 24 00 00 11 25 00 00 6F 25 00
-               ee ee ee ee ee ee ee ee ee ee ee ee ee ee ee ee
-   0x000021E0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
-               ee uu uu uu uu uu uu uu uu uu uu uu uu uu uu uu
-   0x000021F0: 00 00 00 00 00 FF 25 00 00 01 26 00 00 03 26 00
-               uu uu uu uu uu gg gg gg gg gg gg gg gg gg gg gg
-   0x00002200: 00 05 26 00 00 07 26 00 00 09 26 00 00 0B 26 00
-               gg gg gg gg gg gg gg gg gg gg gg gg gg gg gg gg
-   0x00002210: 00 0D 26 00 00 0F 26 00 00 11 26 00 00 13 26 00
-               gg gg gg gg gg gg gg gg gg gg gg gg gg jj jj jj
-   0x00002220: 00
-               jj
+    0x00002190:          0A 00 0A 00 00 00 00 00 00 00 00 00 4F
+                         aa aa bb bb rr rr cc cc zz zz yy yy xx
+    0x000021A0: 0C 50 0C 4E 0C CD 25 00 00 E1 25 00 00 EB 25 00
+                xx ww ww vv vv dd dd dd dd dd dd dd dd dd dd dd
+    0x000021B0: 00 FB 25 00 00 FD 25 00 00 21 22 00 00 7F 22 00
+                dd dd dd dd dd dd dd dd dd ee ee ee ee ee ee ee
+    0x000021C0: 00 DD 22 00 00 3B 23 00 00 99 23 00 00 F7 23 00
+                ee ee ee ee ee ee ee ee ee ee ee ee ee ee ee ee
+    0x000021D0: 00 55 24 00 00 B3 24 00 00 11 25 00 00 6F 25 00
+                ee ee ee ee ee ee ee ee ee ee ee ee ee ee ee ee
+    0x000021E0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+                ee uu uu uu uu uu uu uu uu uu uu uu uu uu uu uu
+    0x000021F0: 00 00 00 00 00 FF 25 00 00 01 26 00 00 03 26 00
+                uu uu uu uu uu gg gg gg gg gg gg gg gg gg gg gg
+    0x00002200: 00 05 26 00 00 07 26 00 00 09 26 00 00 0B 26 00
+                gg gg gg gg gg gg gg gg gg gg gg gg gg gg gg gg
+    0x00002210: 00 0D 26 00 00 0F 26 00 00 11 26 00 00 13 26 00
+                gg gg gg gg gg gg gg gg gg gg gg gg gg jj jj jj
+    0x00002220: 00
+                jj
