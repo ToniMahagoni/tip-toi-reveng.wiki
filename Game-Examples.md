@@ -1,5 +1,6 @@
 * [Gametype 6](#gametype-6)  
 * [Gametype 8](#gametype-8)
+* [Gametype 9](#gametype-9)
 
 
 
@@ -147,14 +148,42 @@
 ### Bauernhof, 8th game
 switcher game for 3 games
 
-At 0x00019F0F Size      114: Header/Games/7
-
     0x00019F00:                                              08
+                                                             aa
     0x00019F10: 00 00 00 00 00 00 00 00 00 99 06 00 00 6F 00 DE
+                aa bb bb rr rr cc cc zz zz yy yy xx xx ww ww vv
     0x00019F20: 00 81 9F 01 00 8D 9F 01 00 8F 9F 01 00 91 9F 01
+                vv dd dd dd dd dd dd dd dd dd dd dd dd dd dd dd
     0x00019F30: 00 93 9F 01 00 00 00 00 00 00 00 00 00 00 00 00
+                dd dd dd dd dd uu uu uu uu uu uu uu uu uu uu uu
     0x00019F40: 00 00 00 00 00 00 00 00 00 95 9F 01 00 97 9F 01
+                uu uu uu uu uu uu uu uu uu gg gg gg gg gg gg gg
     0x00019F50: 00 99 9F 01 00 9B 9F 01 00 9D 9F 01 00 9F 9F 01
+                gg gg gg gg gg gg gg gg gg gg gg gg gg gg gg gg
     0x00019F60: 00 A1 9F 01 00 A3 9F 01 00 A5 9F 01 00 A7 9F 01
+                gg gg gg gg gg gg gg gg gg gg gg gg gg gg gg gg
     0x00019F70: 00 A9 9F 01 00 B1 9F 01 00 B9 9F 01 00 BB 9F 01
+                gg jj jj jj jj kk kk kk kk ll ll ll ll ll ll ll
     0x00019F80: 00
+                ll
+
+
+## Gametype 9
+***
+
+### Die geheimnisvolle Maske, 3rd game
+
+   0x0001BDD0:                09 00 01 00 01 00 00 00 00 00 DE
+                              aa aa bb bb rr rr cc cc zz zz yy
+   0x0001BDE0: 22 00 00 00 00 00 00 A5 BF 01 00 B9 BF 01 00 BB
+               yy xx xx ww ww vv vv dd dd dd dd dd dd dd dd dd
+   0x0001BDF0: BF 01 00 BD BF 01 00 BF BF 01 00 67 BF 01 00 00
+               dd dd dd dd dd dd dd dd dd dd dd ee ee ee ee uu
+   0x0001BE00: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+               uu uu uu uu uu uu uu uu uu uu uu uu uu uu uu uu
+   0x0001BE10: 00 00 00 C1 BF 01 00 C3 BF 01 00 C5 BF 01 00 C7
+               uu uu uu gg gg gg gg gg gg gg gg gg gg gg gg gg
+   0x0001BE20: BF 01 00 C9 BF 01 00 CB BF 01 00 CD BF 01 00 CF
+               gg gg gg gg gg gg gg gg gg gg gg gg gg gg gg gg
+   0x0001BE30: BF 01 00 D1 BF 01 00 D3 BF 01 00
+               gg gg gg gg gg gg gg gg gg gg gg
