@@ -25,15 +25,15 @@ Example (Bauernhof, 6th game):
     0x00018F80: 00
                 jj
 
-* **a:** 16bit gametype  
-* **b:** 16bit count: number of **[[subgames]]**  
-* **r:** 16bit number of rounds to play in this game  
-* **c:** 16bit for **[[gametype 6|Gametype-6---Examples]]**: number of subgames of the bonusgame; possible values for other gametypes are 0 and 1  
-* **s:** 16bit number of rounds to play in the bonusgame  
+* **a:** 16bit, gametype  
+* **b:** 16bit, count: number of **[[subgames]]**  
+* **r:** 16bit, number of rounds to play in this game  
+* **c:** 16bit, for gametype 6: number of subgames of the bonusgame; possible values for other gametypes are 0 and 1  
+* **s:** 16bit, number of rounds to play in the bonusgame  
 **(s exists only for gametype 6)**  
-* **t:** 16bit number of correct answers in the main game to access the bonusgame  
+* **t:** 16bit, number of correct answers in the main game to access the bonusgame  
 **(t exists only for gametype 6)**  
-* **i:** c * 16bit  
+* **i:** 16bit, unknown
 **(i exists only for gametype 6)**  
 * **z:** 16bit: number of rounds to start with the "pre next round" sound, after that play the "pre last round" sound  
 * **q:** 16bit, unknown  
@@ -65,7 +65,7 @@ played at the beginning of a round
 played at beginning to the last round   
 * **e:** b * 32bit pointers to subgames  
 * **f:** c * 32bit pointers to second set of subgames  
-* **u:** 10 (this seems hardcoded) * 16bit  
+* **u:** 10 (seems hardcoded) * 16bit  
 For each playlist in the playlistlist g u contains a 16bit value. At the end of the game u is checked from left to right. Each number in u is compared against the number of correct answers. The first number in u that is <= the number of correct answers defines the playlist to be played. u must be ordered in descending order.  
 **Example:** u contains [5,3,1,0,0,0,0,0,0,0].  
 This means: If the player has 5 or more correct answers, the first playlist of g is played, when the player has 3 or 4 correct answers, the second playlist is played, if he has at least one correct answer, playlist 3 is played else playlist 4.  
