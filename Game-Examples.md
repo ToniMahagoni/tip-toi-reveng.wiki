@@ -171,19 +171,19 @@ switcher game for 3 games
 ## Gametype 9
 ***
 
-### Die geheimnisvolle Maske, 3rd game
+### Die geheimnisvolle Maske, 3rd game  
 
-   0x0001BDD0:                09 00 01 00 01 00 00 00 00 00 DE
-                              aa aa bb bb rr rr cc cc zz zz yy
-   0x0001BDE0: 22 00 00 00 00 00 00 A5 BF 01 00 B9 BF 01 00 BB
-               yy xx xx ww ww vv vv dd dd dd dd dd dd dd dd dd
-   0x0001BDF0: BF 01 00 BD BF 01 00 BF BF 01 00 67 BF 01 00 00
-               dd dd dd dd dd dd dd dd dd dd dd ee ee ee ee uu
-   0x0001BE00: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
-               uu uu uu uu uu uu uu uu uu uu uu uu uu uu uu uu
-   0x0001BE10: 00 00 00 C1 BF 01 00 C3 BF 01 00 C5 BF 01 00 C7
-               uu uu uu gg gg gg gg gg gg gg gg gg gg gg gg gg
-   0x0001BE20: BF 01 00 C9 BF 01 00 CB BF 01 00 CD BF 01 00 CF
-               gg gg gg gg gg gg gg gg gg gg gg gg gg gg gg gg
-   0x0001BE30: BF 01 00 D1 BF 01 00 D3 BF 01 00
-               gg gg gg gg gg gg gg gg gg gg gg
+    0x0001BDD0:                09 00 01 00 01 00 00 00 00 00 DE
+                               aa aa bb bb rr rr cc cc zz zz yy
+    0x0001BDE0: 22 00 00 00 00 00 00 A5 BF 01 00 B9 BF 01 00 BB
+                yy xx xx ww ww vv vv dd dd dd dd dd dd dd dd dd
+    0x0001BDF0: BF 01 00 BD BF 01 00 BF BF 01 00 67 BF 01 00 00
+                dd dd dd dd dd dd dd dd dd dd dd ee ee ee ee uu
+    0x0001BE00: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+                uu uu uu uu uu uu uu uu uu uu uu uu uu uu uu uu
+    0x0001BE10: 00 00 00 C1 BF 01 00 C3 BF 01 00 C5 BF 01 00 C7
+                uu uu uu gg gg gg gg gg gg gg gg gg gg gg gg gg
+    0x0001BE20: BF 01 00 C9 BF 01 00 CB BF 01 00 CD BF 01 00 CF
+                gg gg gg gg gg gg gg gg gg gg gg gg gg gg gg gg
+    0x0001BE30: BF 01 00 D1 BF 01 00 D3 BF 01 00
+                gg gg gg gg gg gg gg gg gg gg gg
