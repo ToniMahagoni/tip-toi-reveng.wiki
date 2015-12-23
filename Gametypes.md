@@ -16,7 +16,6 @@ and so on
 only in "Bauernhof" (in different languages): "find the different cereals"  
 * **gametype 6**  
 basic game with bonus-game  
-[[Examples|Gametype-6---Examples]]
 * **gametype 7**  
 basic game, but subgames are grouped  
 the groups are chosen randomly, but the grouped subgames are played from left to right
