@@ -1,5 +1,5 @@
-[Gametype 6](#gametype-6)
-[Gametype 8](#gametype-8)
+* [Gametype 6](#gametype-6)  
+* [Gametype 8](#gametype-8)
 
 
 
