@@ -79,7 +79,7 @@ If the player has 1 or more correct answers in the bonus game, the 3rd playlist 
 
 now it differs on gametype  
 **gametype 6**  
-* **j:** 1 * 32bit pointer to playlist  
+* **j:** 1 * 32bit pointer to subgamelist  
 
 **gametype 7**  
 * **j:** 1 * 32bit pointer to subgamelistlist
