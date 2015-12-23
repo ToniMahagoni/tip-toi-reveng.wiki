@@ -185,5 +185,43 @@ switcher game for 3 games
                 uu uu uu gg gg gg gg gg gg gg gg gg gg gg gg gg
     0x0001BE20: BF 01 00 C9 BF 01 00 CB BF 01 00 CD BF 01 00 CF
                 gg gg gg gg gg gg gg gg gg gg gg gg gg gg gg gg
-    0x0001BE30: BF 01 00 D1 BF 01 00 D3 BF 01 00
-                gg gg gg gg gg gg gg gg gg gg gg
+    0x0001BE30: BF 01 00 D1 BF 01 00 D3 BF 01 00 D5 BF 01 00 EF
+                gg gg gg gg gg gg gg gg gg gg gg jj jj jj jj jj
+    0x0001BE40: BF 01 00 F9 BF 01 00 03 C0 01 00 0D C0 01 00 19
+                jj jj jj jj jj jj jj jj jj jj jj jj jj jj jj jj
+    0x0001BE50: C0 01 00 23 C0 01 00 2F C0 01 00 71 C0 01 00 73
+                jj jj jj jj jj jj jj jj jj jj jj jj jj jj jj jj
+    0x0001BE60: C0 01 00 75 C0 01 00 77 C0 01 00 79 C0 01 00 7B
+                jj jj jj jj jj jj jj jj jj jj jj jj jj jj jj jj
+    0x0001BE70: C0 01 00 7D C0 01 00 7F C0 01 00 81 C0 01 00 83
+                jj jj jj jj jj jj jj jj jj jj jj jj jj jj jj jj
+    0x0001BE80: C0 01 00 85 C0 01 00 87 C0 01 00 89 C0 01 00 8B
+                jj jj jj jj jj jj jj jj jj jj jj jj jj jj jj jj
+    0x0001BE90: C0 01 00 8D C0 01 00 8F C0 01 00 91 C0 01 00 93
+                jj jj jj jj jj jj jj jj jj jj jj jj jj jj jj jj
+    0x0001BEA0: C0 01 00 95 C0 01 00 97 C0 01 00 99 C0 01 00 9B
+                jj jj jj jj jj jj jj jj jj jj jj jj jj jj jj jj
+    0x0001BEB0: C0 01 00 9D C0 01 00 9F C0 01 00 A1 C0 01 00 A3
+                jj jj jj jj jj jj jj jj jj jj jj jj jj jj jj jj
+    0x0001BEC0: C0 01 00 A5 C0 01 00 A7 C0 01 00 A9 C0 01 00 AB
+                jj jj jj jj jj jj jj jj jj jj jj jj jj jj jj jj
+    0x0001BED0: C0 01 00 AD C0 01 00 AF C0 01 00 B1 C0 01 00 B3
+                jj jj jj jj jj jj jj jj jj jj jj jj jj jj jj jj
+    0x0001BEE0: C0 01 00 B5 C0 01 00 B7 C0 01 00 B9 C0 01 00 BB
+                jj jj jj jj jj jj jj jj jj jj jj jj jj jj jj jj
+    0x0001BEF0: C0 01 00 BD C0 01 00 BF C0 01 00 C1 C0 01 00 C3
+                jj jj jj jj jj jj jj jj jj jj jj jj jj jj jj jj
+    0x0001BF00: C0 01 00 C5 C0 01 00 C7 C0 01 00 C9 C0 01 00 CB
+                jj jj jj jj jj jj jj jj jj jj jj jj jj jj jj jj
+    0x0001BF10: C0 01 00 CD C0 01 00 CF C0 01 00 D1 C0 01 00 D3
+                jj jj jj jj jj jj jj jj jj jj jj jj jj jj jj jj
+    0x0001BF20: C0 01 00 D5 C0 01 00 D7 C0 01 00 D9 C0 01 00 DB
+                jj jj jj jj jj jj jj jj jj jj jj jj jj jj jj jj
+    0x0001BF30: C0 01 00 DD C0 01 00 DF C0 01 00 E1 C0 01 00 E3
+                jj jj jj jj jj jj jj jj jj jj jj jj jj jj jj jj
+    0x0001BF40: C0 01 00 E5 C0 01 00 E7 C0 01 00 E9 C0 01 00 EB
+                jj jj jj jj jj jj jj jj jj jj jj jj jj jj jj jj
+    0x0001BF50: C0 01 00 ED C0 01 00 EF C0 01 00 F1 C0 01 00 F3
+                jj jj jj jj jj jj jj jj jj jj jj jj jj jj jj jj
+    0x0001BF60: C0 01 00 F5 C0 01 00
+                jj jj jj jj jj jj jj
