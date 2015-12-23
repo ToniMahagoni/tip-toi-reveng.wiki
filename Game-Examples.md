@@ -1,4 +1,5 @@
 [Gametype 6](#gametype-6)
+[Gametype 8](#gametype-8)
 
 
 
@@ -138,3 +139,22 @@
                 gg gg gg gg gg gg gg gg gg gg gg gg gg gg gg gg
     0x0001F2E0: 01 00 BA F8 01 00
                 gg gg jj jj jj jj
+
+
+## Gametype 8
+***
+
+### Bauernhof, 8th game
+switcher game for 3 games
+
+At 0x00019F0F Size      114: Header/Games/7
+
+    0x00019F00:                                              08
+    0x00019F10: 00 00 00 00 00 00 00 00 00 99 06 00 00 6F 00 DE
+    0x00019F20: 00 81 9F 01 00 8D 9F 01 00 8F 9F 01 00 91 9F 01
+    0x00019F30: 00 93 9F 01 00 00 00 00 00 00 00 00 00 00 00 00
+    0x00019F40: 00 00 00 00 00 00 00 00 00 95 9F 01 00 97 9F 01
+    0x00019F50: 00 99 9F 01 00 9B 9F 01 00 9D 9F 01 00 9F 9F 01
+    0x00019F60: 00 A1 9F 01 00 A3 9F 01 00 A5 9F 01 00 A7 9F 01
+    0x00019F70: 00 A9 9F 01 00 B1 9F 01 00 B9 9F 01 00 BB 9F 01
+    0x00019F80: 00
