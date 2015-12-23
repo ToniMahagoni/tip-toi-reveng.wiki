@@ -4,8 +4,8 @@
  * [[Game-Table]]  
   1. [[Games]]  
     * [[Gametypes]]  
-  2. [[Game-Examples]]  
-  3. [[Subgames]]  
+    * [[Game-Examples]]  
+  2. [[Subgames]]  
     * [[Subgame-Examples]]  
 * **[[Hardware]]**  
 * **[[Ideas]]**  
