@@ -4,8 +4,6 @@
 * [Gametype 10](#gametype-10)  
 * [Gametype 16](#gametype-16)  
 
-
-
 ## Gametype 6
 ***
 
