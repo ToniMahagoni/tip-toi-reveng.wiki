@@ -1,3 +1,6 @@
+## Gametype 6
+***
+
 ### Straßenverkehr, 5th game
 7 subgames, 7 rounds, 3 bonus-subgames, 3 bonus-rounds
 
