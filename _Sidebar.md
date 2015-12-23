@@ -3,8 +3,8 @@
 * **[[GME-Format]]**  
   * [[Game-Table]]  
     * [[Games]]  
-    * [[Gametypes]]  
-    * [[Game-Examples]]  
+      * [[Gametypes]]  
+      * [[Game-Examples]]  
     * [[Subgames]]  
 * **[[Hardware]]**  
 * **[[Ideas]]**  
