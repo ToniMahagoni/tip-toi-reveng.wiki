@@ -2,10 +2,10 @@
 * **[[Firmware]]**  
 * **[[GME-Format]]**  
  * [[Game-Table]]  
-  * [[Games]]  
-   * [[Gametypes]]  
-   * [[Game-Examples]]  
-   * [[Subgames]]  
+  + [[Games]]  
+   - [[Gametypes]]  
+   - [[Game-Examples]]  
+   - [[Subgames]]  
     * [[Subgame-Examples]]  
 * **[[Hardware]]**  
 * **[[Ideas]]**  
